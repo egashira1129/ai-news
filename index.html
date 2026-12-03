@@ -133,8 +133,8 @@
 <input type="radio" name="tab" id="tabArchive" class="switch">
 <input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat6" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
 <div class="tabs">
-  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">2件</span></label>
-  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">572件</span></label>
+  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">3件</span></label>
+  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">575件</span></label>
 </div>
 
 <div class="controls" id="controls">
@@ -142,11 +142,65 @@
   <div class="search-box">
     <input type="text" id="searchInput" placeholder="🔍 キーワードで検索（例: Sora, 動画生成, 無料）">
   </div>
-  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (143)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (120)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (90)</label><label class="filter-btn" for="cat4">💻 コーディング (74)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (68)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (57)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (19)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
+  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (143)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (121)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (90)</label><label class="filter-btn" for="cat4">💻 コーディング (74)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (69)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (58)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (19)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
 </div>
 <div class="result-count" id="resultCount"></div>
 <div id="cardContainer">
-    <div class="card latest-item" data-cat="音楽・音声" data-search="higgsfield に bytedance の音声モデル「seed audio 1.5」（11/30）：動画を入れると、セリフ・音楽・環境音・効果音を動きに合わせて一度に生成。トラック別に書き出し  bytedance が11/30に発表した音声生成モデルが、同日 higgsfield の audio で使えるようになった。動画を参照として入れると画面の動きに音が追従し、対話・音楽・環境音・効果音を別トラックで書き出せる。声・音声ファイルの参照は最大6個＋動画1本、セリフのタイミングはタイムスタンプで指定。公式では1回で最大6分、30以上の言語のダビングに対応（higgsfield の translate はリップシンク付き18言語）。 生成した動画やai動画に、se・bgm・環境音・セリフをまとめて後付けする時に。トラック別に出るので premiere でそのまま音量調整できる。既存動画の多言語吹き替え（リップシンク付き）にも。higgsfield の audio → seed audio 1.5 → 参照を追加 → generate。※米国では利用不可と記載" style="border-left: 4px solid #1DB954;">
+    <div class="card latest-item" data-cat="音楽・音声" data-search="google「gemini 4 live / live translate」公開：声の応答が3倍速く、2,000種以上の声。翻訳アプリで70言語以上をほぼ同時通訳  gemini 4 live は、話しかけてから声が返るまでが約0.39秒と前の版の3倍以上速くなった。2,000種以上の声から選べる。gemini 4 live translate は70以上の言語で、訳し始めるまでの待ちがほぼ半分になった。 geminiアプリの gemini live で今日から使える。google翻訳アプリ（android/ios）では好きなイヤホンで同時通訳。海外の出演者・取材先とのやり取りや、多言語ナレーションの下見に。開発者は ai studio・live api でプレビュー（声の複製はapiの上位枠のみ）。" style="border-left: 4px solid #1DB954;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
+          <span class="date-badge">📅 2026-12-02</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>Google「Gemini 4 Live / Live Translate」公開：声の応答が3倍速く、2,000種以上の声。翻訳アプリで70言語以上をほぼ同時通訳</h2>
+      <p class="summary">Gemini 4 Live は、話しかけてから声が返るまでが約0.39秒と前の版の3倍以上速くなった。2,000種以上の声から選べる。Gemini 4 Live Translate は70以上の言語で、訳し始めるまでの待ちがほぼ半分になった。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> Geminiアプリの Gemini Live で今日から使える。Google翻訳アプリ（Android/iOS）では好きなイヤホンで同時通訳。海外の出演者・取材先とのやり取りや、多言語ナレーションの下見に。開発者は AI Studio・Live API でプレビュー（声の複製はAPIの上位枠のみ）。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#27AE60">🟢 無料枠あり</span>
+        <span class="link">🔗 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener">Google公式ブログ</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="AIプラットフォーム" data-search="chatgpt の先回り型アシスタント「dots」が plus/pro/business で世界展開：slack や imessage からも頼める  自分から気づいて動く chatgpt のアシスタント「dots」が、plus・pro・business などに全世界で広がった。スマホの画面を作り直し、slack・imessage から呼べるようにした。米国の plus/pro では chatgpt wallet で支払いの代行もできる。 締め切りや素材の受け取りなど、追いかける用事を dots に任せておくと、先に知らせてくれる。slack から直接頼めるので、チームのやり取りの流れのまま使える。" style="border-left: 4px solid #00C9A7;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#00C9A7">🧠 AIプラットフォーム</span>
+          <span class="date-badge">📅 2026-12-02</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>ChatGPT の先回り型アシスタント「dots」が Plus/Pro/Business で世界展開：Slack や iMessage からも頼める</h2>
+      <p class="summary">自分から気づいて動く ChatGPT のアシスタント「dots」が、Plus・Pro・Business などに全世界で広がった。スマホの画面を作り直し、Slack・iMessage から呼べるようにした。米国の Plus/Pro では ChatGPT Wallet で支払いの代行もできる。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 締め切りや素材の受け取りなど、追いかける用事を dots に任せておくと、先に知らせてくれる。Slack から直接頼めるので、チームのやり取りの流れのまま使える。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://releasebot.io/updates/openai#dots-global-20261202" target="_blank" rel="noopener">OpenAI（releasebot）</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="ワークフロー自動化" data-search="zapier「next gen zaps」が公開ベータ（12/1〜）：claude や chatgpt に頼んで作った自動化を zapier で動かし続けられる  claude・chatgpt・cursor などに「こういう自動化を作って」と頼むと、その自動化（zap）を zapier に置いて動かし続けられる。壊れた zap を自動で直す機能もある。いままでの zap はそのまま動く。 素材の受け渡し・投稿予約・スプレッドシート更新など、毎回手でやっている作業を claude に話して自動化に。無料アカウントも公開ベータに入れ、12/31 まで pro の試用つき。大事すぎる作業はまだ任せない方がよい（zapier 自身の注意）。" style="border-left: 4px solid #F39C12;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#F39C12">⚡ ワークフロー自動化</span>
+          <span class="date-badge">📅 2026-12-01</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>Zapier「Next Gen Zaps」が公開ベータ（12/1〜）：Claude や ChatGPT に頼んで作った自動化を Zapier で動かし続けられる</h2>
+      <p class="summary">Claude・ChatGPT・Cursor などに「こういう自動化を作って」と頼むと、その自動化（Zap）を Zapier に置いて動かし続けられる。壊れた Zap を自動で直す機能もある。いままでの Zap はそのまま動く。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 素材の受け渡し・投稿予約・スプレッドシート更新など、毎回手でやっている作業を Claude に話して自動化に。無料アカウントも公開ベータに入れ、12/31 まで Pro の試用つき。大事すぎる作業はまだ任せない方がよい（Zapier 自身の注意）。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#E67E22">🟠 ベータ版・順次公開</span>
+        <span class="link">🔗 <a href="https://zapier.com/blog/agent-built-zaps/" target="_blank" rel="noopener">Zapier公式ブログ</a></span>
+      </div>
+    </div>
+    <div class="card past-item" data-cat="音楽・音声" data-search="higgsfield に bytedance の音声モデル「seed audio 1.5」（11/30）：動画を入れると、セリフ・音楽・環境音・効果音を動きに合わせて一度に生成。トラック別に書き出し  bytedance が11/30に発表した音声生成モデルが、同日 higgsfield の audio で使えるようになった。動画を参照として入れると画面の動きに音が追従し、対話・音楽・環境音・効果音を別トラックで書き出せる。声・音声ファイルの参照は最大6個＋動画1本、セリフのタイミングはタイムスタンプで指定。公式では1回で最大6分、30以上の言語のダビングに対応（higgsfield の translate はリップシンク付き18言語）。 生成した動画やai動画に、se・bgm・環境音・セリフをまとめて後付けする時に。トラック別に出るので premiere でそのまま音量調整できる。既存動画の多言語吹き替え（リップシンク付き）にも。higgsfield の audio → seed audio 1.5 → 参照を追加 → generate。※米国では利用不可と記載" style="border-left: 4px solid #1DB954;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
@@ -164,7 +218,7 @@
         <span class="link">🔗 <a href="https://higgsfield.ai/creator-hub/changelog#seed-audio-1-5-20261130" target="_blank" rel="noopener">Higgsfield Changelog / ByteDance Seed</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="画像・デザイン" data-search="tencent の3d生成「hy3d 3.6」（11/27）：画像やテキストから最大200万面・8kテクスチャの3dモデル。obj/glb/fbx/usdzで書き出し  tencent hunyuan が11/27に発表した3d生成モデルの新版。最高面数が150万→200万面、テクスチャが4k→8kに上がり、平面の滑らかさや部品の境界がはっきりした。単一画像・4/8視点画像・テキストから3dモデルを作り、pbr材質・部品分割・リトポロジー・骨入れまで対応。 商品や小物の3dモデルをたたき台として作り、blender や after effects の3dレイヤーで使う時に。tencent の3d制作ツール（3d.hunyuan.tencent.com、1日5回まで無料）や tencent cloud のapiで使える。出力は tencent 自身も「素材の下書き」と位置づけているので、仕上げは手で。" style="border-left: 4px solid #9B59B6;">
+    <div class="card past-item" data-cat="画像・デザイン" data-search="tencent の3d生成「hy3d 3.6」（11/27）：画像やテキストから最大200万面・8kテクスチャの3dモデル。obj/glb/fbx/usdzで書き出し  tencent hunyuan が11/27に発表した3d生成モデルの新版。最高面数が150万→200万面、テクスチャが4k→8kに上がり、平面の滑らかさや部品の境界がはっきりした。単一画像・4/8視点画像・テキストから3dモデルを作り、pbr材質・部品分割・リトポロジー・骨入れまで対応。 商品や小物の3dモデルをたたき台として作り、blender や after effects の3dレイヤーで使う時に。tencent の3d制作ツール（3d.hunyuan.tencent.com、1日5回まで無料）や tencent cloud のapiで使える。出力は tencent 自身も「素材の下書き」と位置づけているので、仕上げは手で。" style="border-left: 4px solid #9B59B6;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#9B59B6">🎨 画像・デザイン</span>
