@@ -133,8 +133,8 @@
 <input type="radio" name="tab" id="tabArchive" class="switch">
 <input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat6" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
 <div class="tabs">
-  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">3件</span></label>
-  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">575件</span></label>
+  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">5件</span></label>
+  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">580件</span></label>
 </div>
 
 <div class="controls" id="controls">
@@ -142,11 +142,101 @@
   <div class="search-box">
     <input type="text" id="searchInput" placeholder="🔍 キーワードで検索（例: Sora, 動画生成, 無料）">
   </div>
-  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (143)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (121)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (90)</label><label class="filter-btn" for="cat4">💻 コーディング (74)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (69)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (58)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (19)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
+  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (144)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (122)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (91)</label><label class="filter-btn" for="cat4">💻 コーディング (74)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (69)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (59)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (20)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
 </div>
 <div class="result-count" id="resultCount"></div>
 <div id="cardContainer">
-    <div class="card latest-item" data-cat="音楽・音声" data-search="google「gemini 4 live / live translate」公開：声の応答が3倍速く、2,000種以上の声。翻訳アプリで70言語以上をほぼ同時通訳  gemini 4 live は、話しかけてから声が返るまでが約0.39秒と前の版の3倍以上速くなった。2,000種以上の声から選べる。gemini 4 live translate は70以上の言語で、訳し始めるまでの待ちがほぼ半分になった。 geminiアプリの gemini live で今日から使える。google翻訳アプリ（android/ios）では好きなイヤホンで同時通訳。海外の出演者・取材先とのやり取りや、多言語ナレーションの下見に。開発者は ai studio・live api でプレビュー（声の複製はapiの上位枠のみ）。" style="border-left: 4px solid #1DB954;">
+    <div class="card latest-item" data-cat="画像・デザイン" data-search="black forest labs「flux 3.1 image」公開：画像の生成も部分修正も約3秒、最大16mp（4k相当）  fluxの新しい画像モデル。1mpなら約3秒、16mpでも15秒以内で生成・編集でき、第三者の評価ではnano banana 2.1より上。マスクで範囲を指定した修正、複数の参照画像での一貫性、画像内の文字の書き換えに強い。 広告バナーや商品画像の差し替え・色違いを大量に回す時に。承認済みの画像の一部だけ直したい時も、他の部分を崩さず直せる。image studio かapi（速さ重視1枚約2.3円・品質重視約4.6円）で使える。" style="border-left: 4px solid #9B59B6;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#9B59B6">🎨 画像・デザイン</span>
+          <span class="date-badge">📅 2026-12-03</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>Black Forest Labs「FLUX 3.1 Image」公開：画像の生成も部分修正も約3秒、最大16MP（4K相当）</h2>
+      <p class="summary">FLUXの新しい画像モデル。1MPなら約3秒、16MPでも15秒以内で生成・編集でき、第三者の評価ではNano Banana 2.1より上。マスクで範囲を指定した修正、複数の参照画像での一貫性、画像内の文字の書き換えに強い。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 広告バナーや商品画像の差し替え・色違いを大量に回す時に。承認済みの画像の一部だけ直したい時も、他の部分を崩さず直せる。Image Studio かAPI（速さ重視1枚約2.3円・品質重視約4.6円）で使える。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://bfl.ai/blog/flux-3-1" target="_blank" rel="noopener">Black Forest Labs</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="マルチモーダル" data-search="google labs「pillowfort」公開：話しかけるだけで2d・3dのゲームを作れる。日本でも使える  gemini 4で動く、ブラウザ上のゲーム制作キャンバス。アイデアや手描きのスケッチ、他の人のゲームから始めて、遊びながら画面に丸や書き込みで直してほしい所を指示できる。リンクで共有、zipで書き出しも可能。日本を含む7か国で18歳以上に順次公開。 キャンペーン用のミニゲームや、インタラクティブな企画の試作をコードなしで作れる。自分で描いた素材をそのまま持ち込める（学習には使われない）。" style="border-left: 4px solid #E74C3C;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#E74C3C">🚀 マルチモーダル</span>
+          <span class="date-badge">📅 2026-12-03</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>Google Labs「Pillowfort」公開：話しかけるだけで2D・3Dのゲームを作れる。日本でも使える</h2>
+      <p class="summary">Gemini 4で動く、ブラウザ上のゲーム制作キャンバス。アイデアや手描きのスケッチ、他の人のゲームから始めて、遊びながら画面に丸や書き込みで直してほしい所を指示できる。リンクで共有、ZIPで書き出しも可能。日本を含む7か国で18歳以上に順次公開。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> キャンペーン用のミニゲームや、インタラクティブな企画の試作をコードなしで作れる。自分で描いた素材をそのまま持ち込める（学習には使われない）。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#E67E22">🟠 ベータ版・順次公開</span>
+        <span class="link">🔗 <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/" target="_blank" rel="noopener">Google Labs</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="音楽・音声" data-search="microsoft「mai transcribe 2.5」公開：1時間の音声を6秒で文字起こし、1時間約15円  microsoftの音声認識モデルの新版。前の版より誤りが23%減り、65言語に対応、話者の聞き分けも向上。専門用語を最大1万語まで登録できる。主要な比較でscribe v3やgpt-transcribeより上位。 長尺動画のテロップ用の文字起こしや、会議・インタビューの書き起こしに。社名・人名・専門用語を辞書登録して精度を上げられる。microsoft foundry・openrouter・vercel等から使える（開発者向け）。" style="border-left: 4px solid #1DB954;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
+          <span class="date-badge">📅 2026-12-03</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>Microsoft「MAI Transcribe 2.5」公開：1時間の音声を6秒で文字起こし、1時間約15円</h2>
+      <p class="summary">Microsoftの音声認識モデルの新版。前の版より誤りが23%減り、65言語に対応、話者の聞き分けも向上。専門用語を最大1万語まで登録できる。主要な比較でScribe v3やGPT-Transcribeより上位。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 長尺動画のテロップ用の文字起こしや、会議・インタビューの書き起こしに。社名・人名・専門用語を辞書登録して精度を上げられる。Microsoft Foundry・OpenRouter・Vercel等から使える（開発者向け）。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#E74C3C">🔴 開発者向け</span>
+        <span class="link">🔗 <a href="https://microsoft.ai/news/mai-transcribe-2-5/" target="_blank" rel="noopener">Microsoft AI</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="AIプラットフォーム" data-search="minimax「m4」公開：動画制作・3d・pc操作に強い多モーダルの旗艦モデルを、大手の数分の1の値段で  minimaxの新しい旗艦モデル。100万トークンの文脈を持ち、コーディング・3dモデリング・動画制作・pc操作で中国系・オープン系のトップ水準。api料金は入力100万トークン0.8ドル・出力3.1ドルで、gpt-6.2 solの約3分の1。重みの公開は予定のみ。 大量の台本・説明文づくりや、エージェントに作業を任せる用途で、安く高性能なモデルを使いたい時の候補に。minimax のapiと開発者向け製品から使える。" style="border-left: 4px solid #00C9A7;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#00C9A7">🧠 AIプラットフォーム</span>
+          <span class="date-badge">📅 2026-12-03</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>MiniMax「M4」公開：動画制作・3D・PC操作に強い多モーダルの旗艦モデルを、大手の数分の1の値段で</h2>
+      <p class="summary">MiniMaxの新しい旗艦モデル。100万トークンの文脈を持ち、コーディング・3Dモデリング・動画制作・PC操作で中国系・オープン系のトップ水準。API料金は入力100万トークン0.8ドル・出力3.1ドルで、GPT-6.2 Solの約3分の1。重みの公開は予定のみ。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 大量の台本・説明文づくりや、エージェントに作業を任せる用途で、安く高性能なモデルを使いたい時の候補に。MiniMax のAPIと開発者向け製品から使える。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#E74C3C">🔴 開発者向け</span>
+        <span class="link">🔗 <a href="https://www.minimax.io/blog/m4" target="_blank" rel="noopener">MiniMax</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="動画制作" data-search="「dark studio」登場：撮った素材をaiが編集。動画の上にメモを書くだけで直してくれる  素材を渡すとaiエージェントが良いテイクを選び、無音を切り、校正済みの字幕を付けて下書きを作る新ツール。直したい所は再生画面の上にメモを書けば反映され、youtube・instagram・tiktok・x向けの尺違いも作る。product huntで12/3に公開。 話し手が1人の解説動画やsns用の切り抜きを、タイムラインを開かずに一次編集まで済ませたい時に。編集者は仕上げだけに集中できる。" style="border-left: 4px solid #FF6B35;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
+          <span class="date-badge">📅 2026-12-03</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>「Dark Studio」登場：撮った素材をAIが編集。動画の上にメモを書くだけで直してくれる</h2>
+      <p class="summary">素材を渡すとAIエージェントが良いテイクを選び、無音を切り、校正済みの字幕を付けて下書きを作る新ツール。直したい所は再生画面の上にメモを書けば反映され、YouTube・Instagram・TikTok・X向けの尺違いも作る。Product Huntで12/3に公開。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 話し手が1人の解説動画やSNS用の切り抜きを、タイムラインを開かずに一次編集まで済ませたい時に。編集者は仕上げだけに集中できる。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#3498DB">🔵 要登録（無料）</span>
+        <span class="link">🔗 <a href="https://www.hunted.space/product/dark-studio#20261203" target="_blank" rel="noopener">Product Hunt（hunted.space）</a></span>
+      </div>
+    </div>
+    <div class="card past-item" data-cat="音楽・音声" data-search="google「gemini 4 live / live translate」公開：声の応答が3倍速く、2,000種以上の声。翻訳アプリで70言語以上をほぼ同時通訳  gemini 4 live は、話しかけてから声が返るまでが約0.39秒と前の版の3倍以上速くなった。2,000種以上の声から選べる。gemini 4 live translate は70以上の言語で、訳し始めるまでの待ちがほぼ半分になった。 geminiアプリの gemini live で今日から使える。google翻訳アプリ（android/ios）では好きなイヤホンで同時通訳。海外の出演者・取材先とのやり取りや、多言語ナレーションの下見に。開発者は ai studio・live api でプレビュー（声の複製はapiの上位枠のみ）。" style="border-left: 4px solid #1DB954;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
@@ -164,7 +254,7 @@
         <span class="link">🔗 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener">Google公式ブログ</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="AIプラットフォーム" data-search="chatgpt の先回り型アシスタント「dots」が plus/pro/business で世界展開：slack や imessage からも頼める  自分から気づいて動く chatgpt のアシスタント「dots」が、plus・pro・business などに全世界で広がった。スマホの画面を作り直し、slack・imessage から呼べるようにした。米国の plus/pro では chatgpt wallet で支払いの代行もできる。 締め切りや素材の受け取りなど、追いかける用事を dots に任せておくと、先に知らせてくれる。slack から直接頼めるので、チームのやり取りの流れのまま使える。" style="border-left: 4px solid #00C9A7;">
+    <div class="card past-item" data-cat="AIプラットフォーム" data-search="chatgpt の先回り型アシスタント「dots」が plus/pro/business で世界展開：slack や imessage からも頼める  自分から気づいて動く chatgpt のアシスタント「dots」が、plus・pro・business などに全世界で広がった。スマホの画面を作り直し、slack・imessage から呼べるようにした。米国の plus/pro では chatgpt wallet で支払いの代行もできる。 締め切りや素材の受け取りなど、追いかける用事を dots に任せておくと、先に知らせてくれる。slack から直接頼めるので、チームのやり取りの流れのまま使える。" style="border-left: 4px solid #00C9A7;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#00C9A7">🧠 AIプラットフォーム</span>
@@ -182,7 +272,7 @@
         <span class="link">🔗 <a href="https://releasebot.io/updates/openai#dots-global-20261202" target="_blank" rel="noopener">OpenAI（releasebot）</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="ワークフロー自動化" data-search="zapier「next gen zaps」が公開ベータ（12/1〜）：claude や chatgpt に頼んで作った自動化を zapier で動かし続けられる  claude・chatgpt・cursor などに「こういう自動化を作って」と頼むと、その自動化（zap）を zapier に置いて動かし続けられる。壊れた zap を自動で直す機能もある。いままでの zap はそのまま動く。 素材の受け渡し・投稿予約・スプレッドシート更新など、毎回手でやっている作業を claude に話して自動化に。無料アカウントも公開ベータに入れ、12/31 まで pro の試用つき。大事すぎる作業はまだ任せない方がよい（zapier 自身の注意）。" style="border-left: 4px solid #F39C12;">
+    <div class="card past-item" data-cat="ワークフロー自動化" data-search="zapier「next gen zaps」が公開ベータ（12/1〜）：claude や chatgpt に頼んで作った自動化を zapier で動かし続けられる  claude・chatgpt・cursor などに「こういう自動化を作って」と頼むと、その自動化（zap）を zapier に置いて動かし続けられる。壊れた zap を自動で直す機能もある。いままでの zap はそのまま動く。 素材の受け渡し・投稿予約・スプレッドシート更新など、毎回手でやっている作業を claude に話して自動化に。無料アカウントも公開ベータに入れ、12/31 まで pro の試用つき。大事すぎる作業はまだ任せない方がよい（zapier 自身の注意）。" style="border-left: 4px solid #F39C12;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#F39C12">⚡ ワークフロー自動化</span>
