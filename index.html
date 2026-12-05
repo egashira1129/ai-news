@@ -133,8 +133,8 @@
 <input type="radio" name="tab" id="tabArchive" class="switch">
 <input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat6" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
 <div class="tabs">
-  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">5件</span></label>
-  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">580件</span></label>
+  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">4件</span></label>
+  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">584件</span></label>
 </div>
 
 <div class="controls" id="controls">
@@ -142,11 +142,83 @@
   <div class="search-box">
     <input type="text" id="searchInput" placeholder="🔍 キーワードで検索（例: Sora, 動画生成, 無料）">
   </div>
-  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (144)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (122)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (91)</label><label class="filter-btn" for="cat4">💻 コーディング (74)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (69)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (59)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (20)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
+  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (146)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (123)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (92)</label><label class="filter-btn" for="cat4">💻 コーディング (74)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (69)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (59)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (20)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
 </div>
 <div class="result-count" id="resultCount"></div>
 <div id="cardContainer">
-    <div class="card latest-item" data-cat="画像・デザイン" data-search="black forest labs「flux 3.1 image」公開：画像の生成も部分修正も約3秒、最大16mp（4k相当）  fluxの新しい画像モデル。1mpなら約3秒、16mpでも15秒以内で生成・編集でき、第三者の評価ではnano banana 2.1より上。マスクで範囲を指定した修正、複数の参照画像での一貫性、画像内の文字の書き換えに強い。 広告バナーや商品画像の差し替え・色違いを大量に回す時に。承認済みの画像の一部だけ直したい時も、他の部分を崩さず直せる。image studio かapi（速さ重視1枚約2.3円・品質重視約4.6円）で使える。" style="border-left: 4px solid #9B59B6;">
+    <div class="card latest-item" data-cat="動画制作" data-search="higgsfield「arena」公開（12/5）：動画モデルを名前を伏せて見比べた順位表。カメラワーク・演技・光の項目別の勝率も  higgsfield が動画生成モデルの公開ランキング「arena」を出した。同じ指示と参考画像で各モデルに動画を作らせ、社内のクリエイター陣がモデル名を伏せた2本ずつを見比べて選ぶ方式。総合点に加えて、カメラワーク・演技・光と質感などの項目ごとの勝率が見られる。画像・llm・音声の順位も今後出る予定。 higgsfield でどのモデルを使うか迷った時に、カットの狙い（カメラを動かしたい・人物の芝居を見せたい・光を作り込みたい）に合わせて項目別の勝率で選ぶ。試し打ちのクレジットを減らせる。12/16 には同社の無料ライブ講座（約5時間・youtube）もある。" style="border-left: 4px solid #FF6B35;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
+          <span class="date-badge">📅 2026-12-06</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>Higgsfield「Arena」公開（12/5）：動画モデルを名前を伏せて見比べた順位表。カメラワーク・演技・光の項目別の勝率も</h2>
+      <p class="summary">Higgsfield が動画生成モデルの公開ランキング「Arena」を出した。同じ指示と参考画像で各モデルに動画を作らせ、社内のクリエイター陣がモデル名を伏せた2本ずつを見比べて選ぶ方式。総合点に加えて、カメラワーク・演技・光と質感などの項目ごとの勝率が見られる。画像・LLM・音声の順位も今後出る予定。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> Higgsfield でどのモデルを使うか迷った時に、カットの狙い（カメラを動かしたい・人物の芝居を見せたい・光を作り込みたい）に合わせて項目別の勝率で選ぶ。試し打ちのクレジットを減らせる。12/16 には同社の無料ライブ講座（約5時間・YouTube）もある。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#27AE60">🟢 無料で今すぐ</span>
+        <span class="link">🔗 <a href="https://higgsfield.ai/arena#20261205" target="_blank" rel="noopener">Higgsfield Changelog</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="画像・デザイン" data-search="figma のエージェントに動画（mp4・50mbまで）を添付できるように：動画を見本にデザインや figma motion の動きを作れる  figma のエージェントのチャットに mp4 動画（50mbまで）を添付できるようになった。動画を見本にしてデザインを作ったり直したり、figma motion の動きの参考にしたりできる。今は figma design だけで、音声は読まず、動画をデザインに置くこともできない。 参考にしたい画面収録や動きの動画をそのまま渡して「この動きに近いアニメーションを作って」と頼む。言葉で説明しにくいモーションの共有が速くなる。" style="border-left: 4px solid #9B59B6;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#9B59B6">🎨 画像・デザイン</span>
+          <span class="date-badge">📅 2026-12-02</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>Figma のエージェントに動画（MP4・50MBまで）を添付できるように：動画を見本にデザインや Figma Motion の動きを作れる</h2>
+      <p class="summary">Figma のエージェントのチャットに MP4 動画（50MBまで）を添付できるようになった。動画を見本にしてデザインを作ったり直したり、Figma Motion の動きの参考にしたりできる。今は Figma Design だけで、音声は読まず、動画をデザインに置くこともできない。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 参考にしたい画面収録や動きの動画をそのまま渡して「この動きに近いアニメーションを作って」と頼む。言葉で説明しにくいモーションの共有が速くなる。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://www.figma.com/release-notes/#attach-videos-20261202" target="_blank" rel="noopener">Figma Release Notes（releasebot）</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="動画制作" data-search="kling 4.0 が 10bit hdr の動画を出せるように（runway の api で12/3から）：1080p・4k で hdr 書き出し  runway の api で kling 4.0 が 10bit hdr の動画を生成できるようになった。1080p と 4k で hdr を有効にすると hdr で出る。kling 公式では9月末から「近日対応」とされていた機能。なお、確認できたのは runway の api の更新記録だけで、kling 本体のアプリでの提供状況は未確認。 明暗差の大きいカット（夜景・逆光・ネオン）を hdr のまま編集・納品したい時に。hdr 対応の書き出しで、白飛び・黒つぶれを後から粘れる余地が増える。api なので、まずは開発者経由か api を使うツールで試す形。" style="border-left: 4px solid #FF6B35;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
+          <span class="date-badge">📅 2026-12-03</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>Kling 4.0 が 10bit HDR の動画を出せるように（Runway の API で12/3から）：1080p・4K で HDR 書き出し</h2>
+      <p class="summary">Runway の API で Kling 4.0 が 10bit HDR の動画を生成できるようになった。1080p と 4K で hdr を有効にすると HDR で出る。Kling 公式では9月末から「近日対応」とされていた機能。なお、確認できたのは Runway の API の更新記録だけで、Kling 本体のアプリでの提供状況は未確認。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 明暗差の大きいカット（夜景・逆光・ネオン）を HDR のまま編集・納品したい時に。HDR 対応の書き出しで、白飛び・黒つぶれを後から粘れる余地が増える。API なので、まずは開発者経由か API を使うツールで試す形。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#E74C3C">🔴 開発者向け</span>
+        <span class="link">🔗 <a href="https://releasebot.io/updates/runwayai#kling4-hdr-20261203" target="_blank" rel="noopener">Runway API（releasebot）</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="AIプラットフォーム" data-search="alibaba「qwen4-35b-a3b」を無料公開（12/4）：画像・動画も読める100万トークンのモデルが、手元のpcで動く  alibaba の qwen チームが qwen4 世代で初めての公開モデル「qwen4-35b-a3b」を出した。apache-2.0 で商用も無料。テキスト・画像・動画を入力でき、100万トークンの文脈を持つ。動かす時に使うのは3.8b分だけなので、gpu 1枚の pc でも動くと報告されている。 社外に出したくない素材（未公開の動画や台本）を手元の pc で読ませて、要約・書き起こし・カット候補の洗い出しに使う。lm studio や ollama など手元でモデルを動かす道具から試せる。" style="border-left: 4px solid #00C9A7;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#00C9A7">🧠 AIプラットフォーム</span>
+          <span class="date-badge">📅 2026-12-04</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>Alibaba「Qwen4-35B-A3B」を無料公開（12/4）：画像・動画も読める100万トークンのモデルが、手元のPCで動く</h2>
+      <p class="summary">Alibaba の Qwen チームが Qwen4 世代で初めての公開モデル「Qwen4-35B-A3B」を出した。Apache-2.0 で商用も無料。テキスト・画像・動画を入力でき、100万トークンの文脈を持つ。動かす時に使うのは3.8B分だけなので、GPU 1枚の PC でも動くと報告されている。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 社外に出したくない素材（未公開の動画や台本）を手元の PC で読ませて、要約・書き起こし・カット候補の洗い出しに使う。LM Studio や Ollama など手元でモデルを動かす道具から試せる。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#27AE60">🟢 無料で今すぐ</span>
+        <span class="link">🔗 <a href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener">Hugging Face Blog</a></span>
+      </div>
+    </div>
+    <div class="card past-item" data-cat="画像・デザイン" data-search="black forest labs「flux 3.1 image」公開：画像の生成も部分修正も約3秒、最大16mp（4k相当）  fluxの新しい画像モデル。1mpなら約3秒、16mpでも15秒以内で生成・編集でき、第三者の評価ではnano banana 2.1より上。マスクで範囲を指定した修正、複数の参照画像での一貫性、画像内の文字の書き換えに強い。 広告バナーや商品画像の差し替え・色違いを大量に回す時に。承認済みの画像の一部だけ直したい時も、他の部分を崩さず直せる。image studio かapi（速さ重視1枚約2.3円・品質重視約4.6円）で使える。" style="border-left: 4px solid #9B59B6;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#9B59B6">🎨 画像・デザイン</span>
@@ -164,7 +236,7 @@
         <span class="link">🔗 <a href="https://bfl.ai/blog/flux-3-1" target="_blank" rel="noopener">Black Forest Labs</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="マルチモーダル" data-search="google labs「pillowfort」公開：話しかけるだけで2d・3dのゲームを作れる。日本でも使える  gemini 4で動く、ブラウザ上のゲーム制作キャンバス。アイデアや手描きのスケッチ、他の人のゲームから始めて、遊びながら画面に丸や書き込みで直してほしい所を指示できる。リンクで共有、zipで書き出しも可能。日本を含む7か国で18歳以上に順次公開。 キャンペーン用のミニゲームや、インタラクティブな企画の試作をコードなしで作れる。自分で描いた素材をそのまま持ち込める（学習には使われない）。" style="border-left: 4px solid #E74C3C;">
+    <div class="card past-item" data-cat="マルチモーダル" data-search="google labs「pillowfort」公開：話しかけるだけで2d・3dのゲームを作れる。日本でも使える  gemini 4で動く、ブラウザ上のゲーム制作キャンバス。アイデアや手描きのスケッチ、他の人のゲームから始めて、遊びながら画面に丸や書き込みで直してほしい所を指示できる。リンクで共有、zipで書き出しも可能。日本を含む7か国で18歳以上に順次公開。 キャンペーン用のミニゲームや、インタラクティブな企画の試作をコードなしで作れる。自分で描いた素材をそのまま持ち込める（学習には使われない）。" style="border-left: 4px solid #E74C3C;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#E74C3C">🚀 マルチモーダル</span>
@@ -182,7 +254,7 @@
         <span class="link">🔗 <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/" target="_blank" rel="noopener">Google Labs</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="音楽・音声" data-search="microsoft「mai transcribe 2.5」公開：1時間の音声を6秒で文字起こし、1時間約15円  microsoftの音声認識モデルの新版。前の版より誤りが23%減り、65言語に対応、話者の聞き分けも向上。専門用語を最大1万語まで登録できる。主要な比較でscribe v3やgpt-transcribeより上位。 長尺動画のテロップ用の文字起こしや、会議・インタビューの書き起こしに。社名・人名・専門用語を辞書登録して精度を上げられる。microsoft foundry・openrouter・vercel等から使える（開発者向け）。" style="border-left: 4px solid #1DB954;">
+    <div class="card past-item" data-cat="音楽・音声" data-search="microsoft「mai transcribe 2.5」公開：1時間の音声を6秒で文字起こし、1時間約15円  microsoftの音声認識モデルの新版。前の版より誤りが23%減り、65言語に対応、話者の聞き分けも向上。専門用語を最大1万語まで登録できる。主要な比較でscribe v3やgpt-transcribeより上位。 長尺動画のテロップ用の文字起こしや、会議・インタビューの書き起こしに。社名・人名・専門用語を辞書登録して精度を上げられる。microsoft foundry・openrouter・vercel等から使える（開発者向け）。" style="border-left: 4px solid #1DB954;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
@@ -200,7 +272,7 @@
         <span class="link">🔗 <a href="https://microsoft.ai/news/mai-transcribe-2-5/" target="_blank" rel="noopener">Microsoft AI</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="AIプラットフォーム" data-search="minimax「m4」公開：動画制作・3d・pc操作に強い多モーダルの旗艦モデルを、大手の数分の1の値段で  minimaxの新しい旗艦モデル。100万トークンの文脈を持ち、コーディング・3dモデリング・動画制作・pc操作で中国系・オープン系のトップ水準。api料金は入力100万トークン0.8ドル・出力3.1ドルで、gpt-6.2 solの約3分の1。重みの公開は予定のみ。 大量の台本・説明文づくりや、エージェントに作業を任せる用途で、安く高性能なモデルを使いたい時の候補に。minimax のapiと開発者向け製品から使える。" style="border-left: 4px solid #00C9A7;">
+    <div class="card past-item" data-cat="AIプラットフォーム" data-search="minimax「m4」公開：動画制作・3d・pc操作に強い多モーダルの旗艦モデルを、大手の数分の1の値段で  minimaxの新しい旗艦モデル。100万トークンの文脈を持ち、コーディング・3dモデリング・動画制作・pc操作で中国系・オープン系のトップ水準。api料金は入力100万トークン0.8ドル・出力3.1ドルで、gpt-6.2 solの約3分の1。重みの公開は予定のみ。 大量の台本・説明文づくりや、エージェントに作業を任せる用途で、安く高性能なモデルを使いたい時の候補に。minimax のapiと開発者向け製品から使える。" style="border-left: 4px solid #00C9A7;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#00C9A7">🧠 AIプラットフォーム</span>
@@ -218,7 +290,7 @@
         <span class="link">🔗 <a href="https://www.minimax.io/blog/m4" target="_blank" rel="noopener">MiniMax</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="動画制作" data-search="「dark studio」登場：撮った素材をaiが編集。動画の上にメモを書くだけで直してくれる  素材を渡すとaiエージェントが良いテイクを選び、無音を切り、校正済みの字幕を付けて下書きを作る新ツール。直したい所は再生画面の上にメモを書けば反映され、youtube・instagram・tiktok・x向けの尺違いも作る。product huntで12/3に公開。 話し手が1人の解説動画やsns用の切り抜きを、タイムラインを開かずに一次編集まで済ませたい時に。編集者は仕上げだけに集中できる。" style="border-left: 4px solid #FF6B35;">
+    <div class="card past-item" data-cat="動画制作" data-search="「dark studio」登場：撮った素材をaiが編集。動画の上にメモを書くだけで直してくれる  素材を渡すとaiエージェントが良いテイクを選び、無音を切り、校正済みの字幕を付けて下書きを作る新ツール。直したい所は再生画面の上にメモを書けば反映され、youtube・instagram・tiktok・x向けの尺違いも作る。product huntで12/3に公開。 話し手が1人の解説動画やsns用の切り抜きを、タイムラインを開かずに一次編集まで済ませたい時に。編集者は仕上げだけに集中できる。" style="border-left: 4px solid #FF6B35;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
