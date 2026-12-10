@@ -133,8 +133,8 @@
 <input type="radio" name="tab" id="tabArchive" class="switch">
 <input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat6" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
 <div class="tabs">
-  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">2件</span></label>
-  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">586件</span></label>
+  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">4件</span></label>
+  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">590件</span></label>
 </div>
 
 <div class="controls" id="controls">
@@ -142,11 +142,83 @@
   <div class="search-box">
     <input type="text" id="searchInput" placeholder="🔍 キーワードで検索（例: Sora, 動画生成, 無料）">
   </div>
-  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (147)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (123)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (92)</label><label class="filter-btn" for="cat4">💻 コーディング (74)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (69)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (60)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (20)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
+  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (148)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (123)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (94)</label><label class="filter-btn" for="cat4">💻 コーディング (75)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (69)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (60)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (20)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
 </div>
 <div class="result-count" id="resultCount"></div>
 <div id="cardContainer">
-    <div class="card latest-item" data-cat="動画制作" data-search="google labs「pomelli」に動画3種：写真数枚から縦型のpr動画、撮りっぱなし素材からハイライト、静止画をループ動画に  googleの無料マーケ素材ツールpomelliに動画機能が3つ入った。①店や商品の写真数枚から、ブランドの色・フォントで文字と音楽が入った縦型の複数カットpr動画 ②スマホで撮った素材から良い所を拾ってつなぐハイライト（字幕・音楽は任意）③静止画を短いループ動画にしてsns用に。 広告やsns用の縦動画のたたき台づくりに。商品写真を入れるだけで、ブランド色に合わせた尺の短いpr動画が出るので、量産の初稿や構成案の確認に使える。英語のみ・18歳以上・pomelli対応国だけで、日本で使えるかは要確認。" style="border-left: 4px solid #FF6B35;">
+    <div class="card latest-item" data-cat="画像・デザイン" data-search="google「nano banana 3」公開（12/8）：画像を背景・物・文字のレイヤーに分けて、そこだけ直せる。透過背景・8kまで拡大も  googleの新しい画像生成・編集モデル。画像の中の物をタップや指示で切り分けてその部分だけ編集でき、背景・物・文字を編集できるレイヤーに分けられる。色はカラーコード、文字はフォント名で指定して差し替え可能。透過背景での生成と被写体の切り抜き、4k・8kへの拡大、色やフォントを覚えさせる「カスタムスタイル」にも対応。 geminiアプリで18歳以上なら無料でも使える（枚数の上限はプランで違う。1回4枚、pro/ultraは10枚まで）。サムネやバナーの文字だけ・色だけの直し、透過素材づくり、商品やキャラを保ったままの差分づくりに。apiとflowではsvg書き出しも。" style="border-left: 4px solid #9B59B6;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#9B59B6">🎨 画像・デザイン</span>
+          <span class="date-badge">📅 2026-12-08</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+      </div>
+      <h2>Google「Nano Banana 3」公開（12/8）：画像を背景・物・文字のレイヤーに分けて、そこだけ直せる。透過背景・8Kまで拡大も</h2>
+      <p class="summary">Googleの新しい画像生成・編集モデル。画像の中の物をタップや指示で切り分けてその部分だけ編集でき、背景・物・文字を編集できるレイヤーに分けられる。色はカラーコード、文字はフォント名で指定して差し替え可能。透過背景での生成と被写体の切り抜き、4K・8Kへの拡大、色やフォントを覚えさせる「カスタムスタイル」にも対応。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> Geminiアプリで18歳以上なら無料でも使える（枚数の上限はプランで違う。1回4枚、Pro/Ultraは10枚まで）。サムネやバナーの文字だけ・色だけの直し、透過素材づくり、商品やキャラを保ったままの差分づくりに。APIとFlowではSVG書き出しも。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#27AE60">🟢 無料枠あり</span>
+        <span class="link">🔗 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener">Google 公式ブログ</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="画像・デザイン" data-search="canva のaiエージェント「cora」公開（12/8）：頼むと資料・sns投稿・サイト・名刺までプロジェクト一式を作る  canvaの新しいaiエージェント。1つの依頼から、資料・sns投稿・webサイト・名刺などをまとめて組み立て、できた物はそのままcanvaで編集できる。考える深さは3段階から選べ、裏で作業を続けさせることも可能。サイトやpdfからブランドキットを作る機能、slack・gmail・zoomなどとの連携も付く。 無料・proプランから順次展開中（対象プランは公式記事内で表記にゆれあり。国ごとの展開状況は未確認なので、canvaを開いて出ていれば使える）。告知一式（バナー・投稿・スライド）のたたき台を一度に作らせて、人が仕上げる使い方に。" style="border-left: 4px solid #9B59B6;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#9B59B6">🎨 画像・デザイン</span>
+          <span class="date-badge">📅 2026-12-08</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>Canva のAIエージェント「Cora」公開（12/8）：頼むと資料・SNS投稿・サイト・名刺までプロジェクト一式を作る</h2>
+      <p class="summary">Canvaの新しいAIエージェント。1つの依頼から、資料・SNS投稿・Webサイト・名刺などをまとめて組み立て、できた物はそのままCanvaで編集できる。考える深さは3段階から選べ、裏で作業を続けさせることも可能。サイトやPDFからブランドキットを作る機能、Slack・Gmail・Zoomなどとの連携も付く。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 無料・Proプランから順次展開中（対象プランは公式記事内で表記にゆれあり。国ごとの展開状況は未確認なので、Canvaを開いて出ていれば使える）。告知一式（バナー・投稿・スライド）のたたき台を一度に作らせて、人が仕上げる使い方に。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#E67E22">🟠 ベータ版・順次公開</span>
+        <span class="link">🔗 <a href="https://www.canva.com/newsroom/news/cora-ai-creative-partner/" target="_blank" rel="noopener">Canva 公式</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="動画制作" data-search="alibaba の動画生成モデル「happywan」がapiで公開（12/7）：最長45秒・1080p、参照動画や動画の延長にも対応  alibabaのwanとhappyhorseの流れをくむ新しい動画生成モデル。文章から動画、画像から動画（最初・最後のコマ指定）、参照動画からの生成、動画の延長を1つのモデルでこなす。解像度は480p／720p／1080p、長さは最長45秒。速さ重視の「happywan-prime」も同日に追加。 今はalibaba cloudのmodel studio（api）で使える開発者向けの段階。値段は公式の一覧で確認できず。higgsfieldなどのツールにhappyhorseの時と同じように入ってくる可能性があるので、入ったら長尺ワンカットの素材づくりで試したい。" style="border-left: 4px solid #FF6B35;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
+          <span class="date-badge">📅 2026-12-07</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>Alibaba の動画生成モデル「HappyWan」がAPIで公開（12/7）：最長45秒・1080p、参照動画や動画の延長にも対応</h2>
+      <p class="summary">AlibabaのWanとHappyHorseの流れをくむ新しい動画生成モデル。文章から動画、画像から動画（最初・最後のコマ指定）、参照動画からの生成、動画の延長を1つのモデルでこなす。解像度は480p／720p／1080p、長さは最長45秒。速さ重視の「happywan-prime」も同日に追加。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 今はAlibaba CloudのModel Studio（API）で使える開発者向けの段階。値段は公式の一覧で確認できず。HiggsfieldなどのツールにHappyHorseの時と同じように入ってくる可能性があるので、入ったら長尺ワンカットの素材づくりで試したい。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#E74C3C">🔴 開発者向け</span>
+        <span class="link">🔗 <a href="https://www.alibabacloud.com/help/en/model-studio/newly-released-models#happywan-20261207" target="_blank" rel="noopener">Alibaba Cloud 公式</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="コーディング" data-search="github「copilot fusion」が全プランで正式公開（12/7）：やり取りごとに一番合うモデルを自動で選ぶ  github copilotのエージェント作業で、1回のやり取りごとに使うモデル・進め方・考える深さを自動で選ぶ機能が、全プランで正式に使えるようになった。高いモデルを使いっぱなしにするより大幅に安く済むとされる。料金は実際に使われたモデルごとの通常料金で、有料プランは12/31までfusion経由のモデル費用が30%引き。 copilotのモデル選びで「fusion」を選ぶだけ。どのモデルにするか迷わず任せたい人や、費用を抑えたい開発作業向け。（中身は日本語の解説記事経由で確認。github公式記事は未読）" style="border-left: 4px solid #0099FF;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#0099FF">💻 コーディング</span>
+          <span class="date-badge">📅 2026-12-07</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>GitHub「Copilot Fusion」が全プランで正式公開（12/7）：やり取りごとに一番合うモデルを自動で選ぶ</h2>
+      <p class="summary">GitHub Copilotのエージェント作業で、1回のやり取りごとに使うモデル・進め方・考える深さを自動で選ぶ機能が、全プランで正式に使えるようになった。高いモデルを使いっぱなしにするより大幅に安く済むとされる。料金は実際に使われたモデルごとの通常料金で、有料プランは12/31までFusion経由のモデル費用が30%引き。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> Copilotのモデル選びで「Fusion」を選ぶだけ。どのモデルにするか迷わず任せたい人や、費用を抑えたい開発作業向け。（中身は日本語の解説記事経由で確認。GitHub公式記事は未読）
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost" target="_blank" rel="noopener">GitHub 公式（tech-noisy 経由）</a></span>
+      </div>
+    </div>
+    <div class="card past-item" data-cat="動画制作" data-search="google labs「pomelli」に動画3種：写真数枚から縦型のpr動画、撮りっぱなし素材からハイライト、静止画をループ動画に  googleの無料マーケ素材ツールpomelliに動画機能が3つ入った。①店や商品の写真数枚から、ブランドの色・フォントで文字と音楽が入った縦型の複数カットpr動画 ②スマホで撮った素材から良い所を拾ってつなぐハイライト（字幕・音楽は任意）③静止画を短いループ動画にしてsns用に。 広告やsns用の縦動画のたたき台づくりに。商品写真を入れるだけで、ブランド色に合わせた尺の短いpr動画が出るので、量産の初稿や構成案の確認に使える。英語のみ・18歳以上・pomelli対応国だけで、日本で使えるかは要確認。" style="border-left: 4px solid #FF6B35;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
@@ -164,7 +236,7 @@
         <span class="link">🔗 <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/#video-20261207" target="_blank" rel="noopener">Google公式ブログ</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="音楽・音声" data-search="elevenlabs「audio effects」：生成した声に電話・無線・部屋の響き・環境音・距離感をその場で付けられる  elevencreativeの声生成に、5つの調整（通す機器＝電話・無線・古いラジオなど／周りの音＝雑踏・雨・キーボード音など／部屋の響き＝狭い部屋〜大聖堂／マイクからの距離／左右の位置）が入った。dawやプラグイン無しで、生成と同時に音作りまで済む。 ナレーションや劇中の声を、別の音声編集ソフトに持っていかずに「電話越し」「遠くから呼ぶ声」「カフェの中」などに仕上げられる。text to speech・agents・flows・apiで使えるので、同じ音作りを量産にもそのまま使える。" style="border-left: 4px solid #1DB954;">
+    <div class="card past-item" data-cat="音楽・音声" data-search="elevenlabs「audio effects」：生成した声に電話・無線・部屋の響き・環境音・距離感をその場で付けられる  elevencreativeの声生成に、5つの調整（通す機器＝電話・無線・古いラジオなど／周りの音＝雑踏・雨・キーボード音など／部屋の響き＝狭い部屋〜大聖堂／マイクからの距離／左右の位置）が入った。dawやプラグイン無しで、生成と同時に音作りまで済む。 ナレーションや劇中の声を、別の音声編集ソフトに持っていかずに「電話越し」「遠くから呼ぶ声」「カフェの中」などに仕上げられる。text to speech・agents・flows・apiで使えるので、同じ音作りを量産にもそのまま使える。" style="border-left: 4px solid #1DB954;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
