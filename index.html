@@ -133,8 +133,8 @@
 <input type="radio" name="tab" id="tabArchive" class="switch">
 <input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat6" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
 <div class="tabs">
-  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">2件</span></label>
-  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">596件</span></label>
+  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">6件</span></label>
+  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">602件</span></label>
 </div>
 
 <div class="controls" id="controls">
@@ -142,11 +142,119 @@
   <div class="search-box">
     <input type="text" id="searchInput" placeholder="🔍 キーワードで検索（例: Sora, 動画生成, 無料）">
   </div>
-  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (150)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (124)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (95)</label><label class="filter-btn" for="cat4">💻 コーディング (75)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (70)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (61)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (20)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
+  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (152)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (126)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (95)</label><label class="filter-btn" for="cat4">💻 コーディング (75)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (70)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (62)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (21)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
 </div>
 <div class="result-count" id="resultCount"></div>
 <div id="cardContainer">
-    <div class="card latest-item" data-cat="AIプラットフォーム" data-search="openai「gpt-6.3 astra」（12/11）：音声・動画をそのまま理解し、動画やアニメの作成・修正も上達した新モデル  gpt-6.2 astra の後継。音声と動画を文字や画像と同じように直接読み取れるようになり、絵コンテに沿った動画・アニメーションの作成や細かい直しが上手くなった。codex と api では1つの依頼に数時間〜1日以上かけて取り組む「persistent mode」も追加。chatgpt の利用量は plus・pro・business で前モデルの3倍、api 価格は据え置き（100万トークンあたり入力$8／出力$40）。 撮った動画や音声をそのまま渡して、内容の要約・カット案・テロップ案を出させる。絵コンテを渡してアニメーションの叩き台を作らせ、細部を言葉で直していく。長い作業は codex の persistent mode に任せる。" style="border-left: 4px solid #00C9A7;">
+    <div class="card latest-item" data-cat="音楽・音声" data-search="suno v6.1／v6.1-wild：ボーカルがくっきり、長いプロンプトや[演出指示]に素直に従うように  sunoの新モデルv6.1が有料会員に順次公開。ボーカルの明瞭さ、長い曲での音の劣化、楽器のクリアさ、ステムの混ざりが改善し、長いプロンプトや角括弧の演出指示への追従も良くなった。v6.1-wildは旋律・楽器・音色の幅を広げた実験寄りモデル。 bgmやジングルを作る時、[intro: soft piano] のような指示がそのまま効きやすくなる。ボーカル入りの曲はv6.1、ネタ出しや変わった音色が欲しい時はv6.1-wildと使い分ける。ステムを分けてpremiereで混ぜる時も音が濁りにくい。" style="border-left: 4px solid #1DB954;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
+          <span class="date-badge">📅 2026-12-14</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+      </div>
+      <h2>Suno v6.1／v6.1-wild：ボーカルがくっきり、長いプロンプトや[演出指示]に素直に従うように</h2>
+      <p class="summary">Sunoの新モデルv6.1が有料会員に順次公開。ボーカルの明瞭さ、長い曲での音の劣化、楽器のクリアさ、ステムの混ざりが改善し、長いプロンプトや角括弧の演出指示への追従も良くなった。v6.1-wildは旋律・楽器・音色の幅を広げた実験寄りモデル。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> BGMやジングルを作る時、[Intro: soft piano] のような指示がそのまま効きやすくなる。ボーカル入りの曲はv6.1、ネタ出しや変わった音色が欲しい時はv6.1-wildと使い分ける。ステムを分けてPremiereで混ぜる時も音が濁りにくい。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration" target="_blank" rel="noopener">Suno公式ブログ</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="動画制作" data-search="pixverse v7：1回で最大60秒・2k・音声付きの動画、台詞やカットをタイムスタンプで指定  pixverseの新フラッグシップ動画モデルv7が公開。1回の生成で最大60秒・2kの動画をネイティブ音声付きで作れ、プロンプト内のタイムスタンプで台詞・カメラ・カット・vfxを指定できる。ストーリーボード・サウンドトラック・既存映像を参照に使える。 広告やsns用の30〜60秒尺を、つなぎ合わせずに1本で出せる。『0:05 カメラが寄る、0:12 カット』のように時間で演出を書けば、絵コンテ通りの尺組みが作りやすい。手持ちの映像や曲を参照にしてトーンを合わせるのも可。" style="border-left: 4px solid #FF6B35;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
+          <span class="date-badge">📅 2026-12-14</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>PixVerse V7：1回で最大60秒・2K・音声付きの動画、台詞やカットをタイムスタンプで指定</h2>
+      <p class="summary">PixVerseの新フラッグシップ動画モデルV7が公開。1回の生成で最大60秒・2Kの動画をネイティブ音声付きで作れ、プロンプト内のタイムスタンプで台詞・カメラ・カット・VFXを指定できる。ストーリーボード・サウンドトラック・既存映像を参照に使える。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 広告やSNS用の30〜60秒尺を、つなぎ合わせずに1本で出せる。『0:05 カメラが寄る、0:12 カット』のように時間で演出を書けば、絵コンテ通りの尺組みが作りやすい。手持ちの映像や曲を参照にしてトーンを合わせるのも可。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#27AE60">🟢 無料枠あり</span>
+        <span class="link">🔗 <a href="https://www.producthunt.com/products/pixverse#pixverse-v7-20261214" target="_blank" rel="noopener">Product Hunt（PixVerse公式の掲載。公式ブログは未掲載）</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="AIプラットフォーム" data-search="chatgpt for mac「skydive」：画面を見てmacのアプリ操作を案内・代行してくれる  macos版chatgptに、画面を見ながらmacのアプリ操作のやり方を案内したり、代わりに実行したりする機能skydiveが追加。音声でも文字でも頼め、途中でstopで止められる。pro（eea・英国・スイス除く）とbusinessのpremium seatに段階的に公開。 premiereや書き出し設定、finderでのファイル整理など、手順が多い作業を声で頼んで代わりにやってもらう。初めて触るアプリで『このボタンどこ？』を画面を見ながら教えてもらう使い方も。" style="border-left: 4px solid #00C9A7;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#00C9A7">🧠 AIプラットフォーム</span>
+          <span class="date-badge">📅 2026-12-14</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>ChatGPT for Mac「Skydive」：画面を見てMacのアプリ操作を案内・代行してくれる</h2>
+      <p class="summary">macOS版ChatGPTに、画面を見ながらMacのアプリ操作のやり方を案内したり、代わりに実行したりする機能Skydiveが追加。音声でも文字でも頼め、途中でStopで止められる。Pro（EEA・英国・スイス除く）とBusinessのPremium seatに段階的に公開。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> Premiereや書き出し設定、Finderでのファイル整理など、手順が多い作業を声で頼んで代わりにやってもらう。初めて触るアプリで『このボタンどこ？』を画面を見ながら教えてもらう使い方も。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://help.openai.com/en/articles/20001745#skydive-20261214" target="_blank" rel="noopener">OpenAI ヘルプ（ChatGPTリリースノート）</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="AIプラットフォーム" data-search="claudeでスマホのホーム画面ウィジェットを作れるように（ios/android・ベータ）  claudeに頼むだけで、iphone・ipad・androidのホーム画面用ウィジェットを作れるようになった。次の会議と参加ボタン、締切までのカウントダウン、スコアボードなどを、つないだアプリやwebの情報で15〜60分ごとに更新する。pro/max/ultraでベータ提供。 撮影や納品のカウントダウン、今日の案件一覧、次の打ち合わせなどを、アプリを開かずにホーム画面で見られるようにする。『納品日までの残り日数を出すウィジェット作って』と頼むだけ。" style="border-left: 4px solid #00C9A7;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#00C9A7">🧠 AIプラットフォーム</span>
+          <span class="date-badge">📅 2026-12-14</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>Claudeでスマホのホーム画面ウィジェットを作れるように（iOS/Android・ベータ）</h2>
+      <p class="summary">Claudeに頼むだけで、iPhone・iPad・Androidのホーム画面用ウィジェットを作れるようになった。次の会議と参加ボタン、締切までのカウントダウン、スコアボードなどを、つないだアプリやWebの情報で15〜60分ごとに更新する。Pro/Max/Ultraでベータ提供。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 撮影や納品のカウントダウン、今日の案件一覧、次の打ち合わせなどを、アプリを開かずにホーム画面で見られるようにする。『納品日までの残り日数を出すウィジェット作って』と頼むだけ。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#E67E22">🟠 ベータ版・順次公開</span>
+        <span class="link">🔗 <a href="https://claude.com/resources/articles/make-widgets" target="_blank" rel="noopener">Claude公式</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="マルチモーダル" data-search="gemini live がエージェント化：通話を切っても作業を続け、docs/sheetsへ整理まで  gemini liveが複数タスクを並行で進め、通話を切ったり画面をロックしたりした後もバックグラウンドで作業を続けて完了を知らせるようになった。カメラや画面共有で見せた内容をgoogle docs/sheetsに整理することも可能。無料・70以上の言語でandroid/iosに世界展開（英国・eea除く）。 ロケハン中にカメラで現場を見せながら話し、機材リストや撮影メモをsheetsにまとめてもらう。話し終わってスマホをしまっても整理は続く。※日本語が対象言語に入っているかは記事に明記なし。" style="border-left: 4px solid #E74C3C;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#E74C3C">🚀 マルチモーダル</span>
+          <span class="date-badge">📅 2026-12-14</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>Gemini Live がエージェント化：通話を切っても作業を続け、Docs/Sheetsへ整理まで</h2>
+      <p class="summary">Gemini Liveが複数タスクを並行で進め、通話を切ったり画面をロックしたりした後もバックグラウンドで作業を続けて完了を知らせるようになった。カメラや画面共有で見せた内容をGoogle Docs/Sheetsに整理することも可能。無料・70以上の言語でAndroid/iOSに世界展開（英国・EEA除く）。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> ロケハン中にカメラで現場を見せながら話し、機材リストや撮影メモをSheetsにまとめてもらう。話し終わってスマホをしまっても整理は続く。※日本語が対象言語に入っているかは記事に明記なし。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#27AE60">🟢 無料で今すぐ</span>
+        <span class="link">🔗 <a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/" target="_blank" rel="noopener">Google公式ブログ</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="動画制作" data-search="lumier：アイデアを言うだけで企画・ショット生成・音楽・ナレーション・編集までやる動画スタジオ  新興のエージェント型動画スタジオ。アイデアを伝えると、動画の企画、ショットの生成、音楽・ナレーション・効果の作成、全体の編集までを通しで行う。修正はテキストや音声で指示できる。無料枠あり。 広告やsns動画のたたき台を丸ごと1本出させ、構成案のすり合わせに使う。『2カット目をもっと明るく』のように口頭で直していける。" style="border-left: 4px solid #FF6B35;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
+          <span class="date-badge">📅 2026-12-14</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>Lumier：アイデアを言うだけで企画・ショット生成・音楽・ナレーション・編集までやる動画スタジオ</h2>
+      <p class="summary">新興のエージェント型動画スタジオ。アイデアを伝えると、動画の企画、ショットの生成、音楽・ナレーション・効果の作成、全体の編集までを通しで行う。修正はテキストや音声で指示できる。無料枠あり。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 広告やSNS動画のたたき台を丸ごと1本出させ、構成案のすり合わせに使う。『2カット目をもっと明るく』のように口頭で直していける。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#27AE60">🟢 無料枠あり</span>
+        <span class="link">🔗 <a href="https://www.producthunt.com/products/lumier" target="_blank" rel="noopener">Product Hunt</a></span>
+      </div>
+    </div>
+    <div class="card past-item" data-cat="AIプラットフォーム" data-search="openai「gpt-6.3 astra」（12/11）：音声・動画をそのまま理解し、動画やアニメの作成・修正も上達した新モデル  gpt-6.2 astra の後継。音声と動画を文字や画像と同じように直接読み取れるようになり、絵コンテに沿った動画・アニメーションの作成や細かい直しが上手くなった。codex と api では1つの依頼に数時間〜1日以上かけて取り組む「persistent mode」も追加。chatgpt の利用量は plus・pro・business で前モデルの3倍、api 価格は据え置き（100万トークンあたり入力$8／出力$40）。 撮った動画や音声をそのまま渡して、内容の要約・カット案・テロップ案を出させる。絵コンテを渡してアニメーションの叩き台を作らせ、細部を言葉で直していく。長い作業は codex の persistent mode に任せる。" style="border-left: 4px solid #00C9A7;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#00C9A7">🧠 AIプラットフォーム</span>
@@ -164,7 +272,7 @@
         <span class="link">🔗 <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">OpenAI</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="画像・デザイン" data-search="figma（12/10）：エージェントがプロトタイプを組める。モーションの時間・イージングも変数で管理  キャンバス上の figma エージェントが、フレーム間のつなぎやインタラクティブなコンポーネントを作ってプロトタイプを組み立て・編集できるようになった。figma の mcp 経由で codex や cursor からもプロトタイプを読み書きでき、動きをコードに変換できる。所要時間・イージング・遅延を変数にでき、モーションは操作なしで自動再生・ループする。 lp やアプリの画面遷移を言葉で頼んでプロトタイプにする。動きの速さやイージングを変数でそろえて、チームで同じ質感に保つ。できた動きを codex や cursor でそのままコードに起こす。" style="border-left: 4px solid #9B59B6;">
+    <div class="card past-item" data-cat="画像・デザイン" data-search="figma（12/10）：エージェントがプロトタイプを組める。モーションの時間・イージングも変数で管理  キャンバス上の figma エージェントが、フレーム間のつなぎやインタラクティブなコンポーネントを作ってプロトタイプを組み立て・編集できるようになった。figma の mcp 経由で codex や cursor からもプロトタイプを読み書きでき、動きをコードに変換できる。所要時間・イージング・遅延を変数にでき、モーションは操作なしで自動再生・ループする。 lp やアプリの画面遷移を言葉で頼んでプロトタイプにする。動きの速さやイージングを変数でそろえて、チームで同じ質感に保つ。できた動きを codex や cursor でそのままコードに起こす。" style="border-left: 4px solid #9B59B6;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#9B59B6">🎨 画像・デザイン</span>
