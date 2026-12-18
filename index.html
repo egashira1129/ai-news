@@ -77,8 +77,8 @@
   #tabArchive:checked ~ #cat2:checked ~ #cardContainer .card:not([data-cat="AIプラットフォーム"]) { display: none; }
   #tabArchive:checked ~ #cat3:checked ~ #cardContainer .card:not([data-cat="画像・デザイン"]) { display: none; }
   #tabArchive:checked ~ #cat4:checked ~ #cardContainer .card:not([data-cat="コーディング"]) { display: none; }
-  #tabArchive:checked ~ #cat5:checked ~ #cardContainer .card:not([data-cat="ワークフロー自動化"]) { display: none; }
-  #tabArchive:checked ~ #cat6:checked ~ #cardContainer .card:not([data-cat="音楽・音声"]) { display: none; }
+  #tabArchive:checked ~ #cat5:checked ~ #cardContainer .card:not([data-cat="音楽・音声"]) { display: none; }
+  #tabArchive:checked ~ #cat6:checked ~ #cardContainer .card:not([data-cat="ワークフロー自動化"]) { display: none; }
   #tabArchive:checked ~ #cat7:checked ~ #cardContainer .card:not([data-cat="マルチモーダル"]) { display: none; }
   #tabArchive:checked ~ #cat8:checked ~ #cardContainer .card:not([data-cat="開発者向け"]) { display: none; }
   #cat0:checked ~ .controls label[for="cat0"], #cat1:checked ~ .controls label[for="cat1"], #cat2:checked ~ .controls label[for="cat2"], #cat3:checked ~ .controls label[for="cat3"], #cat4:checked ~ .controls label[for="cat4"], #cat5:checked ~ .controls label[for="cat5"], #cat6:checked ~ .controls label[for="cat6"], #cat7:checked ~ .controls label[for="cat7"], #cat8:checked ~ .controls label[for="cat8"] { background: #58a6ff; color: #fff; border-color: #58a6ff; }
@@ -131,10 +131,10 @@
 
 <input type="radio" name="tab" id="tabLatest" class="switch" checked>
 <input type="radio" name="tab" id="tabArchive" class="switch">
-<input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat6" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
+<input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat6" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
 <div class="tabs">
   <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">7件</span></label>
-  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">615件</span></label>
+  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">622件</span></label>
 </div>
 
 <div class="controls" id="controls">
@@ -142,11 +142,137 @@
   <div class="search-box">
     <input type="text" id="searchInput" placeholder="🔍 キーワードで検索（例: Sora, 動画生成, 無料）">
   </div>
-  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (156)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (126)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (97)</label><label class="filter-btn" for="cat4">💻 コーディング (77)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (70)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (67)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (21)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
+  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (157)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (127)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (98)</label><label class="filter-btn" for="cat4">💻 コーディング (78)</label><label class="filter-btn" for="cat5">🎵 音楽・音声 (70)</label><label class="filter-btn" for="cat6">⚡ ワークフロー自動化 (70)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (21)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
 </div>
 <div class="result-count" id="resultCount"></div>
 <div id="cardContainer">
-    <div class="card latest-item" data-cat="動画制作" data-search="meta「muse video 2」「muse image 2」：音声付きで1本30秒・複数シーンの長尺・同じキャラを保ったまま動画を作れる  metaが動画・画像生成の新モデルを公開。1クリップ最大30秒で音声も同期して生成、複数シーンをつないだ長めの動画、既存動画の延長、キーフレーム単位の編集に対応。参照画像から同じキャラクター・同じ画風を保てる。画像側も人物・商品・イラストの品質が上がった。 museアプリのほか、instagram（ストーリーの動画エフェクト）・edits・meta aiチャットで使える。広告ならadvantage+クリエイティブとads creative studioで商品動画のバリエーション作りに。開発者はmeta model apiから。対象国・料金は未記載で、順次拡大予定。" style="border-left: 4px solid #FF6B35;">
+    <div class="card latest-item" data-cat="音楽・音声" data-search="suno アプリに「spin」：曲をいじりながら、その場で次の曲を作っていく新しい作り方  気分・ジャンルのプリセットや自分の曲・プレイリストを起点に、ボーカル差し替え・テンポ・歌詞・楽器の追加や、低音・ピアノの強さをスライダーで動かして、次の曲を生成できる。既存曲を別ジャンルにリミックスすることも可能。 bgmの方向性を探るとき、手持ちの曲から「もう少し速く・ピアノ強め」とつまみで寄せていける。プロンプトを書き直すより早く候補を出せる。" style="border-left: 4px solid #1DB954;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
+          <span class="date-badge">📅 2026-12-17</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>Suno アプリに「Spin」：曲をいじりながら、その場で次の曲を作っていく新しい作り方</h2>
+      <p class="summary">気分・ジャンルのプリセットや自分の曲・プレイリストを起点に、ボーカル差し替え・テンポ・歌詞・楽器の追加や、低音・ピアノの強さをスライダーで動かして、次の曲を生成できる。既存曲を別ジャンルにリミックスすることも可能。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> BGMの方向性を探るとき、手持ちの曲から「もう少し速く・ピアノ強め」とつまみで寄せていける。プロンプトを書き直すより早く候補を出せる。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#27AE60">🟢 無料枠あり</span>
+        <span class="link">🔗 <a href="https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno" target="_blank" rel="noopener">Suno公式ブログ</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="音楽・音声" data-search="runway に音楽生成「ace music 1.0」：好きな曲調で作って、コード譜・楽譜・midiにも変換  runway の中で任意のスタイルの曲を生成し、mp3/wav/flac で書き出せるようになった。どの曲にも「transcribe music」ボタンがあり、コード譜・楽譜・midi を作れる。 runway で作った映像に、同じ画面でbgmまで用意できる。midiに落とせるので、dawで手直しして仕上げる流れにも乗せやすい。" style="border-left: 4px solid #1DB954;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
+          <span class="date-badge">📅 2026-12-16</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>Runway に音楽生成「ACE Music 1.0」：好きな曲調で作って、コード譜・楽譜・MIDIにも変換</h2>
+      <p class="summary">Runway の中で任意のスタイルの曲を生成し、mp3/wav/flac で書き出せるようになった。どの曲にも「Transcribe Music」ボタンがあり、コード譜・楽譜・MIDI を作れる。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> Runway で作った映像に、同じ画面でBGMまで用意できる。MIDIに落とせるので、DAWで手直しして仕上げる流れにも乗せやすい。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://runway.com/changelog#ace-music-20261216" target="_blank" rel="noopener">Runway Changelog</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="AIプラットフォーム" data-search="claude デスクトップの「quick write」：ほぼどのアプリでも声で入力、言い直しも整えてくれる（音声入力は60言語に）  デスクトップアプリから、ほぼどのアプリの入力欄でも音声入力でき、claude が言い直しを整えたり、返信文を下書きしたりする（ベータ）。音声入力は23→60言語、音声モードは15→50言語に。スマホでは音声のライブ翻訳（ベータ）も。 台本・指示書・チャット返信を、しゃべるだけで整った文にできる。quick write は無料プランから使える（ターミナルとパスワード欄は対象外）。" style="border-left: 4px solid #00C9A7;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#00C9A7">🧠 AIプラットフォーム</span>
+          <span class="date-badge">📅 2026-12-17</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>Claude デスクトップの「quick write」：ほぼどのアプリでも声で入力、言い直しも整えてくれる（音声入力は60言語に）</h2>
+      <p class="summary">デスクトップアプリから、ほぼどのアプリの入力欄でも音声入力でき、Claude が言い直しを整えたり、返信文を下書きしたりする（ベータ）。音声入力は23→60言語、音声モードは15→50言語に。スマホでは音声のライブ翻訳（ベータ）も。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 台本・指示書・チャット返信を、しゃべるだけで整った文にできる。quick write は無料プランから使える（ターミナルとパスワード欄は対象外）。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#27AE60">🟢 無料で今すぐ</span>
+        <span class="link">🔗 <a href="https://claude.com/resources/articles/talk-instead-of-type" target="_blank" rel="noopener">Claude公式</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="音楽・音声" data-search="stable audio「signature models」：自分の音源5〜10本で専用モデルを作り、その音で音楽・効果音を生成  手持ちの音源や効果音で学習させた専用モデルを作り、そのスタイルで音楽・効果音を生成できる。複数のモデルを最大14個ブレンドでき、設定は保存可能。stableaudio.com と api で利用できる。 チームのse・ジングルの「らしさ」を学習させて、同じ質感の効果音やbgmを量産できる。学習に使う音源は権利を持つものに限る。" style="border-left: 4px solid #1DB954;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
+          <span class="date-badge">📅 2026-12-17</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>Stable Audio「Signature Models」：自分の音源5〜10本で専用モデルを作り、その音で音楽・効果音を生成</h2>
+      <p class="summary">手持ちの音源や効果音で学習させた専用モデルを作り、そのスタイルで音楽・効果音を生成できる。複数のモデルを最大14個ブレンドでき、設定は保存可能。StableAudio.com と API で利用できる。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> チームのSE・ジングルの「らしさ」を学習させて、同じ質感の効果音やBGMを量産できる。学習に使う音源は権利を持つものに限る。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#3498DB">🔵 要登録（無料）</span>
+        <span class="link">🔗 <a href="https://stability.ai/news-updates/introducing-stable-audio-signature-models" target="_blank" rel="noopener">Stability AI</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="動画制作" data-search="leonardo「lucid motion」（ベータ）：文章の指示から5〜30秒のモーショングラフィックス動画を生成  テキストの指示から、文字・図形・3dを使ったモーショングラフィックス動画（5〜30秒・30fps）を作れる。画像10枚・動画5本・楽曲5曲・3dモデル1つまで参照でき、スタイルは約50種。 テロップアニメや説明用の動く図解を、素材を渡して文章で頼むだけで下書きできる。今は api 経由のベータ（裏取りは leonardo のドキュメント1か所のみ）。" style="border-left: 4px solid #FF6B35;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
+          <span class="date-badge">📅 2026-12-16</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>Leonardo「Lucid Motion」（ベータ）：文章の指示から5〜30秒のモーショングラフィックス動画を生成</h2>
+      <p class="summary">テキストの指示から、文字・図形・3Dを使ったモーショングラフィックス動画（5〜30秒・30fps）を作れる。画像10枚・動画5本・楽曲5曲・3Dモデル1つまで参照でき、スタイルは約50種。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> テロップアニメや説明用の動く図解を、素材を渡して文章で頼むだけで下書きできる。今は API 経由のベータ（裏取りは Leonardo のドキュメント1か所のみ）。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#E67E22">🟠 ベータ版・順次公開</span>
+        <span class="link">🔗 <a href="https://docs.leonardo.ai/docs/lucid-motion" target="_blank" rel="noopener">Leonardo.Ai ドキュメント</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="コーディング" data-search="lovable がスマホアプリ作成に対応：チャットで ios/android アプリを作り、ストア申請まで手伝う  チャットで ios・android のネイティブアプリ（expo/react native）を作れるようになった。既存のwebアプリにモバイル版を足すと、裏側やログインも共有。ストア掲載文・スクショの下書き、審査対応も支援する。12/31まで最初の1回は無料。 キャンペーン用の小さなアプリや社内ツールを、コードを書かずにスマホ版まで作れる。" style="border-left: 4px solid #0099FF;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#0099FF">💻 コーディング</span>
+          <span class="date-badge">📅 2026-12-17</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>Lovable がスマホアプリ作成に対応：チャットで iOS/Android アプリを作り、ストア申請まで手伝う</h2>
+      <p class="summary">チャットで iOS・Android のネイティブアプリ（Expo/React Native）を作れるようになった。既存のWebアプリにモバイル版を足すと、裏側やログインも共有。ストア掲載文・スクショの下書き、審査対応も支援する。12/31まで最初の1回は無料。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> キャンペーン用の小さなアプリや社内ツールを、コードを書かずにスマホ版まで作れる。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#27AE60">🟢 無料枠あり</span>
+        <span class="link">🔗 <a href="https://lovable.dev/mobile-apps" target="_blank" rel="noopener">Lovable</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="画像・デザイン" data-search="figma のエージェントが slack に：スレッドで「@figma」と頼むと、fbをデザインに反映・プロトタイプ作成  slack のスレッドで @figma とメンションすると、フィードバックを既存デザインに反映したり、プロトタイプを作ったり、会話を figjam に要約したりできる。同日、デザインシステムのガイドラインをエージェントや mcp でまとめて編集できるようにも。 slack でもらった修正指示を、そのままfigmaに反映させられる。管理者による figma for slack アプリの導入が必要で、figma ai クレジットを使う。" style="border-left: 4px solid #9B59B6;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#9B59B6">🎨 画像・デザイン</span>
+          <span class="date-badge">📅 2026-12-16</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>Figma のエージェントが Slack に：スレッドで「@Figma」と頼むと、FBをデザインに反映・プロトタイプ作成</h2>
+      <p class="summary">Slack のスレッドで @Figma とメンションすると、フィードバックを既存デザインに反映したり、プロトタイプを作ったり、会話を FigJam に要約したりできる。同日、デザインシステムのガイドラインをエージェントや MCP でまとめて編集できるようにも。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> Slack でもらった修正指示を、そのままFigmaに反映させられる。管理者による Figma for Slack アプリの導入が必要で、Figma AI クレジットを使う。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://www.figma.com/release-notes/#figma-agent-slack-20261216" target="_blank" rel="noopener">Figma リリースノート</a></span>
+      </div>
+    </div>
+    <div class="card past-item" data-cat="動画制作" data-search="meta「muse video 2」「muse image 2」：音声付きで1本30秒・複数シーンの長尺・同じキャラを保ったまま動画を作れる  metaが動画・画像生成の新モデルを公開。1クリップ最大30秒で音声も同期して生成、複数シーンをつないだ長めの動画、既存動画の延長、キーフレーム単位の編集に対応。参照画像から同じキャラクター・同じ画風を保てる。画像側も人物・商品・イラストの品質が上がった。 museアプリのほか、instagram（ストーリーの動画エフェクト）・edits・meta aiチャットで使える。広告ならadvantage+クリエイティブとads creative studioで商品動画のバリエーション作りに。開発者はmeta model apiから。対象国・料金は未記載で、順次拡大予定。" style="border-left: 4px solid #FF6B35;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
@@ -164,7 +290,7 @@
         <span class="link">🔗 <a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/" target="_blank" rel="noopener">Meta Newsroom</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="音楽・音声" data-search="elevenlabs「voice changer v2」：話し声だけでなく歌声も、メロディを保ったまま別の声に差し替え  録音した話し声・歌声を48khzで別の声に変換する新モデル。v1より狙った声に近く、リズム・音程・抑揚に忠実。歌モードではメロディを保ったまま変換でき、キー変更（±24半音）やアクセント指定もできる。料金はv1と同じ。 自分で演技・仮歌を録って、キャラの声やナレーターの声に差し替える使い方に。elevencreativeでは「expressive」をオンにすると感情の強い演技や歌にも効く。アプリとflowsでは既定モデル。歌のアップロードは著作物チェックがかかる。" style="border-left: 4px solid #1DB954;">
+    <div class="card past-item" data-cat="音楽・音声" data-search="elevenlabs「voice changer v2」：話し声だけでなく歌声も、メロディを保ったまま別の声に差し替え  録音した話し声・歌声を48khzで別の声に変換する新モデル。v1より狙った声に近く、リズム・音程・抑揚に忠実。歌モードではメロディを保ったまま変換でき、キー変更（±24半音）やアクセント指定もできる。料金はv1と同じ。 自分で演技・仮歌を録って、キャラの声やナレーターの声に差し替える使い方に。elevencreativeでは「expressive」をオンにすると感情の強い演技や歌にも効く。アプリとflowsでは既定モデル。歌のアップロードは著作物チェックがかかる。" style="border-left: 4px solid #1DB954;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
@@ -182,7 +308,7 @@
         <span class="link">🔗 <a href="https://elevenlabs.io/docs/changelog/2026/12/14" target="_blank" rel="noopener">ElevenLabs Changelog</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="音楽・音声" data-search="gemini notebook（旧notebooklm）の音声解説に音楽・効果音・複数の話し手が入る「immersive audio overviews」  資料から作る音声解説を、bgm・効果音・複数話者・言語・アクセントを選んだ番組風の音声にできるようになった（ベータ）。従来のdeep dive・brief形式も残り、資料に合う形式をnotebookが提案する。 企画書や台本を入れて、ラジオ番組風の音声やポッドキャストの叩き台をすぐ作る。社内向けの解説音声にも。ウェブとモバイルで数週間かけて順次公開、18歳以上の対象アカウントから。" style="border-left: 4px solid #1DB954;">
+    <div class="card past-item" data-cat="音楽・音声" data-search="gemini notebook（旧notebooklm）の音声解説に音楽・効果音・複数の話し手が入る「immersive audio overviews」  資料から作る音声解説を、bgm・効果音・複数話者・言語・アクセントを選んだ番組風の音声にできるようになった（ベータ）。従来のdeep dive・brief形式も残り、資料に合う形式をnotebookが提案する。 企画書や台本を入れて、ラジオ番組風の音声やポッドキャストの叩き台をすぐ作る。社内向けの解説音声にも。ウェブとモバイルで数週間かけて順次公開、18歳以上の対象アカウントから。" style="border-left: 4px solid #1DB954;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
@@ -200,7 +326,7 @@
         <span class="link">🔗 <a href="https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/" target="_blank" rel="noopener">Google Blog</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="画像・デザイン" data-search="figmaのエージェントに8つの新機能（12/15）：コメントで「@figma」と頼める・チャットをまたいで覚える・外部エージェントのスキルをmcpで取り込み  figma designのエージェントが、コメントで@figmaとメンションすれば作業するように。チャットをまたいだメモリ、モデルと推論量の切り替え、コミュニティのスキル・プラグイン検索、追加の指示を順番待ちに積む機能、ガラス効果、mp4動画添付、外部エージェントのスキルのmcp経由取り込みも入った。 デザインレビューのコメントにそのまま「@figma ここ直して」と書いて修正させる。claude code等で作ったスキルをfigma側でも使い回す。メモリ・モデル切り替え・コメント連携は数週間かけて順次公開。" style="border-left: 4px solid #9B59B6;">
+    <div class="card past-item" data-cat="画像・デザイン" data-search="figmaのエージェントに8つの新機能（12/15）：コメントで「@figma」と頼める・チャットをまたいで覚える・外部エージェントのスキルをmcpで取り込み  figma designのエージェントが、コメントで@figmaとメンションすれば作業するように。チャットをまたいだメモリ、モデルと推論量の切り替え、コミュニティのスキル・プラグイン検索、追加の指示を順番待ちに積む機能、ガラス効果、mp4動画添付、外部エージェントのスキルのmcp経由取り込みも入った。 デザインレビューのコメントにそのまま「@figma ここ直して」と書いて修正させる。claude code等で作ったスキルをfigma側でも使い回す。メモリ・モデル切り替え・コメント連携は数週間かけて順次公開。" style="border-left: 4px solid #9B59B6;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#9B59B6">🎨 画像・デザイン</span>
@@ -218,7 +344,7 @@
         <span class="link">🔗 <a href="https://www.figma.com/release-notes/#figma-agent-december-20261215" target="_blank" rel="noopener">Figma Release Notes</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="音楽・音声" data-search="elevenlabs「voice design v4」：文章で書くだけで、地方なまり・ささやき声まで再現した声を作れる  説明文から声を作るvoice designがv4に。地域のアクセントやささやき・舌足らずなど細かな特徴の再現が上がり、同じキャラの声を何度作ってもぶれにくくなった。既存の声のアクセント変更やノイズ除去（studio quality）のリミックスにも対応。 ナレーションやキャラクターの声を、録音なしで文章から作る時に。シリーズ物で同じキャラの声を保ちたい時にも。elevencreativeのvoice creationタブか、elevenapiから。" style="border-left: 4px solid #1DB954;">
+    <div class="card past-item" data-cat="音楽・音声" data-search="elevenlabs「voice design v4」：文章で書くだけで、地方なまり・ささやき声まで再現した声を作れる  説明文から声を作るvoice designがv4に。地域のアクセントやささやき・舌足らずなど細かな特徴の再現が上がり、同じキャラの声を何度作ってもぶれにくくなった。既存の声のアクセント変更やノイズ除去（studio quality）のリミックスにも対応。 ナレーションやキャラクターの声を、録音なしで文章から作る時に。シリーズ物で同じキャラの声を保ちたい時にも。elevencreativeのvoice creationタブか、elevenapiから。" style="border-left: 4px solid #1DB954;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
@@ -236,7 +362,7 @@
         <span class="link">🔗 <a href="https://elevenlabs.io/blog/voice-design-v4" target="_blank" rel="noopener">ElevenLabs Blog</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="動画制作" data-search="google vidsで ai動画を1月末まで最大25本無料（通常は月4本）  2027年1月31日までの期間限定で、個人のgoogleアカウントとworkspaceアカウントは、google vidsでai動画を最大25本まで無料で作れる。動画はomni 2.1 flash、音楽はlyria 3.5で生成。 vids.new から始める。年末年始の告知動画や社内向け説明動画の叩き台を、無料枠で多めに試せる。" style="border-left: 4px solid #FF6B35;">
+    <div class="card past-item" data-cat="動画制作" data-search="google vidsで ai動画を1月末まで最大25本無料（通常は月4本）  2027年1月31日までの期間限定で、個人のgoogleアカウントとworkspaceアカウントは、google vidsでai動画を最大25本まで無料で作れる。動画はomni 2.1 flash、音楽はlyria 3.5で生成。 vids.new から始める。年末年始の告知動画や社内向け説明動画の叩き台を、無料枠で多めに試せる。" style="border-left: 4px solid #FF6B35;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
@@ -254,7 +380,7 @@
         <span class="link">🔗 <a href="https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/" target="_blank" rel="noopener">Google Blog</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="コーディング" data-search="claude codeと声で会話しながら作業できる（ベータ・12/15）  claude codeのウェブ版とデスクトップ版で、セッション内の「talk to claude」から音声で会話できるようになった。話して頼むと、claudeが作業を進めて結果を声で報告する。クラウドとローカルの両方のセッションで動く。 手がふさがっている時（撮影・編集の合間）に、声で修正を頼んで結果を聞く。pro・max・ultra・teamプランのベータ。" style="border-left: 4px solid #0099FF;">
+    <div class="card past-item" data-cat="コーディング" data-search="claude codeと声で会話しながら作業できる（ベータ・12/15）  claude codeのウェブ版とデスクトップ版で、セッション内の「talk to claude」から音声で会話できるようになった。話して頼むと、claudeが作業を進めて結果を声で報告する。クラウドとローカルの両方のセッションで動く。 手がふさがっている時（撮影・編集の合間）に、声で修正を頼んで結果を聞く。pro・max・ultra・teamプランのベータ。" style="border-left: 4px solid #0099FF;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#0099FF">💻 コーディング</span>
