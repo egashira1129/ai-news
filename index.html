@@ -77,8 +77,8 @@
   #tabArchive:checked ~ #cat2:checked ~ #cardContainer .card:not([data-cat="AIプラットフォーム"]) { display: none; }
   #tabArchive:checked ~ #cat3:checked ~ #cardContainer .card:not([data-cat="画像・デザイン"]) { display: none; }
   #tabArchive:checked ~ #cat4:checked ~ #cardContainer .card:not([data-cat="コーディング"]) { display: none; }
-  #tabArchive:checked ~ #cat5:checked ~ #cardContainer .card:not([data-cat="音楽・音声"]) { display: none; }
-  #tabArchive:checked ~ #cat6:checked ~ #cardContainer .card:not([data-cat="ワークフロー自動化"]) { display: none; }
+  #tabArchive:checked ~ #cat5:checked ~ #cardContainer .card:not([data-cat="ワークフロー自動化"]) { display: none; }
+  #tabArchive:checked ~ #cat6:checked ~ #cardContainer .card:not([data-cat="音楽・音声"]) { display: none; }
   #tabArchive:checked ~ #cat7:checked ~ #cardContainer .card:not([data-cat="マルチモーダル"]) { display: none; }
   #tabArchive:checked ~ #cat8:checked ~ #cardContainer .card:not([data-cat="開発者向け"]) { display: none; }
   #cat0:checked ~ .controls label[for="cat0"], #cat1:checked ~ .controls label[for="cat1"], #cat2:checked ~ .controls label[for="cat2"], #cat3:checked ~ .controls label[for="cat3"], #cat4:checked ~ .controls label[for="cat4"], #cat5:checked ~ .controls label[for="cat5"], #cat6:checked ~ .controls label[for="cat6"], #cat7:checked ~ .controls label[for="cat7"], #cat8:checked ~ .controls label[for="cat8"] { background: #58a6ff; color: #fff; border-color: #58a6ff; }
@@ -131,10 +131,10 @@
 
 <input type="radio" name="tab" id="tabLatest" class="switch" checked>
 <input type="radio" name="tab" id="tabArchive" class="switch">
-<input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat6" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
+<input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat6" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
 <div class="tabs">
   <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">7件</span></label>
-  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">622件</span></label>
+  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">629件</span></label>
 </div>
 
 <div class="controls" id="controls">
@@ -142,11 +142,137 @@
   <div class="search-box">
     <input type="text" id="searchInput" placeholder="🔍 キーワードで検索（例: Sora, 動画生成, 無料）">
   </div>
-  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (157)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (127)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (98)</label><label class="filter-btn" for="cat4">💻 コーディング (78)</label><label class="filter-btn" for="cat5">🎵 音楽・音声 (70)</label><label class="filter-btn" for="cat6">⚡ ワークフロー自動化 (70)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (21)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
+  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (160)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (128)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (99)</label><label class="filter-btn" for="cat4">💻 コーディング (78)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (71)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (70)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (22)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
 </div>
 <div class="result-count" id="resultCount"></div>
 <div id="cardContainer">
-    <div class="card latest-item" data-cat="音楽・音声" data-search="suno アプリに「spin」：曲をいじりながら、その場で次の曲を作っていく新しい作り方  気分・ジャンルのプリセットや自分の曲・プレイリストを起点に、ボーカル差し替え・テンポ・歌詞・楽器の追加や、低音・ピアノの強さをスライダーで動かして、次の曲を生成できる。既存曲を別ジャンルにリミックスすることも可能。 bgmの方向性を探るとき、手持ちの曲から「もう少し速く・ピアノ強め」とつまみで寄せていける。プロンプトを書き直すより早く候補を出せる。" style="border-left: 4px solid #1DB954;">
+    <div class="card latest-item" data-cat="動画制作" data-search="higgsfield に「seedance 2.6」「seedance 2.6 flash」：音付きで4〜30秒、4kまで。動画の続き・前日譚の追加や編集もできる  bytedance の新しい動画モデル2つが higgsfield で使えるようになった。1回の生成で音も一緒に付き、長さは4〜30秒。素材を参照して作る・動画を伸ばす（続きを足す／手前を足す）・動画を編集する、の3つの使い方がある。本家の発表は12/16、higgsfield への搭載は12/18。 参照は画像30枚・動画10本・音声10本まで入れられ、プロンプトの中で @ を付けて呼び出す。出力は720p・1080p・4k、縦横比は21:9〜9:16の6種。安くて速い flash は1080pまで。video → seedance 2.6 から。下書きモードは無いので、試し撮りは flash でやると無駄が少ない。" style="border-left: 4px solid #FF6B35;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
+          <span class="date-badge">📅 2026-12-18</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+      </div>
+      <h2>Higgsfield に「Seedance 2.6」「Seedance 2.6 Flash」：音付きで4〜30秒、4Kまで。動画の続き・前日譚の追加や編集もできる</h2>
+      <p class="summary">ByteDance の新しい動画モデル2つが Higgsfield で使えるようになった。1回の生成で音も一緒に付き、長さは4〜30秒。素材を参照して作る・動画を伸ばす（続きを足す／手前を足す）・動画を編集する、の3つの使い方がある。本家の発表は12/16、Higgsfield への搭載は12/18。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 参照は画像30枚・動画10本・音声10本まで入れられ、プロンプトの中で @ を付けて呼び出す。出力は720p・1080p・4K、縦横比は21:9〜9:16の6種。安くて速い Flash は1080pまで。Video → Seedance 2.6 から。下書きモードは無いので、試し撮りは Flash でやると無駄が少ない。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://higgsfield.ai/creator-hub/changelog#seedance-2-6-20261218" target="_blank" rel="noopener">Higgsfield Changelog</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="ワークフロー自動化" data-search="openai「chatgpt for marketing」：1つの案から調査・企画書・広告・動画・効果測定までをつなぐマーケティング用プラグイン  chatgpt にマーケティング用のプラグインが出た。ブランドのガイドライン・テンプレート・過去の施策・顧客調査の置き場所を最初に教えておくと、毎回それを読み込んで、ブランドに沿った調査・企画書・メール・広告・動画の案を作る。canva・adobe・figma・capcut・runway・suno・higgsfield などの連携プラグインとつながる。 chatgpt でプラグインを入れ、道具をつないで、ブランドの情報を「space」にまとめる。あとは「この企画を各広告の型に展開して」「冒頭カットの別案を出して」のように頼む。導入企業は、1〜2時間かかっていた広告の組み立てが10分以内になったと話している。使える範囲はプラン・地域・ワークスペースの設定によって違う。" style="border-left: 4px solid #F39C12;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#F39C12">⚡ ワークフロー自動化</span>
+          <span class="date-badge">📅 2026-12-18</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+      </div>
+      <h2>OpenAI「ChatGPT for Marketing」：1つの案から調査・企画書・広告・動画・効果測定までをつなぐマーケティング用プラグイン</h2>
+      <p class="summary">ChatGPT にマーケティング用のプラグインが出た。ブランドのガイドライン・テンプレート・過去の施策・顧客調査の置き場所を最初に教えておくと、毎回それを読み込んで、ブランドに沿った調査・企画書・メール・広告・動画の案を作る。Canva・Adobe・Figma・CapCut・Runway・Suno・Higgsfield などの連携プラグインとつながる。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> ChatGPT でプラグインを入れ、道具をつないで、ブランドの情報を「Space」にまとめる。あとは「この企画を各広告の型に展開して」「冒頭カットの別案を出して」のように頼む。導入企業は、1〜2時間かかっていた広告の組み立てが10分以内になったと話している。使える範囲はプラン・地域・ワークスペースの設定によって違う。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#E67E22">🟠 ベータ版・順次公開</span>
+        <span class="link">🔗 <a href="https://openai.com/index/market-beyond-your-means/" target="_blank" rel="noopener">OpenAI</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="マルチモーダル" data-search="openai「gpt-live-1.2」：chatgpt が聞く・話す・見るを同時に。カメラやスマホ画面を見せながら会話できる  chatgpt の音声モデルが新しくなり、声のやりとりをしながら、カメラの映像や共有したスマホ画面を同時に見られるようになった。組み立て作業を映して手順ごとに助言をもらう、看板や書類をその場で訳す、といった使い方ができる。声も15種類増えて、11言語・41種類に。 plus・pro・business・enterprise は標準の音声モデルがこれに切り替わり、ios と android でライブ映像と画面共有が使える。無料・go は軽い版（gpt-live-1.2 quip）。機材の設定や編集ソフトの画面を映しながら「ここどうするん？」と聞ける。開発者向けには api でも同じ機能が出た。細かい文字の読み違いや、速い動きの見落としはあるとのこと。" style="border-left: 4px solid #E74C3C;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#E74C3C">🚀 マルチモーダル</span>
+          <span class="date-badge">📅 2026-12-18</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>OpenAI「GPT-Live-1.2」：ChatGPT が聞く・話す・見るを同時に。カメラやスマホ画面を見せながら会話できる</h2>
+      <p class="summary">ChatGPT の音声モデルが新しくなり、声のやりとりをしながら、カメラの映像や共有したスマホ画面を同時に見られるようになった。組み立て作業を映して手順ごとに助言をもらう、看板や書類をその場で訳す、といった使い方ができる。声も15種類増えて、11言語・41種類に。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> Plus・Pro・Business・Enterprise は標準の音声モデルがこれに切り替わり、iOS と Android でライブ映像と画面共有が使える。無料・Go は軽い版（GPT-Live-1.2 Quip）。機材の設定や編集ソフトの画面を映しながら「ここどうするん？」と聞ける。開発者向けには API でも同じ機能が出た。細かい文字の読み違いや、速い動きの見落としはあるとのこと。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noopener">OpenAI</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="動画制作" data-search="higgsfield の kling 4.5 preview に「reference」モード：画像6枚まで参照して、最長45秒の動画を作れる  higgsfield の kling 4.5 preview に、参照画像から作るモードが追加された。画像は6枚まで入れられ、プロンプトの中で @ を付けて指定する。あわせて作り方を2つから選べるようになり、「director」は案だけ渡すとカット割りやカメラをモデルが決め、「precision」は書いたとおりに余計な足しなしで作る。 video → kling 4.5 preview → reference。人物・商品・背景の画像を入れておけば、同じ見た目を保ったまま3〜45秒の動画にできる。出力は1080p、試しは480pの下書きで。指示どおりに作りたい広告カットは precision、おまかせで絵作りを見たい時は director。" style="border-left: 4px solid #FF6B35;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
+          <span class="date-badge">📅 2026-12-17</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>Higgsfield の Kling 4.5 Preview に「Reference」モード：画像6枚まで参照して、最長45秒の動画を作れる</h2>
+      <p class="summary">Higgsfield の Kling 4.5 Preview に、参照画像から作るモードが追加された。画像は6枚まで入れられ、プロンプトの中で @ を付けて指定する。あわせて作り方を2つから選べるようになり、「Director」は案だけ渡すとカット割りやカメラをモデルが決め、「Precision」は書いたとおりに余計な足しなしで作る。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> Video → Kling 4.5 Preview → Reference。人物・商品・背景の画像を入れておけば、同じ見た目を保ったまま3〜45秒の動画にできる。出力は1080p、試しは480pの下書きで。指示どおりに作りたい広告カットは Precision、おまかせで絵作りを見たい時は Director。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://higgsfield.ai/creator-hub/changelog#kling-4-5-preview-reference-20261217" target="_blank" rel="noopener">Higgsfield Changelog</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="動画制作" data-search="higgsfield の happy wan prime が4k出力に対応、hdrも選べる  higgsfield の動画モデル happy wan prime で4kの出力が選べるようになった。4kを選んだ時だけ hdr の切り替えが出て、明るい所はより明るく、暗い所はより深く、色も豊かになる。参照・フレーム指定・編集・延長のどのモードでも使える。 video → happy wan prime → quality → 4k。hdr の効果は hdr 対応の画面でしか分からず、普通の画面ではほぼ同じに見えるので、納品先の画面に合わせて使い分ける。" style="border-left: 4px solid #FF6B35;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
+          <span class="date-badge">📅 2026-12-16</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>Higgsfield の Happy Wan Prime が4K出力に対応、HDRも選べる</h2>
+      <p class="summary">Higgsfield の動画モデル Happy Wan Prime で4Kの出力が選べるようになった。4Kを選んだ時だけ HDR の切り替えが出て、明るい所はより明るく、暗い所はより深く、色も豊かになる。参照・フレーム指定・編集・延長のどのモードでも使える。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> Video → Happy Wan Prime → Quality → 4K。HDR の効果は HDR 対応の画面でしか分からず、普通の画面ではほぼ同じに見えるので、納品先の画面に合わせて使い分ける。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://higgsfield.ai/creator-hub/changelog#happy-wan-prime-4k-20261216" target="_blank" rel="noopener">Higgsfield Changelog</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="AIプラットフォーム" data-search="google「gemini helium」：速くて安い新モデル。gemini アプリ・検索・api で今日から  google が量をこなす作業向けの新モデル gemini helium を出した。前のモデル（gemini hydrogen）と同じ賢さを保ったまま、出力トークンが40%以上少なく、コーディングの費用は最大30%安く、応答も速い。料金は入力100万トークンあたり1.50ドル、出力7.50ドル。 gemini アプリと google 検索でそのまま使える。api・google ai studio でも公開済みで、github copilot でも選べるようになった。大量の台本の整理や、エージェントに並行でやらせる下調べなど、数をこなす作業の費用が下がる。" style="border-left: 4px solid #00C9A7;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#00C9A7">🧠 AIプラットフォーム</span>
+          <span class="date-badge">📅 2026-12-18</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>Google「Gemini Helium」：速くて安い新モデル。Gemini アプリ・検索・API で今日から</h2>
+      <p class="summary">Google が量をこなす作業向けの新モデル Gemini Helium を出した。前のモデル（Gemini Hydrogen）と同じ賢さを保ったまま、出力トークンが40%以上少なく、コーディングの費用は最大30%安く、応答も速い。料金は入力100万トークンあたり1.50ドル、出力7.50ドル。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> Gemini アプリと Google 検索でそのまま使える。API・Google AI Studio でも公開済みで、GitHub Copilot でも選べるようになった。大量の台本の整理や、エージェントに並行でやらせる下調べなど、数をこなす作業の費用が下がる。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#27AE60">🟢 無料枠あり</span>
+        <span class="link">🔗 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" target="_blank" rel="noopener">Google</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="画像・デザイン" data-search="claude「motion」「sheets」「whiteboards」が正式版に：グラフ・文字・画像を動かして、言葉・数字・タイミングを後から直せる  ベータだった claude の3つの機能が正式版になった。motion はグラフ・文字・図形・画像を動かすアニメを作り、できたあとで言葉・数字・タイミングを1つずつ直せる（team・enterprise プラン）。sheets は頼むと動く表を作ってチームと claude で一緒に編集でき、whiteboards は共有のボードで claude と案出しができる。 解説動画の図やグラフの動きを motion で作り、数字が変わったらそこだけ打ち直す。進行表や予算表は sheets に、企画の案出しは whiteboards に。motion は team・enterprise 向けなので、個人プランでは使えるか確かめてから。" style="border-left: 4px solid #9B59B6;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#9B59B6">🎨 画像・デザイン</span>
+          <span class="date-badge">📅 2026-12-17</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>Claude「Motion」「Sheets」「Whiteboards」が正式版に：グラフ・文字・画像を動かして、言葉・数字・タイミングを後から直せる</h2>
+      <p class="summary">ベータだった Claude の3つの機能が正式版になった。Motion はグラフ・文字・図形・画像を動かすアニメを作り、できたあとで言葉・数字・タイミングを1つずつ直せる（Team・Enterprise プラン）。Sheets は頼むと動く表を作ってチームと Claude で一緒に編集でき、Whiteboards は共有のボードで Claude と案出しができる。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 解説動画の図やグラフの動きを Motion で作り、数字が変わったらそこだけ打ち直す。進行表や予算表は Sheets に、企画の案出しは Whiteboards に。Motion は Team・Enterprise 向けなので、個人プランでは使えるか確かめてから。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://claude.com/changelog#motion-sheets-whiteboards-ga-20261217" target="_blank" rel="noopener">Claude Release Notes</a></span>
+      </div>
+    </div>
+    <div class="card past-item" data-cat="音楽・音声" data-search="suno アプリに「spin」：曲をいじりながら、その場で次の曲を作っていく新しい作り方  気分・ジャンルのプリセットや自分の曲・プレイリストを起点に、ボーカル差し替え・テンポ・歌詞・楽器の追加や、低音・ピアノの強さをスライダーで動かして、次の曲を生成できる。既存曲を別ジャンルにリミックスすることも可能。 bgmの方向性を探るとき、手持ちの曲から「もう少し速く・ピアノ強め」とつまみで寄せていける。プロンプトを書き直すより早く候補を出せる。" style="border-left: 4px solid #1DB954;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
@@ -164,7 +290,7 @@
         <span class="link">🔗 <a href="https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno" target="_blank" rel="noopener">Suno公式ブログ</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="音楽・音声" data-search="runway に音楽生成「ace music 1.0」：好きな曲調で作って、コード譜・楽譜・midiにも変換  runway の中で任意のスタイルの曲を生成し、mp3/wav/flac で書き出せるようになった。どの曲にも「transcribe music」ボタンがあり、コード譜・楽譜・midi を作れる。 runway で作った映像に、同じ画面でbgmまで用意できる。midiに落とせるので、dawで手直しして仕上げる流れにも乗せやすい。" style="border-left: 4px solid #1DB954;">
+    <div class="card past-item" data-cat="音楽・音声" data-search="runway に音楽生成「ace music 1.0」：好きな曲調で作って、コード譜・楽譜・midiにも変換  runway の中で任意のスタイルの曲を生成し、mp3/wav/flac で書き出せるようになった。どの曲にも「transcribe music」ボタンがあり、コード譜・楽譜・midi を作れる。 runway で作った映像に、同じ画面でbgmまで用意できる。midiに落とせるので、dawで手直しして仕上げる流れにも乗せやすい。" style="border-left: 4px solid #1DB954;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
@@ -182,7 +308,7 @@
         <span class="link">🔗 <a href="https://runway.com/changelog#ace-music-20261216" target="_blank" rel="noopener">Runway Changelog</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="AIプラットフォーム" data-search="claude デスクトップの「quick write」：ほぼどのアプリでも声で入力、言い直しも整えてくれる（音声入力は60言語に）  デスクトップアプリから、ほぼどのアプリの入力欄でも音声入力でき、claude が言い直しを整えたり、返信文を下書きしたりする（ベータ）。音声入力は23→60言語、音声モードは15→50言語に。スマホでは音声のライブ翻訳（ベータ）も。 台本・指示書・チャット返信を、しゃべるだけで整った文にできる。quick write は無料プランから使える（ターミナルとパスワード欄は対象外）。" style="border-left: 4px solid #00C9A7;">
+    <div class="card past-item" data-cat="AIプラットフォーム" data-search="claude デスクトップの「quick write」：ほぼどのアプリでも声で入力、言い直しも整えてくれる（音声入力は60言語に）  デスクトップアプリから、ほぼどのアプリの入力欄でも音声入力でき、claude が言い直しを整えたり、返信文を下書きしたりする（ベータ）。音声入力は23→60言語、音声モードは15→50言語に。スマホでは音声のライブ翻訳（ベータ）も。 台本・指示書・チャット返信を、しゃべるだけで整った文にできる。quick write は無料プランから使える（ターミナルとパスワード欄は対象外）。" style="border-left: 4px solid #00C9A7;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#00C9A7">🧠 AIプラットフォーム</span>
@@ -200,7 +326,7 @@
         <span class="link">🔗 <a href="https://claude.com/resources/articles/talk-instead-of-type" target="_blank" rel="noopener">Claude公式</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="音楽・音声" data-search="stable audio「signature models」：自分の音源5〜10本で専用モデルを作り、その音で音楽・効果音を生成  手持ちの音源や効果音で学習させた専用モデルを作り、そのスタイルで音楽・効果音を生成できる。複数のモデルを最大14個ブレンドでき、設定は保存可能。stableaudio.com と api で利用できる。 チームのse・ジングルの「らしさ」を学習させて、同じ質感の効果音やbgmを量産できる。学習に使う音源は権利を持つものに限る。" style="border-left: 4px solid #1DB954;">
+    <div class="card past-item" data-cat="音楽・音声" data-search="stable audio「signature models」：自分の音源5〜10本で専用モデルを作り、その音で音楽・効果音を生成  手持ちの音源や効果音で学習させた専用モデルを作り、そのスタイルで音楽・効果音を生成できる。複数のモデルを最大14個ブレンドでき、設定は保存可能。stableaudio.com と api で利用できる。 チームのse・ジングルの「らしさ」を学習させて、同じ質感の効果音やbgmを量産できる。学習に使う音源は権利を持つものに限る。" style="border-left: 4px solid #1DB954;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
@@ -218,7 +344,7 @@
         <span class="link">🔗 <a href="https://stability.ai/news-updates/introducing-stable-audio-signature-models" target="_blank" rel="noopener">Stability AI</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="動画制作" data-search="leonardo「lucid motion」（ベータ）：文章の指示から5〜30秒のモーショングラフィックス動画を生成  テキストの指示から、文字・図形・3dを使ったモーショングラフィックス動画（5〜30秒・30fps）を作れる。画像10枚・動画5本・楽曲5曲・3dモデル1つまで参照でき、スタイルは約50種。 テロップアニメや説明用の動く図解を、素材を渡して文章で頼むだけで下書きできる。今は api 経由のベータ（裏取りは leonardo のドキュメント1か所のみ）。" style="border-left: 4px solid #FF6B35;">
+    <div class="card past-item" data-cat="動画制作" data-search="leonardo「lucid motion」（ベータ）：文章の指示から5〜30秒のモーショングラフィックス動画を生成  テキストの指示から、文字・図形・3dを使ったモーショングラフィックス動画（5〜30秒・30fps）を作れる。画像10枚・動画5本・楽曲5曲・3dモデル1つまで参照でき、スタイルは約50種。 テロップアニメや説明用の動く図解を、素材を渡して文章で頼むだけで下書きできる。今は api 経由のベータ（裏取りは leonardo のドキュメント1か所のみ）。" style="border-left: 4px solid #FF6B35;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
@@ -236,7 +362,7 @@
         <span class="link">🔗 <a href="https://docs.leonardo.ai/docs/lucid-motion" target="_blank" rel="noopener">Leonardo.Ai ドキュメント</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="コーディング" data-search="lovable がスマホアプリ作成に対応：チャットで ios/android アプリを作り、ストア申請まで手伝う  チャットで ios・android のネイティブアプリ（expo/react native）を作れるようになった。既存のwebアプリにモバイル版を足すと、裏側やログインも共有。ストア掲載文・スクショの下書き、審査対応も支援する。12/31まで最初の1回は無料。 キャンペーン用の小さなアプリや社内ツールを、コードを書かずにスマホ版まで作れる。" style="border-left: 4px solid #0099FF;">
+    <div class="card past-item" data-cat="コーディング" data-search="lovable がスマホアプリ作成に対応：チャットで ios/android アプリを作り、ストア申請まで手伝う  チャットで ios・android のネイティブアプリ（expo/react native）を作れるようになった。既存のwebアプリにモバイル版を足すと、裏側やログインも共有。ストア掲載文・スクショの下書き、審査対応も支援する。12/31まで最初の1回は無料。 キャンペーン用の小さなアプリや社内ツールを、コードを書かずにスマホ版まで作れる。" style="border-left: 4px solid #0099FF;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#0099FF">💻 コーディング</span>
@@ -254,7 +380,7 @@
         <span class="link">🔗 <a href="https://lovable.dev/mobile-apps" target="_blank" rel="noopener">Lovable</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="画像・デザイン" data-search="figma のエージェントが slack に：スレッドで「@figma」と頼むと、fbをデザインに反映・プロトタイプ作成  slack のスレッドで @figma とメンションすると、フィードバックを既存デザインに反映したり、プロトタイプを作ったり、会話を figjam に要約したりできる。同日、デザインシステムのガイドラインをエージェントや mcp でまとめて編集できるようにも。 slack でもらった修正指示を、そのままfigmaに反映させられる。管理者による figma for slack アプリの導入が必要で、figma ai クレジットを使う。" style="border-left: 4px solid #9B59B6;">
+    <div class="card past-item" data-cat="画像・デザイン" data-search="figma のエージェントが slack に：スレッドで「@figma」と頼むと、fbをデザインに反映・プロトタイプ作成  slack のスレッドで @figma とメンションすると、フィードバックを既存デザインに反映したり、プロトタイプを作ったり、会話を figjam に要約したりできる。同日、デザインシステムのガイドラインをエージェントや mcp でまとめて編集できるようにも。 slack でもらった修正指示を、そのままfigmaに反映させられる。管理者による figma for slack アプリの導入が必要で、figma ai クレジットを使う。" style="border-left: 4px solid #9B59B6;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#9B59B6">🎨 画像・デザイン</span>
