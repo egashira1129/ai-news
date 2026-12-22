@@ -77,8 +77,8 @@
   #tabArchive:checked ~ #cat2:checked ~ #cardContainer .card:not([data-cat="AIプラットフォーム"]) { display: none; }
   #tabArchive:checked ~ #cat3:checked ~ #cardContainer .card:not([data-cat="画像・デザイン"]) { display: none; }
   #tabArchive:checked ~ #cat4:checked ~ #cardContainer .card:not([data-cat="コーディング"]) { display: none; }
-  #tabArchive:checked ~ #cat5:checked ~ #cardContainer .card:not([data-cat="ワークフロー自動化"]) { display: none; }
-  #tabArchive:checked ~ #cat6:checked ~ #cardContainer .card:not([data-cat="音楽・音声"]) { display: none; }
+  #tabArchive:checked ~ #cat5:checked ~ #cardContainer .card:not([data-cat="音楽・音声"]) { display: none; }
+  #tabArchive:checked ~ #cat6:checked ~ #cardContainer .card:not([data-cat="ワークフロー自動化"]) { display: none; }
   #tabArchive:checked ~ #cat7:checked ~ #cardContainer .card:not([data-cat="マルチモーダル"]) { display: none; }
   #tabArchive:checked ~ #cat8:checked ~ #cardContainer .card:not([data-cat="開発者向け"]) { display: none; }
   #cat0:checked ~ .controls label[for="cat0"], #cat1:checked ~ .controls label[for="cat1"], #cat2:checked ~ .controls label[for="cat2"], #cat3:checked ~ .controls label[for="cat3"], #cat4:checked ~ .controls label[for="cat4"], #cat5:checked ~ .controls label[for="cat5"], #cat6:checked ~ .controls label[for="cat6"], #cat7:checked ~ .controls label[for="cat7"], #cat8:checked ~ .controls label[for="cat8"] { background: #58a6ff; color: #fff; border-color: #58a6ff; }
@@ -131,10 +131,10 @@
 
 <input type="radio" name="tab" id="tabLatest" class="switch" checked>
 <input type="radio" name="tab" id="tabArchive" class="switch">
-<input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat6" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
+<input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat6" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
 <div class="tabs">
-  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">1件</span></label>
-  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">630件</span></label>
+  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">2件</span></label>
+  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">632件</span></label>
 </div>
 
 <div class="controls" id="controls">
@@ -142,11 +142,47 @@
   <div class="search-box">
     <input type="text" id="searchInput" placeholder="🔍 キーワードで検索（例: Sora, 動画生成, 無料）">
   </div>
-  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (161)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (128)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (99)</label><label class="filter-btn" for="cat4">💻 コーディング (78)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (71)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (70)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (22)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
+  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (161)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (129)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (99)</label><label class="filter-btn" for="cat4">💻 コーディング (78)</label><label class="filter-btn" for="cat5">🎵 音楽・音声 (71)</label><label class="filter-btn" for="cat6">⚡ ワークフロー自動化 (71)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (22)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
 </div>
 <div class="result-count" id="resultCount"></div>
 <div id="cardContainer">
-    <div class="card latest-item" data-cat="動画制作" data-search="higgsfield「anime studio」公開（12/19）：台本・マンガ・アイデアから、日本語の声つきアニメのシーンを1本3〜45秒で作れる  higgsfieldにアニメ専用の制作画面が加わった。台本（pdf・txt・fountain）を読み込むと話数と場面に分けてくれ、マンガのコマやアイデアの文章からも、音つきのシーンを3〜45秒・480pか1080pで作れる。画風は30種以上、動きとカットの速さ、声の言語（日本語・英語）を選べ、キャラ・背景・小道具の絵は1k〜4kで別に作って使い回せる。 先にキャラ（anime cast）と場所（anime locations）を作っておくと、場面をまたいでも同じ見た目で作れる。台本が無ければ、中のエージェントに書かせることもできる。claudeやchatgptからはhiggsfieldのmcpで呼び出せる。料金・クレジットの消費量は公式ページに書かれていないので、使う前に画面で確かめる。" style="border-left: 4px solid #FF6B35;">
+    <div class="card latest-item" data-cat="AIプラットフォーム" data-search="anthropic「claude opus 5.6」「claude sonnet 5.6」：絵や図を見る力・空間の把握が上がり、3dモデルやコードでの画像・動画づくりが上達。値段は据え置き  anthropicが12/21に新モデル2つを公開。opus 5.6 は見る力と空間の把握が上がり、シミュレーションや図解、webの画面づくり、細かいグラフや資料の読み取り、3dモデル、コードを使った画像・動画の作成が良くなった。sonnet 5.6 は無料プランの標準モデルになり、opus 5.6 は有料プラン全部で使える。値段は前のモデルと同じ（opus は100万トークンあたり入力4ドル・出力20ドル、sonnet は2ドル・10ドル）。 claude でモデルを選ぶだけ。図解・動くページ・モーションの下書きを頼むと仕上がりが上がる。立体物を作れる新しいアーティファクト「3d builds」も一緒に出た。有料プランは 12/21〜1/3 の間、使える量の上限が最大2倍になるので、年末年始に重い作業を回しやすい。" style="border-left: 4px solid #00C9A7;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#00C9A7">🧠 AIプラットフォーム</span>
+          <span class="date-badge">📅 2026-12-21</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+      </div>
+      <h2>Anthropic「Claude Opus 5.6」「Claude Sonnet 5.6」：絵や図を見る力・空間の把握が上がり、3Dモデルやコードでの画像・動画づくりが上達。値段は据え置き</h2>
+      <p class="summary">Anthropicが12/21に新モデル2つを公開。Opus 5.6 は見る力と空間の把握が上がり、シミュレーションや図解、Webの画面づくり、細かいグラフや資料の読み取り、3Dモデル、コードを使った画像・動画の作成が良くなった。Sonnet 5.6 は無料プランの標準モデルになり、Opus 5.6 は有料プラン全部で使える。値段は前のモデルと同じ（Opus は100万トークンあたり入力4ドル・出力20ドル、Sonnet は2ドル・10ドル）。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> Claude でモデルを選ぶだけ。図解・動くページ・モーションの下書きを頼むと仕上がりが上がる。立体物を作れる新しいアーティファクト「3D Builds」も一緒に出た。有料プランは 12/21〜1/3 の間、使える量の上限が最大2倍になるので、年末年始に重い作業を回しやすい。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#27AE60">🟢 無料枠あり</span>
+        <span class="link">🔗 <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">Anthropic 公式</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="音楽・音声" data-search="suno「studio 2.1」：歌のピッチ補正・ワンクリックの定番作業・動画を並べて音を合わせる「video tracks」  suno の制作画面 studio が12/21に更新。録った歌のピッチを直す「vocal tune」（録りながら直す live と、録った後にきれいに直す quality の2つ）、パート追加・ステム分け・midi化・鼻歌を楽器に変えるなどを1クリックで出せる「actions」、動画を取り込んで曲と同じタイムラインで合わせられる「video tracks」が入った。 動画を studio に読み込んで、絵を見ながらbgmの尺や盛り上がりを合わせられる。仮歌の音程直しや、鼻歌からの楽器パート作りもsunoの中で済む。premier と platinum のプランで今日から使える。" style="border-left: 4px solid #1DB954;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
+          <span class="date-badge">📅 2026-12-21</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>Suno「Studio 2.1」：歌のピッチ補正・ワンクリックの定番作業・動画を並べて音を合わせる「Video Tracks」</h2>
+      <p class="summary">Suno の制作画面 Studio が12/21に更新。録った歌のピッチを直す「Vocal Tune」（録りながら直す Live と、録った後にきれいに直す Quality の2つ）、パート追加・ステム分け・MIDI化・鼻歌を楽器に変えるなどを1クリックで出せる「Actions」、動画を取り込んで曲と同じタイムラインで合わせられる「Video Tracks」が入った。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 動画を Studio に読み込んで、絵を見ながらBGMの尺や盛り上がりを合わせられる。仮歌の音程直しや、鼻歌からの楽器パート作りもSunoの中で済む。Premier と Platinum のプランで今日から使える。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://suno.com/blog/studio-2-1" target="_blank" rel="noopener">Suno 公式ブログ</a></span>
+      </div>
+    </div>
+    <div class="card past-item" data-cat="動画制作" data-search="higgsfield「anime studio」公開（12/19）：台本・マンガ・アイデアから、日本語の声つきアニメのシーンを1本3〜45秒で作れる  higgsfieldにアニメ専用の制作画面が加わった。台本（pdf・txt・fountain）を読み込むと話数と場面に分けてくれ、マンガのコマやアイデアの文章からも、音つきのシーンを3〜45秒・480pか1080pで作れる。画風は30種以上、動きとカットの速さ、声の言語（日本語・英語）を選べ、キャラ・背景・小道具の絵は1k〜4kで別に作って使い回せる。 先にキャラ（anime cast）と場所（anime locations）を作っておくと、場面をまたいでも同じ見た目で作れる。台本が無ければ、中のエージェントに書かせることもできる。claudeやchatgptからはhiggsfieldのmcpで呼び出せる。料金・クレジットの消費量は公式ページに書かれていないので、使う前に画面で確かめる。" style="border-left: 4px solid #FF6B35;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
