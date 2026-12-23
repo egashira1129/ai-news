@@ -77,8 +77,8 @@
   #tabArchive:checked ~ #cat2:checked ~ #cardContainer .card:not([data-cat="AIプラットフォーム"]) { display: none; }
   #tabArchive:checked ~ #cat3:checked ~ #cardContainer .card:not([data-cat="画像・デザイン"]) { display: none; }
   #tabArchive:checked ~ #cat4:checked ~ #cardContainer .card:not([data-cat="コーディング"]) { display: none; }
-  #tabArchive:checked ~ #cat5:checked ~ #cardContainer .card:not([data-cat="音楽・音声"]) { display: none; }
-  #tabArchive:checked ~ #cat6:checked ~ #cardContainer .card:not([data-cat="ワークフロー自動化"]) { display: none; }
+  #tabArchive:checked ~ #cat5:checked ~ #cardContainer .card:not([data-cat="ワークフロー自動化"]) { display: none; }
+  #tabArchive:checked ~ #cat6:checked ~ #cardContainer .card:not([data-cat="音楽・音声"]) { display: none; }
   #tabArchive:checked ~ #cat7:checked ~ #cardContainer .card:not([data-cat="マルチモーダル"]) { display: none; }
   #tabArchive:checked ~ #cat8:checked ~ #cardContainer .card:not([data-cat="開発者向け"]) { display: none; }
   #cat0:checked ~ .controls label[for="cat0"], #cat1:checked ~ .controls label[for="cat1"], #cat2:checked ~ .controls label[for="cat2"], #cat3:checked ~ .controls label[for="cat3"], #cat4:checked ~ .controls label[for="cat4"], #cat5:checked ~ .controls label[for="cat5"], #cat6:checked ~ .controls label[for="cat6"], #cat7:checked ~ .controls label[for="cat7"], #cat8:checked ~ .controls label[for="cat8"] { background: #58a6ff; color: #fff; border-color: #58a6ff; }
@@ -131,10 +131,10 @@
 
 <input type="radio" name="tab" id="tabLatest" class="switch" checked>
 <input type="radio" name="tab" id="tabArchive" class="switch">
-<input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat6" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
+<input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat6" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
 <div class="tabs">
-  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">2件</span></label>
-  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">632件</span></label>
+  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">4件</span></label>
+  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">636件</span></label>
 </div>
 
 <div class="controls" id="controls">
@@ -142,11 +142,83 @@
   <div class="search-box">
     <input type="text" id="searchInput" placeholder="🔍 キーワードで検索（例: Sora, 動画生成, 無料）">
   </div>
-  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (161)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (129)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (99)</label><label class="filter-btn" for="cat4">💻 コーディング (78)</label><label class="filter-btn" for="cat5">🎵 音楽・音声 (71)</label><label class="filter-btn" for="cat6">⚡ ワークフロー自動化 (71)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (22)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
+  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (163)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (129)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (99)</label><label class="filter-btn" for="cat4">💻 コーディング (79)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (72)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (71)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (22)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
 </div>
 <div class="result-count" id="resultCount"></div>
 <div id="cardContainer">
-    <div class="card latest-item" data-cat="AIプラットフォーム" data-search="anthropic「claude opus 5.6」「claude sonnet 5.6」：絵や図を見る力・空間の把握が上がり、3dモデルやコードでの画像・動画づくりが上達。値段は据え置き  anthropicが12/21に新モデル2つを公開。opus 5.6 は見る力と空間の把握が上がり、シミュレーションや図解、webの画面づくり、細かいグラフや資料の読み取り、3dモデル、コードを使った画像・動画の作成が良くなった。sonnet 5.6 は無料プランの標準モデルになり、opus 5.6 は有料プラン全部で使える。値段は前のモデルと同じ（opus は100万トークンあたり入力4ドル・出力20ドル、sonnet は2ドル・10ドル）。 claude でモデルを選ぶだけ。図解・動くページ・モーションの下書きを頼むと仕上がりが上がる。立体物を作れる新しいアーティファクト「3d builds」も一緒に出た。有料プランは 12/21〜1/3 の間、使える量の上限が最大2倍になるので、年末年始に重い作業を回しやすい。" style="border-left: 4px solid #00C9A7;">
+    <div class="card latest-item" data-cat="動画制作" data-search="elevenlabs「eleven lipsync」（12/17）：動画の台詞を差し替えると、口の動きも新しい音声に合わせて作り直してくれる  elevenlabs 初の口パク合わせモデル。元の動画と新しい音声を渡すと、話している人の口だけを新しい音声に合わせた動画が返ってくる。聞いている側の人の表情は元のまま。1080p以下なら60分、4kなら15分までの動画に対応。 海外向けの吹き替えだけでなく、撮り終わった広告の冒頭の一言や言い間違いを、撮り直しなしで差し替えられる（元の台詞と同じ長さにするのが条件）。elevencreative・api・mcpから使える。api料金は1080pまで1分3.30ドル、4kは1分4.95ドル。" style="border-left: 4px solid #FF6B35;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
+          <span class="date-badge">📅 2026-12-17</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+      </div>
+      <h2>ElevenLabs「Eleven Lipsync」（12/17）：動画の台詞を差し替えると、口の動きも新しい音声に合わせて作り直してくれる</h2>
+      <p class="summary">ElevenLabs 初の口パク合わせモデル。元の動画と新しい音声を渡すと、話している人の口だけを新しい音声に合わせた動画が返ってくる。聞いている側の人の表情は元のまま。1080p以下なら60分、4Kなら15分までの動画に対応。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 海外向けの吹き替えだけでなく、撮り終わった広告の冒頭の一言や言い間違いを、撮り直しなしで差し替えられる（元の台詞と同じ長さにするのが条件）。ElevenCreative・API・MCPから使える。API料金は1080pまで1分3.30ドル、4Kは1分4.95ドル。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://elevenlabs.io/blog/eleven-lipsync" target="_blank" rel="noopener">ElevenLabs 公式ブログ</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="動画制作" data-search="adobe firefly に「adobe labs」（ベータ・12月）：写真1枚から別アングルを作って動画に、動画の外側を描き足して縦横比を変更  firefly の中で、開発中の機能を先に試せる「adobe labs」が使えるようになった。写真を別のカメラアングルに変えて短い動画にする「generate camera angles」、画面の外側を作り足して比率を変える「expand video」、2つの加工の中間を並べて見比べる「blend looks」、指示文を単語ごとに差し替えられる「remix prompt」の4つ。画像・動画のモデルを見比べられる「model showcase」も追加。 横で撮った動画を縦のショートに広げる、商品写真1枚から別角度のカットを作る、といった使い方ができる。firefly のホームの左側「more tools」から「adobe labs」を開く。ベータなので仕上がりは試してから本番に使う。" style="border-left: 4px solid #FF6B35;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
+          <span class="date-badge">📅 2026-12-20</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>Adobe Firefly に「Adobe Labs」（ベータ・12月）：写真1枚から別アングルを作って動画に、動画の外側を描き足して縦横比を変更</h2>
+      <p class="summary">Firefly の中で、開発中の機能を先に試せる「Adobe Labs」が使えるようになった。写真を別のカメラアングルに変えて短い動画にする「Generate camera angles」、画面の外側を作り足して比率を変える「Expand video」、2つの加工の中間を並べて見比べる「Blend looks」、指示文を単語ごとに差し替えられる「Remix prompt」の4つ。画像・動画のモデルを見比べられる「Model showcase」も追加。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 横で撮った動画を縦のショートに広げる、商品写真1枚から別角度のカットを作る、といった使い方ができる。Firefly のホームの左側「More Tools」から「Adobe Labs」を開く。ベータなので仕上がりは試してから本番に使う。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#E67E22">🟠 ベータ版・順次公開</span>
+        <span class="link">🔗 <a href="https://helpx.adobe.com/firefly/web/get-started/learn-the-basics/adobe-labs-overview.html" target="_blank" rel="noopener">Adobe 公式ヘルプ</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="ワークフロー自動化" data-search="tinct（12/22）：広告ごとに、内容の合ったランディングページをaiが自動で作ってくれる  広告アカウントと自社サイトをつなぐと、キャンペーン・広告グループ・広告ごとに専用のランディングページを、自社のデザインや言葉づかいに合わせて作るツール。直しはチャットで一言頼むだけ。元のページと比べてどれだけ成果が伸びたかも測ってくれる。google 広告と chatgpt 広告に対応。 広告クリエイティブを何本も回すとき、訴求ごとにページを作り分ける手間を減らせる。無料プランは毎月30クレジット・公開ページ数は無制限（ページに「made with tinct」の表示が付く）。日本語の仕上がりは公式に書かれていないので、まず無料で試すのがよい。" style="border-left: 4px solid #F39C12;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#F39C12">⚡ ワークフロー自動化</span>
+          <span class="date-badge">📅 2026-12-22</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>Tinct（12/22）：広告ごとに、内容の合ったランディングページをAIが自動で作ってくれる</h2>
+      <p class="summary">広告アカウントと自社サイトをつなぐと、キャンペーン・広告グループ・広告ごとに専用のランディングページを、自社のデザインや言葉づかいに合わせて作るツール。直しはチャットで一言頼むだけ。元のページと比べてどれだけ成果が伸びたかも測ってくれる。Google 広告と ChatGPT 広告に対応。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 広告クリエイティブを何本も回すとき、訴求ごとにページを作り分ける手間を減らせる。無料プランは毎月30クレジット・公開ページ数は無制限（ページに「Made with Tinct」の表示が付く）。日本語の仕上がりは公式に書かれていないので、まず無料で試すのがよい。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#27AE60">🟢 無料枠あり</span>
+        <span class="link">🔗 <a href="https://www.tinct.ai/" target="_blank" rel="noopener">Tinct 公式／Product Hunt</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="コーディング" data-search="google「antigravity」のスマホアプリが公開（12/21）：外出先からaiにアプリやサイトを作らせて、確認・承認までできる  google の開発用ai「antigravity」が iphone・ipad・android のアプリになった。パソコンを閉じたままクラウドでaiに作業させる使い方と、自分のパソコンで動いている作業をスマホから見て指示する使い方の2つ。変更内容の確認や承認もスマホでできる。 移動中に「この画面を直して」と頼んでおき、席に戻ったら仕上がりを見る、という進め方ができる。個人のgoogleアカウントなら無料プランでも使える。会社のアカウントは管理者の設定が必要な場合がある。" style="border-left: 4px solid #0099FF;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#0099FF">💻 コーディング</span>
+          <span class="date-badge">📅 2026-12-21</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>Google「Antigravity」のスマホアプリが公開（12/21）：外出先からAIにアプリやサイトを作らせて、確認・承認までできる</h2>
+      <p class="summary">Google の開発用AI「Antigravity」が iPhone・iPad・Android のアプリになった。パソコンを閉じたままクラウドでAIに作業させる使い方と、自分のパソコンで動いている作業をスマホから見て指示する使い方の2つ。変更内容の確認や承認もスマホでできる。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 移動中に「この画面を直して」と頼んでおき、席に戻ったら仕上がりを見る、という進め方ができる。個人のGoogleアカウントなら無料プランでも使える。会社のアカウントは管理者の設定が必要な場合がある。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#27AE60">🟢 無料枠あり</span>
+        <span class="link">🔗 <a href="https://antigravity.google/blog/antigravity-mobile" target="_blank" rel="noopener">Google Antigravity 公式</a></span>
+      </div>
+    </div>
+    <div class="card past-item" data-cat="AIプラットフォーム" data-search="anthropic「claude opus 5.6」「claude sonnet 5.6」：絵や図を見る力・空間の把握が上がり、3dモデルやコードでの画像・動画づくりが上達。値段は据え置き  anthropicが12/21に新モデル2つを公開。opus 5.6 は見る力と空間の把握が上がり、シミュレーションや図解、webの画面づくり、細かいグラフや資料の読み取り、3dモデル、コードを使った画像・動画の作成が良くなった。sonnet 5.6 は無料プランの標準モデルになり、opus 5.6 は有料プラン全部で使える。値段は前のモデルと同じ（opus は100万トークンあたり入力4ドル・出力20ドル、sonnet は2ドル・10ドル）。 claude でモデルを選ぶだけ。図解・動くページ・モーションの下書きを頼むと仕上がりが上がる。立体物を作れる新しいアーティファクト「3d builds」も一緒に出た。有料プランは 12/21〜1/3 の間、使える量の上限が最大2倍になるので、年末年始に重い作業を回しやすい。" style="border-left: 4px solid #00C9A7;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#00C9A7">🧠 AIプラットフォーム</span>
@@ -164,7 +236,7 @@
         <span class="link">🔗 <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">Anthropic 公式</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="音楽・音声" data-search="suno「studio 2.1」：歌のピッチ補正・ワンクリックの定番作業・動画を並べて音を合わせる「video tracks」  suno の制作画面 studio が12/21に更新。録った歌のピッチを直す「vocal tune」（録りながら直す live と、録った後にきれいに直す quality の2つ）、パート追加・ステム分け・midi化・鼻歌を楽器に変えるなどを1クリックで出せる「actions」、動画を取り込んで曲と同じタイムラインで合わせられる「video tracks」が入った。 動画を studio に読み込んで、絵を見ながらbgmの尺や盛り上がりを合わせられる。仮歌の音程直しや、鼻歌からの楽器パート作りもsunoの中で済む。premier と platinum のプランで今日から使える。" style="border-left: 4px solid #1DB954;">
+    <div class="card past-item" data-cat="音楽・音声" data-search="suno「studio 2.1」：歌のピッチ補正・ワンクリックの定番作業・動画を並べて音を合わせる「video tracks」  suno の制作画面 studio が12/21に更新。録った歌のピッチを直す「vocal tune」（録りながら直す live と、録った後にきれいに直す quality の2つ）、パート追加・ステム分け・midi化・鼻歌を楽器に変えるなどを1クリックで出せる「actions」、動画を取り込んで曲と同じタイムラインで合わせられる「video tracks」が入った。 動画を studio に読み込んで、絵を見ながらbgmの尺や盛り上がりを合わせられる。仮歌の音程直しや、鼻歌からの楽器パート作りもsunoの中で済む。premier と platinum のプランで今日から使える。" style="border-left: 4px solid #1DB954;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
