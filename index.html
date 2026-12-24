@@ -77,8 +77,8 @@
   #tabArchive:checked ~ #cat2:checked ~ #cardContainer .card:not([data-cat="AIプラットフォーム"]) { display: none; }
   #tabArchive:checked ~ #cat3:checked ~ #cardContainer .card:not([data-cat="画像・デザイン"]) { display: none; }
   #tabArchive:checked ~ #cat4:checked ~ #cardContainer .card:not([data-cat="コーディング"]) { display: none; }
-  #tabArchive:checked ~ #cat5:checked ~ #cardContainer .card:not([data-cat="ワークフロー自動化"]) { display: none; }
-  #tabArchive:checked ~ #cat6:checked ~ #cardContainer .card:not([data-cat="音楽・音声"]) { display: none; }
+  #tabArchive:checked ~ #cat5:checked ~ #cardContainer .card:not([data-cat="音楽・音声"]) { display: none; }
+  #tabArchive:checked ~ #cat6:checked ~ #cardContainer .card:not([data-cat="ワークフロー自動化"]) { display: none; }
   #tabArchive:checked ~ #cat7:checked ~ #cardContainer .card:not([data-cat="マルチモーダル"]) { display: none; }
   #tabArchive:checked ~ #cat8:checked ~ #cardContainer .card:not([data-cat="開発者向け"]) { display: none; }
   #cat0:checked ~ .controls label[for="cat0"], #cat1:checked ~ .controls label[for="cat1"], #cat2:checked ~ .controls label[for="cat2"], #cat3:checked ~ .controls label[for="cat3"], #cat4:checked ~ .controls label[for="cat4"], #cat5:checked ~ .controls label[for="cat5"], #cat6:checked ~ .controls label[for="cat6"], #cat7:checked ~ .controls label[for="cat7"], #cat8:checked ~ .controls label[for="cat8"] { background: #58a6ff; color: #fff; border-color: #58a6ff; }
@@ -131,10 +131,10 @@
 
 <input type="radio" name="tab" id="tabLatest" class="switch" checked>
 <input type="radio" name="tab" id="tabArchive" class="switch">
-<input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat6" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
+<input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat6" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
 <div class="tabs">
-  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">4件</span></label>
-  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">636件</span></label>
+  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">5件</span></label>
+  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">640件</span></label>
 </div>
 
 <div class="controls" id="controls">
@@ -142,11 +142,101 @@
   <div class="search-box">
     <input type="text" id="searchInput" placeholder="🔍 キーワードで検索（例: Sora, 動画生成, 無料）">
   </div>
-  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (163)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (129)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (99)</label><label class="filter-btn" for="cat4">💻 コーディング (79)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (72)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (71)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (22)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
+  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (163)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (129)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (100)</label><label class="filter-btn" for="cat4">💻 コーディング (79)</label><label class="filter-btn" for="cat5">🎵 音楽・音声 (73)</label><label class="filter-btn" for="cat6">⚡ ワークフロー自動化 (73)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (22)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
 </div>
 <div class="result-count" id="resultCount"></div>
 <div id="cardContainer">
-    <div class="card latest-item" data-cat="動画制作" data-search="elevenlabs「eleven lipsync」（12/17）：動画の台詞を差し替えると、口の動きも新しい音声に合わせて作り直してくれる  elevenlabs 初の口パク合わせモデル。元の動画と新しい音声を渡すと、話している人の口だけを新しい音声に合わせた動画が返ってくる。聞いている側の人の表情は元のまま。1080p以下なら60分、4kなら15分までの動画に対応。 海外向けの吹き替えだけでなく、撮り終わった広告の冒頭の一言や言い間違いを、撮り直しなしで差し替えられる（元の台詞と同じ長さにするのが条件）。elevencreative・api・mcpから使える。api料金は1080pまで1分3.30ドル、4kは1分4.95ドル。" style="border-left: 4px solid #FF6B35;">
+    <div class="card latest-item" data-cat="音楽・音声" data-search="chatgpt と codex で音が作れるように（12/23）：動画やゲームに、効果音・環境音・bgm・ナレーションを文章の指示で重ねられる  「場面全体に静かな雨、ドアが開く時にきしむ音」のように書くと、効果音・環境音・歌なしの音楽・合成音声の台詞をステレオで作り、作品に重ねてくれる。「雨を小さく、雷を2秒遅らせて」と後から直すこともできる。歌・声の複製・手持ちの音声の編集はできない。 音のない動画やモーションの仮の音付けに。chatgpt は「work」で高い推論のモデルを選び、動画を渡して、鳴らしたい音とタイミングを書く。codex でも同じように頼める。" style="border-left: 4px solid #1DB954;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
+          <span class="date-badge">📅 2026-12-23</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+      </div>
+      <h2>ChatGPT と Codex で音が作れるように（12/23）：動画やゲームに、効果音・環境音・BGM・ナレーションを文章の指示で重ねられる</h2>
+      <p class="summary">「場面全体に静かな雨、ドアが開く時にきしむ音」のように書くと、効果音・環境音・歌なしの音楽・合成音声の台詞をステレオで作り、作品に重ねてくれる。「雨を小さく、雷を2秒遅らせて」と後から直すこともできる。歌・声の複製・手持ちの音声の編集はできない。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 音のない動画やモーションの仮の音付けに。ChatGPT は「Work」で高い推論のモデルを選び、動画を渡して、鳴らしたい音とタイミングを書く。Codex でも同じように頼める。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex" target="_blank" rel="noopener">OpenAI ヘルプ / ChatGPT リリースノート</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="画像・デザイン" data-search="ideogram「4.6 layerize」（12/22）：1枚に統合された広告画像を、文字・物・背景のレイヤーに分解。文字は打ち直せる  元データのない完成画像（jpeg・png・webp、50mbまで）を、文字・それぞれの物・背景に分け、物に隠れていた部分も描き足す。レイヤーごとに移動・拡大縮小・非表示・差し替えができ、文字は書き換えや翻訳、書体の変更もできる。公式の説明では2kの画像1枚で約37秒。 元データが無いバナーの価格や見出しの差し替え、他の言語版づくり、静止画を動かす前の素材分けに。ideogram のアプリ（登録が必要。無料でどこまで使えるかは未確認）で使える。apiは1枚0.04ドル＋前面レイヤー1枚ごとに0.03ドル（上限0.94ドル）。" style="border-left: 4px solid #9B59B6;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#9B59B6">🎨 画像・デザイン</span>
+          <span class="date-badge">📅 2026-12-22</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+      </div>
+      <h2>Ideogram「4.6 Layerize」（12/22）：1枚に統合された広告画像を、文字・物・背景のレイヤーに分解。文字は打ち直せる</h2>
+      <p class="summary">元データのない完成画像（JPEG・PNG・WebP、50MBまで）を、文字・それぞれの物・背景に分け、物に隠れていた部分も描き足す。レイヤーごとに移動・拡大縮小・非表示・差し替えができ、文字は書き換えや翻訳、書体の変更もできる。公式の説明では2Kの画像1枚で約37秒。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 元データが無いバナーの価格や見出しの差し替え、他の言語版づくり、静止画を動かす前の素材分けに。Ideogram のアプリ（登録が必要。無料でどこまで使えるかは未確認）で使える。APIは1枚0.04ドル＋前面レイヤー1枚ごとに0.03ドル（上限0.94ドル）。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#3498DB">🔵 要登録（無料）</span>
+        <span class="link">🔗 <a href="https://ideogram.ai/models/ideogram-4.6-layerize/" target="_blank" rel="noopener">Ideogram 公式</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="音楽・音声" data-search="elevenlabs の吹き替え「dubbing v2.5」が全員に開放（12/21）：台詞だけでなく、歌もメロディを保ったまま別の言語に  12/15 に発表された新モデルが全ワークスペースで使えるようになり、標準の吹き替えモデルになった。音楽入りの音声をそのまま渡すと、伴奏は変えずに台詞・ナレーション・歌声だけを90以上の言語（日本語も）に吹き替える。公式の社内評価では、前の v2 より単語の誤りが60%減。料金は v2 と同じ。 歌入りの広告やミュージックビデオ、bgm付きの動画の多言語版に。声と伴奏を分ける下準備がいらない。吹き替えの作成と書き出しは無料プランでもできる（無料分は透かし入り）。" style="border-left: 4px solid #1DB954;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
+          <span class="date-badge">📅 2026-12-21</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>ElevenLabs の吹き替え「Dubbing v2.5」が全員に開放（12/21）：台詞だけでなく、歌もメロディを保ったまま別の言語に</h2>
+      <p class="summary">12/15 に発表された新モデルが全ワークスペースで使えるようになり、標準の吹き替えモデルになった。音楽入りの音声をそのまま渡すと、伴奏は変えずに台詞・ナレーション・歌声だけを90以上の言語（日本語も）に吹き替える。公式の社内評価では、前の v2 より単語の誤りが60%減。料金は v2 と同じ。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 歌入りの広告やミュージックビデオ、BGM付きの動画の多言語版に。声と伴奏を分ける下準備がいらない。吹き替えの作成と書き出しは無料プランでもできる（無料分は透かし入り）。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#27AE60">🟢 無料枠あり</span>
+        <span class="link">🔗 <a href="https://elevenlabs.io/docs/changelog/2026/12/21#dubbing-v2-5-20261221" target="_blank" rel="noopener">ElevenLabs 公式更新履歴</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="音楽・音声" data-search="elevenlabs の音楽生成で、文章から作った自分だけの声に歌わせられる（12/21）：できた歌を別の言語で歌い直すことも  「こんな声」と文章で書いて作った声を、音楽生成の歌い手に選べるようになった。曲を書きながらその場で声を作ることもできる。歌詞のある完成曲は、歌詞を翻訳して新しい言語で歌い直せる。 ブランド専用の歌声でcmソングやジングルを作る、同じ曲の英語版・日本語版をそろえる、といった使い方に。音楽生成の画面か、flows の音楽の部品から選ぶ。" style="border-left: 4px solid #1DB954;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
+          <span class="date-badge">📅 2026-12-21</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>ElevenLabs の音楽生成で、文章から作った自分だけの声に歌わせられる（12/21）：できた歌を別の言語で歌い直すことも</h2>
+      <p class="summary">「こんな声」と文章で書いて作った声を、音楽生成の歌い手に選べるようになった。曲を書きながらその場で声を作ることもできる。歌詞のある完成曲は、歌詞を翻訳して新しい言語で歌い直せる。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> ブランド専用の歌声でCMソングやジングルを作る、同じ曲の英語版・日本語版をそろえる、といった使い方に。音楽生成の画面か、Flows の音楽の部品から選ぶ。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://elevenlabs.io/docs/changelog/2026/12/21#designed-voices-in-songs-20261221" target="_blank" rel="noopener">ElevenLabs 公式更新履歴</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="ワークフロー自動化" data-search="chatgpt が会議を聞いて、議事録とやることをまとめてくれる（12/22）：会議中にこっそり質問もできる  chatgpt の「dot」が、参加者の許可を得たうえでパソコンの音声から会議を文字起こしし、終わるとメモとやることの一覧を残す。会議に参加者として入ってこないのが特徴。会議中に「さっき何を送ると決めた？」と自分だけ聞くこともできる。 制作の打ち合わせやfb会の記録に。mac のデスクトップアプリで、business・enterprise プランの対象者に順次公開中（enterprise は管理者が有効にする必要あり）。録る前に参加者の許可を取る。" style="border-left: 4px solid #F39C12;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#F39C12">⚡ ワークフロー自動化</span>
+          <span class="date-badge">📅 2026-12-22</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>ChatGPT が会議を聞いて、議事録とやることをまとめてくれる（12/22）：会議中にこっそり質問もできる</h2>
+      <p class="summary">ChatGPT の「dot」が、参加者の許可を得たうえでパソコンの音声から会議を文字起こしし、終わるとメモとやることの一覧を残す。会議に参加者として入ってこないのが特徴。会議中に「さっき何を送ると決めた？」と自分だけ聞くこともできる。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 制作の打ち合わせやFB会の記録に。Mac のデスクトップアプリで、Business・Enterprise プランの対象者に順次公開中（Enterprise は管理者が有効にする必要あり）。録る前に参加者の許可を取る。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#E67E22">🟠 ベータ版・順次公開</span>
+        <span class="link">🔗 <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes#dot-meetings-20261222" target="_blank" rel="noopener">ChatGPT リリースノート</a></span>
+      </div>
+    </div>
+    <div class="card past-item" data-cat="動画制作" data-search="elevenlabs「eleven lipsync」（12/17）：動画の台詞を差し替えると、口の動きも新しい音声に合わせて作り直してくれる  elevenlabs 初の口パク合わせモデル。元の動画と新しい音声を渡すと、話している人の口だけを新しい音声に合わせた動画が返ってくる。聞いている側の人の表情は元のまま。1080p以下なら60分、4kなら15分までの動画に対応。 海外向けの吹き替えだけでなく、撮り終わった広告の冒頭の一言や言い間違いを、撮り直しなしで差し替えられる（元の台詞と同じ長さにするのが条件）。elevencreative・api・mcpから使える。api料金は1080pまで1分3.30ドル、4kは1分4.95ドル。" style="border-left: 4px solid #FF6B35;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
@@ -164,7 +254,7 @@
         <span class="link">🔗 <a href="https://elevenlabs.io/blog/eleven-lipsync" target="_blank" rel="noopener">ElevenLabs 公式ブログ</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="動画制作" data-search="adobe firefly に「adobe labs」（ベータ・12月）：写真1枚から別アングルを作って動画に、動画の外側を描き足して縦横比を変更  firefly の中で、開発中の機能を先に試せる「adobe labs」が使えるようになった。写真を別のカメラアングルに変えて短い動画にする「generate camera angles」、画面の外側を作り足して比率を変える「expand video」、2つの加工の中間を並べて見比べる「blend looks」、指示文を単語ごとに差し替えられる「remix prompt」の4つ。画像・動画のモデルを見比べられる「model showcase」も追加。 横で撮った動画を縦のショートに広げる、商品写真1枚から別角度のカットを作る、といった使い方ができる。firefly のホームの左側「more tools」から「adobe labs」を開く。ベータなので仕上がりは試してから本番に使う。" style="border-left: 4px solid #FF6B35;">
+    <div class="card past-item" data-cat="動画制作" data-search="adobe firefly に「adobe labs」（ベータ・12月）：写真1枚から別アングルを作って動画に、動画の外側を描き足して縦横比を変更  firefly の中で、開発中の機能を先に試せる「adobe labs」が使えるようになった。写真を別のカメラアングルに変えて短い動画にする「generate camera angles」、画面の外側を作り足して比率を変える「expand video」、2つの加工の中間を並べて見比べる「blend looks」、指示文を単語ごとに差し替えられる「remix prompt」の4つ。画像・動画のモデルを見比べられる「model showcase」も追加。 横で撮った動画を縦のショートに広げる、商品写真1枚から別角度のカットを作る、といった使い方ができる。firefly のホームの左側「more tools」から「adobe labs」を開く。ベータなので仕上がりは試してから本番に使う。" style="border-left: 4px solid #FF6B35;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
@@ -182,7 +272,7 @@
         <span class="link">🔗 <a href="https://helpx.adobe.com/firefly/web/get-started/learn-the-basics/adobe-labs-overview.html" target="_blank" rel="noopener">Adobe 公式ヘルプ</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="ワークフロー自動化" data-search="tinct（12/22）：広告ごとに、内容の合ったランディングページをaiが自動で作ってくれる  広告アカウントと自社サイトをつなぐと、キャンペーン・広告グループ・広告ごとに専用のランディングページを、自社のデザインや言葉づかいに合わせて作るツール。直しはチャットで一言頼むだけ。元のページと比べてどれだけ成果が伸びたかも測ってくれる。google 広告と chatgpt 広告に対応。 広告クリエイティブを何本も回すとき、訴求ごとにページを作り分ける手間を減らせる。無料プランは毎月30クレジット・公開ページ数は無制限（ページに「made with tinct」の表示が付く）。日本語の仕上がりは公式に書かれていないので、まず無料で試すのがよい。" style="border-left: 4px solid #F39C12;">
+    <div class="card past-item" data-cat="ワークフロー自動化" data-search="tinct（12/22）：広告ごとに、内容の合ったランディングページをaiが自動で作ってくれる  広告アカウントと自社サイトをつなぐと、キャンペーン・広告グループ・広告ごとに専用のランディングページを、自社のデザインや言葉づかいに合わせて作るツール。直しはチャットで一言頼むだけ。元のページと比べてどれだけ成果が伸びたかも測ってくれる。google 広告と chatgpt 広告に対応。 広告クリエイティブを何本も回すとき、訴求ごとにページを作り分ける手間を減らせる。無料プランは毎月30クレジット・公開ページ数は無制限（ページに「made with tinct」の表示が付く）。日本語の仕上がりは公式に書かれていないので、まず無料で試すのがよい。" style="border-left: 4px solid #F39C12;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#F39C12">⚡ ワークフロー自動化</span>
@@ -200,7 +290,7 @@
         <span class="link">🔗 <a href="https://www.tinct.ai/" target="_blank" rel="noopener">Tinct 公式／Product Hunt</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="コーディング" data-search="google「antigravity」のスマホアプリが公開（12/21）：外出先からaiにアプリやサイトを作らせて、確認・承認までできる  google の開発用ai「antigravity」が iphone・ipad・android のアプリになった。パソコンを閉じたままクラウドでaiに作業させる使い方と、自分のパソコンで動いている作業をスマホから見て指示する使い方の2つ。変更内容の確認や承認もスマホでできる。 移動中に「この画面を直して」と頼んでおき、席に戻ったら仕上がりを見る、という進め方ができる。個人のgoogleアカウントなら無料プランでも使える。会社のアカウントは管理者の設定が必要な場合がある。" style="border-left: 4px solid #0099FF;">
+    <div class="card past-item" data-cat="コーディング" data-search="google「antigravity」のスマホアプリが公開（12/21）：外出先からaiにアプリやサイトを作らせて、確認・承認までできる  google の開発用ai「antigravity」が iphone・ipad・android のアプリになった。パソコンを閉じたままクラウドでaiに作業させる使い方と、自分のパソコンで動いている作業をスマホから見て指示する使い方の2つ。変更内容の確認や承認もスマホでできる。 移動中に「この画面を直して」と頼んでおき、席に戻ったら仕上がりを見る、という進め方ができる。個人のgoogleアカウントなら無料プランでも使える。会社のアカウントは管理者の設定が必要な場合がある。" style="border-left: 4px solid #0099FF;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#0099FF">💻 コーディング</span>
@@ -5958,24 +6048,6 @@
       <div class="card-footer">
         <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
         <span class="link">🔗 <a href="https://help.openai.com/en/articles/chatgpt-voice-files-projects-2026" target="_blank" rel="noopener">OpenAI Help Center</a></span>
-      </div>
-    </div>
-    <div class="card past-item" data-cat="音楽・音声" data-search="elevenlabs dubbing v2（8/6）：90言語以上に吹き替え、話者の感情・声質・タイミングを保持  elevenlabsがdubbing v2を発表（8/6）。90言語以上に対応し、元話者の感情・トーン・演技スタイルを保持したまま翻訳。ターゲット言語で最も自然な表現に適応させ、元音声のタイミングに同期。話者の声質・ピッチを自動でボイスクローンする。apiは数週間以内に提供予定。 動画コンテンツの多言語展開が現実的に。日本語のプロモ動画を、話者の声と感情のまま英語・中国語版にできる。海外向けsns運用やクライアントのグローバル案件に効く。api提供後は自社ワークフローへの組み込みも可能。" style="border-left: 4px solid #1DB954;">
-      <div class="card-header">
-        <span>
-          <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
-          <span class="date-badge">📅 2026-08-06</span>
-        </span>
-        <span class="stars">⭐⭐⭐⭐⭐</span>
-      </div>
-      <h2>ElevenLabs Dubbing v2（8/6）：90言語以上に吹き替え、話者の感情・声質・タイミングを保持</h2>
-      <p class="summary">ElevenLabsがDubbing v2を発表（8/6）。90言語以上に対応し、元話者の感情・トーン・演技スタイルを保持したまま翻訳。ターゲット言語で最も自然な表現に適応させ、元音声のタイミングに同期。話者の声質・ピッチを自動でボイスクローンする。APIは数週間以内に提供予定。</p>
-      <div class="how-to-use">
-        <strong>💡 こう使える:</strong> 動画コンテンツの多言語展開が現実的に。日本語のプロモ動画を、話者の声と感情のまま英語・中国語版にできる。海外向けSNS運用やクライアントのグローバル案件に効く。API提供後は自社ワークフローへの組み込みも可能。
-      </div>
-      <div class="card-footer">
-        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
-        <span class="link">🔗 <a href="https://elevenlabs.io/dubbing-studio" target="_blank" rel="noopener">ElevenLabs</a></span>
       </div>
     </div>
     <div class="card past-item" data-cat="動画制作" data-search="xai grok imagine video 1.5 拡張（8/1）：画像・音声リファレンス対応、ネイティブ1080p  xaiがgrok imagine video 1.5を拡張（8/1）。画像リファレンスと音声リファレンスに対応し、テキスト→動画とネイティブ1080p生成が可能に。1生成あたり最大7つのリファレンスを使え、シーン制御と声の一貫性が向上。grok/ios/android/xai apiで利用可能。価格は$4.20/分（sora 2の$30/分に対して大幅に安い）。 参照画像でビジュアルを、参照音声で声を固定できるので、キャラクターや世界観の一貫性を保った動画を量産できる。1080pで低価格なのでsns動画の大量制作に向く。" style="border-left: 4px solid #FF6B35;">
