@@ -133,8 +133,8 @@
 <input type="radio" name="tab" id="tabArchive" class="switch">
 <input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat6" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
 <div class="tabs">
-  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">5件</span></label>
-  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">640件</span></label>
+  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">4件</span></label>
+  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">644件</span></label>
 </div>
 
 <div class="controls" id="controls">
@@ -142,11 +142,83 @@
   <div class="search-box">
     <input type="text" id="searchInput" placeholder="🔍 キーワードで検索（例: Sora, 動画生成, 無料）">
   </div>
-  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (163)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (129)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (100)</label><label class="filter-btn" for="cat4">💻 コーディング (79)</label><label class="filter-btn" for="cat5">🎵 音楽・音声 (73)</label><label class="filter-btn" for="cat6">⚡ ワークフロー自動化 (73)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (22)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
+  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (164)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (129)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (100)</label><label class="filter-btn" for="cat4">💻 コーディング (80)</label><label class="filter-btn" for="cat5">🎵 音楽・音声 (74)</label><label class="filter-btn" for="cat6">⚡ ワークフロー自動化 (74)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (22)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
 </div>
 <div class="result-count" id="resultCount"></div>
 <div id="cardContainer">
-    <div class="card latest-item" data-cat="音楽・音声" data-search="chatgpt と codex で音が作れるように（12/23）：動画やゲームに、効果音・環境音・bgm・ナレーションを文章の指示で重ねられる  「場面全体に静かな雨、ドアが開く時にきしむ音」のように書くと、効果音・環境音・歌なしの音楽・合成音声の台詞をステレオで作り、作品に重ねてくれる。「雨を小さく、雷を2秒遅らせて」と後から直すこともできる。歌・声の複製・手持ちの音声の編集はできない。 音のない動画やモーションの仮の音付けに。chatgpt は「work」で高い推論のモデルを選び、動画を渡して、鳴らしたい音とタイミングを書く。codex でも同じように頼める。" style="border-left: 4px solid #1DB954;">
+    <div class="card latest-item" data-cat="音楽・音声" data-search="higgsfield に効果音づけの「/sfx」（12/21）：完成した動画を渡すと、動きに合った効果音を選んで、タイミングも音量も合わせてくれる  動画の見せ場をaiが見つけて、足音・打撃音・クリック音・環境音などを epidemic sound の音源から選び、動きに合わせて付けてくれる。合う音が無ければ生成する。元の声や音楽はそのまま残り、効果音は話し声の下で自動的に小さくなる。使った音の一覧も時刻つきで出る。 higgsfield の supercomputer か、higgsfield をつないだ claude などの会話に動画を付けて、頭に「/sfx」と書いて頼む。「もう少し控えめに」「縦動画のsns向けに」と続けて直せる。音源のダウンロード数には上限があり、直すたびに少し使う。音楽と声は足さない。" style="border-left: 4px solid #1DB954;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
+          <span class="date-badge">📅 2026-12-21</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+      </div>
+      <h2>Higgsfield に効果音づけの「/sfx」（12/21）：完成した動画を渡すと、動きに合った効果音を選んで、タイミングも音量も合わせてくれる</h2>
+      <p class="summary">動画の見せ場をAIが見つけて、足音・打撃音・クリック音・環境音などを Epidemic Sound の音源から選び、動きに合わせて付けてくれる。合う音が無ければ生成する。元の声や音楽はそのまま残り、効果音は話し声の下で自動的に小さくなる。使った音の一覧も時刻つきで出る。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> Higgsfield の Supercomputer か、Higgsfield をつないだ Claude などの会話に動画を付けて、頭に「/sfx」と書いて頼む。「もう少し控えめに」「縦動画のSNS向けに」と続けて直せる。音源のダウンロード数には上限があり、直すたびに少し使う。音楽と声は足さない。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://higgsfield.ai/creator-hub/changelog#sound-effects-sfx-20261221" target="_blank" rel="noopener">Higgsfield 公式更新履歴</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="動画制作" data-search="動画の高画質化「flux video upscale v2」（12/22）：1本60秒まで対応、480pから4kへ一発で。higgsfield でも使える  1回に処理できる長さが20秒から60秒に延びた。細部を描き足す creative は最大5倍まで拡大でき、480pを一度で4kにできる。元に忠実な precise は最大2倍速くなった。文字の読みやすさやアニメの線もきれいになり、コマ数は元の動画に合わせて最大30fpsまで保つ。 higgsfield の「flux.3 upscaler」に動画を入れるだけ。人の顔・ロゴ・文字が入る広告は precise、ai生成の粗い動画を作り込みたい時は creative。60fpsの素材は30fpsになるので注意。開発元のapiは値段据え置き。" style="border-left: 4px solid #FF6B35;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
+          <span class="date-badge">📅 2026-12-22</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>動画の高画質化「FLUX Video Upscale V2」（12/22）：1本60秒まで対応、480pから4Kへ一発で。Higgsfield でも使える</h2>
+      <p class="summary">1回に処理できる長さが20秒から60秒に延びた。細部を描き足す Creative は最大5倍まで拡大でき、480pを一度で4Kにできる。元に忠実な Precise は最大2倍速くなった。文字の読みやすさやアニメの線もきれいになり、コマ数は元の動画に合わせて最大30fpsまで保つ。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> Higgsfield の「FLUX.3 Upscaler」に動画を入れるだけ。人の顔・ロゴ・文字が入る広告は Precise、AI生成の粗い動画を作り込みたい時は Creative。60fpsの素材は30fpsになるので注意。開発元のAPIは値段据え置き。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://docs.bfl.ai/release-notes#flux-video-upscale-v2-20261222" target="_blank" rel="noopener">Black Forest Labs 公式・Higgsfield 公式更新履歴</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="ワークフロー自動化" data-search="luma「luma build」（ベータ・12/21）：制作用の小さなアプリを探す・改造する・言葉で作る。作業中のキャンバスでそのまま動く  luma の中にできた、クリエイター向けのアプリ置き場。動画のタイムライン編集、レイヤー付きの画像編集（psd書き出し可）、3dの絵コンテ作りなどのアプリをキャンバス上で開ける。欲しい道具が無ければ、文章で頼むとaiが最初の版を作り、チームにも共有できる。 「自社の縦横比に一括で書き出す」「テロップの色を揃える」のような、毎回手でやっている作業を専用アプリにしてみる。人のアプリを複製して自分用に直すのも可。対象の有料プランから順番に開放中で、使うと luma のクレジットを消費する。" style="border-left: 4px solid #F39C12;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#F39C12">⚡ ワークフロー自動化</span>
+          <span class="date-badge">📅 2026-12-21</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>Luma「Luma Build」（ベータ・12/21）：制作用の小さなアプリを探す・改造する・言葉で作る。作業中のキャンバスでそのまま動く</h2>
+      <p class="summary">Luma の中にできた、クリエイター向けのアプリ置き場。動画のタイムライン編集、レイヤー付きの画像編集（PSD書き出し可）、3Dの絵コンテ作りなどのアプリをキャンバス上で開ける。欲しい道具が無ければ、文章で頼むとAIが最初の版を作り、チームにも共有できる。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 「自社の縦横比に一括で書き出す」「テロップの色を揃える」のような、毎回手でやっている作業を専用アプリにしてみる。人のアプリを複製して自分用に直すのも可。対象の有料プランから順番に開放中で、使うと Luma のクレジットを消費する。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#E67E22">🟠 ベータ版・順次公開</span>
+        <span class="link">🔗 <a href="https://lumalabs.ai/news/introducing-luma-build" target="_blank" rel="noopener">Luma 公式</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="コーディング" data-search="21st の「taste」（12/24）：好きなデザインを理由つきでためると、aiがその好みを読んでから画面を作ってくれる  実在のアプリやサイト、部品を探して「余白が落ち着いていて読みやすい」のように理由つきで保存すると、claude code・codex・cursor などがそれを読んでからデザインする。案はキャンバスに並べて見比べられ、直したい所にコメントを付けると次の版が返ってくる。 lpやサイトをaiに作らせると毎回似た見た目になる、という時に。参考サイトを5〜10個、理由つきでためてから頼む。チームで同じ好みを共有できる。無料はプロジェクト2つまで、有料は1人月10ドルから（年払い）。" style="border-left: 4px solid #0099FF;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#0099FF">💻 コーディング</span>
+          <span class="date-badge">📅 2026-12-24</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>21st の「Taste」（12/24）：好きなデザインを理由つきでためると、AIがその好みを読んでから画面を作ってくれる</h2>
+      <p class="summary">実在のアプリやサイト、部品を探して「余白が落ち着いていて読みやすい」のように理由つきで保存すると、Claude Code・Codex・Cursor などがそれを読んでからデザインする。案はキャンバスに並べて見比べられ、直したい所にコメントを付けると次の版が返ってくる。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> LPやサイトをAIに作らせると毎回似た見た目になる、という時に。参考サイトを5〜10個、理由つきでためてから頼む。チームで同じ好みを共有できる。無料はプロジェクト2つまで、有料は1人月10ドルから（年払い）。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#27AE60">🟢 無料枠あり</span>
+        <span class="link">🔗 <a href="https://21st.dev/#taste-20261224" target="_blank" rel="noopener">21st 公式・Product Hunt</a></span>
+      </div>
+    </div>
+    <div class="card past-item" data-cat="音楽・音声" data-search="chatgpt と codex で音が作れるように（12/23）：動画やゲームに、効果音・環境音・bgm・ナレーションを文章の指示で重ねられる  「場面全体に静かな雨、ドアが開く時にきしむ音」のように書くと、効果音・環境音・歌なしの音楽・合成音声の台詞をステレオで作り、作品に重ねてくれる。「雨を小さく、雷を2秒遅らせて」と後から直すこともできる。歌・声の複製・手持ちの音声の編集はできない。 音のない動画やモーションの仮の音付けに。chatgpt は「work」で高い推論のモデルを選び、動画を渡して、鳴らしたい音とタイミングを書く。codex でも同じように頼める。" style="border-left: 4px solid #1DB954;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
@@ -164,7 +236,7 @@
         <span class="link">🔗 <a href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex" target="_blank" rel="noopener">OpenAI ヘルプ / ChatGPT リリースノート</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="画像・デザイン" data-search="ideogram「4.6 layerize」（12/22）：1枚に統合された広告画像を、文字・物・背景のレイヤーに分解。文字は打ち直せる  元データのない完成画像（jpeg・png・webp、50mbまで）を、文字・それぞれの物・背景に分け、物に隠れていた部分も描き足す。レイヤーごとに移動・拡大縮小・非表示・差し替えができ、文字は書き換えや翻訳、書体の変更もできる。公式の説明では2kの画像1枚で約37秒。 元データが無いバナーの価格や見出しの差し替え、他の言語版づくり、静止画を動かす前の素材分けに。ideogram のアプリ（登録が必要。無料でどこまで使えるかは未確認）で使える。apiは1枚0.04ドル＋前面レイヤー1枚ごとに0.03ドル（上限0.94ドル）。" style="border-left: 4px solid #9B59B6;">
+    <div class="card past-item" data-cat="画像・デザイン" data-search="ideogram「4.6 layerize」（12/22）：1枚に統合された広告画像を、文字・物・背景のレイヤーに分解。文字は打ち直せる  元データのない完成画像（jpeg・png・webp、50mbまで）を、文字・それぞれの物・背景に分け、物に隠れていた部分も描き足す。レイヤーごとに移動・拡大縮小・非表示・差し替えができ、文字は書き換えや翻訳、書体の変更もできる。公式の説明では2kの画像1枚で約37秒。 元データが無いバナーの価格や見出しの差し替え、他の言語版づくり、静止画を動かす前の素材分けに。ideogram のアプリ（登録が必要。無料でどこまで使えるかは未確認）で使える。apiは1枚0.04ドル＋前面レイヤー1枚ごとに0.03ドル（上限0.94ドル）。" style="border-left: 4px solid #9B59B6;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#9B59B6">🎨 画像・デザイン</span>
@@ -182,7 +254,7 @@
         <span class="link">🔗 <a href="https://ideogram.ai/models/ideogram-4.6-layerize/" target="_blank" rel="noopener">Ideogram 公式</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="音楽・音声" data-search="elevenlabs の吹き替え「dubbing v2.5」が全員に開放（12/21）：台詞だけでなく、歌もメロディを保ったまま別の言語に  12/15 に発表された新モデルが全ワークスペースで使えるようになり、標準の吹き替えモデルになった。音楽入りの音声をそのまま渡すと、伴奏は変えずに台詞・ナレーション・歌声だけを90以上の言語（日本語も）に吹き替える。公式の社内評価では、前の v2 より単語の誤りが60%減。料金は v2 と同じ。 歌入りの広告やミュージックビデオ、bgm付きの動画の多言語版に。声と伴奏を分ける下準備がいらない。吹き替えの作成と書き出しは無料プランでもできる（無料分は透かし入り）。" style="border-left: 4px solid #1DB954;">
+    <div class="card past-item" data-cat="音楽・音声" data-search="elevenlabs の吹き替え「dubbing v2.5」が全員に開放（12/21）：台詞だけでなく、歌もメロディを保ったまま別の言語に  12/15 に発表された新モデルが全ワークスペースで使えるようになり、標準の吹き替えモデルになった。音楽入りの音声をそのまま渡すと、伴奏は変えずに台詞・ナレーション・歌声だけを90以上の言語（日本語も）に吹き替える。公式の社内評価では、前の v2 より単語の誤りが60%減。料金は v2 と同じ。 歌入りの広告やミュージックビデオ、bgm付きの動画の多言語版に。声と伴奏を分ける下準備がいらない。吹き替えの作成と書き出しは無料プランでもできる（無料分は透かし入り）。" style="border-left: 4px solid #1DB954;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
@@ -200,7 +272,7 @@
         <span class="link">🔗 <a href="https://elevenlabs.io/docs/changelog/2026/12/21#dubbing-v2-5-20261221" target="_blank" rel="noopener">ElevenLabs 公式更新履歴</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="音楽・音声" data-search="elevenlabs の音楽生成で、文章から作った自分だけの声に歌わせられる（12/21）：できた歌を別の言語で歌い直すことも  「こんな声」と文章で書いて作った声を、音楽生成の歌い手に選べるようになった。曲を書きながらその場で声を作ることもできる。歌詞のある完成曲は、歌詞を翻訳して新しい言語で歌い直せる。 ブランド専用の歌声でcmソングやジングルを作る、同じ曲の英語版・日本語版をそろえる、といった使い方に。音楽生成の画面か、flows の音楽の部品から選ぶ。" style="border-left: 4px solid #1DB954;">
+    <div class="card past-item" data-cat="音楽・音声" data-search="elevenlabs の音楽生成で、文章から作った自分だけの声に歌わせられる（12/21）：できた歌を別の言語で歌い直すことも  「こんな声」と文章で書いて作った声を、音楽生成の歌い手に選べるようになった。曲を書きながらその場で声を作ることもできる。歌詞のある完成曲は、歌詞を翻訳して新しい言語で歌い直せる。 ブランド専用の歌声でcmソングやジングルを作る、同じ曲の英語版・日本語版をそろえる、といった使い方に。音楽生成の画面か、flows の音楽の部品から選ぶ。" style="border-left: 4px solid #1DB954;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
@@ -218,7 +290,7 @@
         <span class="link">🔗 <a href="https://elevenlabs.io/docs/changelog/2026/12/21#designed-voices-in-songs-20261221" target="_blank" rel="noopener">ElevenLabs 公式更新履歴</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="ワークフロー自動化" data-search="chatgpt が会議を聞いて、議事録とやることをまとめてくれる（12/22）：会議中にこっそり質問もできる  chatgpt の「dot」が、参加者の許可を得たうえでパソコンの音声から会議を文字起こしし、終わるとメモとやることの一覧を残す。会議に参加者として入ってこないのが特徴。会議中に「さっき何を送ると決めた？」と自分だけ聞くこともできる。 制作の打ち合わせやfb会の記録に。mac のデスクトップアプリで、business・enterprise プランの対象者に順次公開中（enterprise は管理者が有効にする必要あり）。録る前に参加者の許可を取る。" style="border-left: 4px solid #F39C12;">
+    <div class="card past-item" data-cat="ワークフロー自動化" data-search="chatgpt が会議を聞いて、議事録とやることをまとめてくれる（12/22）：会議中にこっそり質問もできる  chatgpt の「dot」が、参加者の許可を得たうえでパソコンの音声から会議を文字起こしし、終わるとメモとやることの一覧を残す。会議に参加者として入ってこないのが特徴。会議中に「さっき何を送ると決めた？」と自分だけ聞くこともできる。 制作の打ち合わせやfb会の記録に。mac のデスクトップアプリで、business・enterprise プランの対象者に順次公開中（enterprise は管理者が有効にする必要あり）。録る前に参加者の許可を取る。" style="border-left: 4px solid #F39C12;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#F39C12">⚡ ワークフロー自動化</span>
