@@ -77,8 +77,8 @@
   #tabArchive:checked ~ #cat2:checked ~ #cardContainer .card:not([data-cat="AIプラットフォーム"]) { display: none; }
   #tabArchive:checked ~ #cat3:checked ~ #cardContainer .card:not([data-cat="画像・デザイン"]) { display: none; }
   #tabArchive:checked ~ #cat4:checked ~ #cardContainer .card:not([data-cat="コーディング"]) { display: none; }
-  #tabArchive:checked ~ #cat5:checked ~ #cardContainer .card:not([data-cat="音楽・音声"]) { display: none; }
-  #tabArchive:checked ~ #cat6:checked ~ #cardContainer .card:not([data-cat="ワークフロー自動化"]) { display: none; }
+  #tabArchive:checked ~ #cat5:checked ~ #cardContainer .card:not([data-cat="ワークフロー自動化"]) { display: none; }
+  #tabArchive:checked ~ #cat6:checked ~ #cardContainer .card:not([data-cat="音楽・音声"]) { display: none; }
   #tabArchive:checked ~ #cat7:checked ~ #cardContainer .card:not([data-cat="マルチモーダル"]) { display: none; }
   #tabArchive:checked ~ #cat8:checked ~ #cardContainer .card:not([data-cat="開発者向け"]) { display: none; }
   #cat0:checked ~ .controls label[for="cat0"], #cat1:checked ~ .controls label[for="cat1"], #cat2:checked ~ .controls label[for="cat2"], #cat3:checked ~ .controls label[for="cat3"], #cat4:checked ~ .controls label[for="cat4"], #cat5:checked ~ .controls label[for="cat5"], #cat6:checked ~ .controls label[for="cat6"], #cat7:checked ~ .controls label[for="cat7"], #cat8:checked ~ .controls label[for="cat8"] { background: #58a6ff; color: #fff; border-color: #58a6ff; }
@@ -131,10 +131,10 @@
 
 <input type="radio" name="tab" id="tabLatest" class="switch" checked>
 <input type="radio" name="tab" id="tabArchive" class="switch">
-<input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat6" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
+<input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat6" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
 <div class="tabs">
-  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">4件</span></label>
-  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">644件</span></label>
+  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">2件</span></label>
+  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">646件</span></label>
 </div>
 
 <div class="controls" id="controls">
@@ -142,11 +142,47 @@
   <div class="search-box">
     <input type="text" id="searchInput" placeholder="🔍 キーワードで検索（例: Sora, 動画生成, 無料）">
   </div>
-  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (164)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (129)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (100)</label><label class="filter-btn" for="cat4">💻 コーディング (80)</label><label class="filter-btn" for="cat5">🎵 音楽・音声 (74)</label><label class="filter-btn" for="cat6">⚡ ワークフロー自動化 (74)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (22)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
+  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (164)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (129)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (101)</label><label class="filter-btn" for="cat4">💻 コーディング (80)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (75)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (74)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (22)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
 </div>
 <div class="result-count" id="resultCount"></div>
 <div id="cardContainer">
-    <div class="card latest-item" data-cat="音楽・音声" data-search="higgsfield に効果音づけの「/sfx」（12/21）：完成した動画を渡すと、動きに合った効果音を選んで、タイミングも音量も合わせてくれる  動画の見せ場をaiが見つけて、足音・打撃音・クリック音・環境音などを epidemic sound の音源から選び、動きに合わせて付けてくれる。合う音が無ければ生成する。元の声や音楽はそのまま残り、効果音は話し声の下で自動的に小さくなる。使った音の一覧も時刻つきで出る。 higgsfield の supercomputer か、higgsfield をつないだ claude などの会話に動画を付けて、頭に「/sfx」と書いて頼む。「もう少し控えめに」「縦動画のsns向けに」と続けて直せる。音源のダウンロード数には上限があり、直すたびに少し使う。音楽と声は足さない。" style="border-left: 4px solid #1DB954;">
+    <div class="card latest-item" data-cat="画像・デザイン" data-search="claude「3d builds」（ベータ・12/21）：作りたい物を言葉や写真で伝えると、3dモデルを設計。動きと強度を試して、3dプリント用に書き出せる  anthropicが12/21に公開した、立体物を設計するための新しいアーティファクト。言葉・写真・スケッチ・cadファイルを渡すとclaudeが3dモデルを作り、会話やコメントで直せる。物理シミュレーションで動かしたり、曲がりや壊れそうな場所の目安を見たりしてから、部品の一覧と組み立て手順つきでファイルを出せる。cadの経験はいらない。 撮影用の小道具・台・機材の取り付け具、展示の什器、ノベルティの試作に向く。claudeのチャットで「3d buildsを使って」と書き、寸法と作り方（3dプリント・木材・厚紙など）を伝えるだけ。1つの設計で使う量は普通の会話より多い。重さがかかる物は実物でも確かめること。武器と、著作権のあるキャラクターは作れない。" style="border-left: 4px solid #9B59B6;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#9B59B6">🎨 画像・デザイン</span>
+          <span class="date-badge">📅 2026-12-21</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>Claude「3D Builds」（ベータ・12/21）：作りたい物を言葉や写真で伝えると、3Dモデルを設計。動きと強度を試して、3Dプリント用に書き出せる</h2>
+      <p class="summary">Anthropicが12/21に公開した、立体物を設計するための新しいアーティファクト。言葉・写真・スケッチ・CADファイルを渡すとClaudeが3Dモデルを作り、会話やコメントで直せる。物理シミュレーションで動かしたり、曲がりや壊れそうな場所の目安を見たりしてから、部品の一覧と組み立て手順つきでファイルを出せる。CADの経験はいらない。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 撮影用の小道具・台・機材の取り付け具、展示の什器、ノベルティの試作に向く。Claudeのチャットで「3D Buildsを使って」と書き、寸法と作り方（3Dプリント・木材・厚紙など）を伝えるだけ。1つの設計で使う量は普通の会話より多い。重さがかかる物は実物でも確かめること。武器と、著作権のあるキャラクターは作れない。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://claude.com/blog/claude-3d-builds" target="_blank" rel="noopener">Anthropic 公式</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="ワークフロー自動化" data-search="n8n「werk」（試験公開・12/21）：aiに図や試作画面を作らせて、その上に直接コメントして直せる無料アプリ。繰り返しの仕事はボットに任せられる  自動化ツールのn8nが出した、aiエージェント用の無料デスクトップアプリ（オープンソース）。複数のaiを並べて動かし、図・触れる試作画面・ファイルに直接コメントを付けて直させられる。決まった時間やきっかけで動くボットも作れる。claudeやchatgptの契約、apiキー、パソコン内のモデルをそのまま使える。 webページやアプリの試作を見ながら直したい時や、slack・notion・google workspaceとつないで定型作業を任せたい時に。mac（appleシリコン）・linux版があり、windowsは実験版。試験公開の段階なので、まずは本番以外の作業で試すのがおすすめ。" style="border-left: 4px solid #F39C12;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#F39C12">⚡ ワークフロー自動化</span>
+          <span class="date-badge">📅 2026-12-21</span>
+        </span>
+        <span class="stars">⭐⭐⭐</span>
+      </div>
+      <h2>n8n「Werk」（試験公開・12/21）：AIに図や試作画面を作らせて、その上に直接コメントして直せる無料アプリ。繰り返しの仕事はボットに任せられる</h2>
+      <p class="summary">自動化ツールのn8nが出した、AIエージェント用の無料デスクトップアプリ（オープンソース）。複数のAIを並べて動かし、図・触れる試作画面・ファイルに直接コメントを付けて直させられる。決まった時間やきっかけで動くボットも作れる。ClaudeやChatGPTの契約、APIキー、パソコン内のモデルをそのまま使える。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> Webページやアプリの試作を見ながら直したい時や、Slack・Notion・Google Workspaceとつないで定型作業を任せたい時に。Mac（Appleシリコン）・Linux版があり、Windowsは実験版。試験公開の段階なので、まずは本番以外の作業で試すのがおすすめ。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#27AE60">🟢 無料で今すぐ</span>
+        <span class="link">🔗 <a href="https://github.com/n8n-io/werk" target="_blank" rel="noopener">n8n 公式（GitHub）</a></span>
+      </div>
+    </div>
+    <div class="card past-item" data-cat="音楽・音声" data-search="higgsfield に効果音づけの「/sfx」（12/21）：完成した動画を渡すと、動きに合った効果音を選んで、タイミングも音量も合わせてくれる  動画の見せ場をaiが見つけて、足音・打撃音・クリック音・環境音などを epidemic sound の音源から選び、動きに合わせて付けてくれる。合う音が無ければ生成する。元の声や音楽はそのまま残り、効果音は話し声の下で自動的に小さくなる。使った音の一覧も時刻つきで出る。 higgsfield の supercomputer か、higgsfield をつないだ claude などの会話に動画を付けて、頭に「/sfx」と書いて頼む。「もう少し控えめに」「縦動画のsns向けに」と続けて直せる。音源のダウンロード数には上限があり、直すたびに少し使う。音楽と声は足さない。" style="border-left: 4px solid #1DB954;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
@@ -164,7 +200,7 @@
         <span class="link">🔗 <a href="https://higgsfield.ai/creator-hub/changelog#sound-effects-sfx-20261221" target="_blank" rel="noopener">Higgsfield 公式更新履歴</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="動画制作" data-search="動画の高画質化「flux video upscale v2」（12/22）：1本60秒まで対応、480pから4kへ一発で。higgsfield でも使える  1回に処理できる長さが20秒から60秒に延びた。細部を描き足す creative は最大5倍まで拡大でき、480pを一度で4kにできる。元に忠実な precise は最大2倍速くなった。文字の読みやすさやアニメの線もきれいになり、コマ数は元の動画に合わせて最大30fpsまで保つ。 higgsfield の「flux.3 upscaler」に動画を入れるだけ。人の顔・ロゴ・文字が入る広告は precise、ai生成の粗い動画を作り込みたい時は creative。60fpsの素材は30fpsになるので注意。開発元のapiは値段据え置き。" style="border-left: 4px solid #FF6B35;">
+    <div class="card past-item" data-cat="動画制作" data-search="動画の高画質化「flux video upscale v2」（12/22）：1本60秒まで対応、480pから4kへ一発で。higgsfield でも使える  1回に処理できる長さが20秒から60秒に延びた。細部を描き足す creative は最大5倍まで拡大でき、480pを一度で4kにできる。元に忠実な precise は最大2倍速くなった。文字の読みやすさやアニメの線もきれいになり、コマ数は元の動画に合わせて最大30fpsまで保つ。 higgsfield の「flux.3 upscaler」に動画を入れるだけ。人の顔・ロゴ・文字が入る広告は precise、ai生成の粗い動画を作り込みたい時は creative。60fpsの素材は30fpsになるので注意。開発元のapiは値段据え置き。" style="border-left: 4px solid #FF6B35;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
@@ -182,7 +218,7 @@
         <span class="link">🔗 <a href="https://docs.bfl.ai/release-notes#flux-video-upscale-v2-20261222" target="_blank" rel="noopener">Black Forest Labs 公式・Higgsfield 公式更新履歴</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="ワークフロー自動化" data-search="luma「luma build」（ベータ・12/21）：制作用の小さなアプリを探す・改造する・言葉で作る。作業中のキャンバスでそのまま動く  luma の中にできた、クリエイター向けのアプリ置き場。動画のタイムライン編集、レイヤー付きの画像編集（psd書き出し可）、3dの絵コンテ作りなどのアプリをキャンバス上で開ける。欲しい道具が無ければ、文章で頼むとaiが最初の版を作り、チームにも共有できる。 「自社の縦横比に一括で書き出す」「テロップの色を揃える」のような、毎回手でやっている作業を専用アプリにしてみる。人のアプリを複製して自分用に直すのも可。対象の有料プランから順番に開放中で、使うと luma のクレジットを消費する。" style="border-left: 4px solid #F39C12;">
+    <div class="card past-item" data-cat="ワークフロー自動化" data-search="luma「luma build」（ベータ・12/21）：制作用の小さなアプリを探す・改造する・言葉で作る。作業中のキャンバスでそのまま動く  luma の中にできた、クリエイター向けのアプリ置き場。動画のタイムライン編集、レイヤー付きの画像編集（psd書き出し可）、3dの絵コンテ作りなどのアプリをキャンバス上で開ける。欲しい道具が無ければ、文章で頼むとaiが最初の版を作り、チームにも共有できる。 「自社の縦横比に一括で書き出す」「テロップの色を揃える」のような、毎回手でやっている作業を専用アプリにしてみる。人のアプリを複製して自分用に直すのも可。対象の有料プランから順番に開放中で、使うと luma のクレジットを消費する。" style="border-left: 4px solid #F39C12;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#F39C12">⚡ ワークフロー自動化</span>
@@ -200,7 +236,7 @@
         <span class="link">🔗 <a href="https://lumalabs.ai/news/introducing-luma-build" target="_blank" rel="noopener">Luma 公式</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="コーディング" data-search="21st の「taste」（12/24）：好きなデザインを理由つきでためると、aiがその好みを読んでから画面を作ってくれる  実在のアプリやサイト、部品を探して「余白が落ち着いていて読みやすい」のように理由つきで保存すると、claude code・codex・cursor などがそれを読んでからデザインする。案はキャンバスに並べて見比べられ、直したい所にコメントを付けると次の版が返ってくる。 lpやサイトをaiに作らせると毎回似た見た目になる、という時に。参考サイトを5〜10個、理由つきでためてから頼む。チームで同じ好みを共有できる。無料はプロジェクト2つまで、有料は1人月10ドルから（年払い）。" style="border-left: 4px solid #0099FF;">
+    <div class="card past-item" data-cat="コーディング" data-search="21st の「taste」（12/24）：好きなデザインを理由つきでためると、aiがその好みを読んでから画面を作ってくれる  実在のアプリやサイト、部品を探して「余白が落ち着いていて読みやすい」のように理由つきで保存すると、claude code・codex・cursor などがそれを読んでからデザインする。案はキャンバスに並べて見比べられ、直したい所にコメントを付けると次の版が返ってくる。 lpやサイトをaiに作らせると毎回似た見た目になる、という時に。参考サイトを5〜10個、理由つきでためてから頼む。チームで同じ好みを共有できる。無料はプロジェクト2つまで、有料は1人月10ドルから（年払い）。" style="border-left: 4px solid #0099FF;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#0099FF">💻 コーディング</span>
