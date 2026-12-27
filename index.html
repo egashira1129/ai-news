@@ -133,8 +133,8 @@
 <input type="radio" name="tab" id="tabArchive" class="switch">
 <input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat6" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
 <div class="tabs">
-  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">2件</span></label>
-  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">646件</span></label>
+  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">1件</span></label>
+  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">647件</span></label>
 </div>
 
 <div class="controls" id="controls">
@@ -142,11 +142,29 @@
   <div class="search-box">
     <input type="text" id="searchInput" placeholder="🔍 キーワードで検索（例: Sora, 動画生成, 無料）">
   </div>
-  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (164)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (129)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (101)</label><label class="filter-btn" for="cat4">💻 コーディング (80)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (75)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (74)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (22)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
+  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (164)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (129)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (102)</label><label class="filter-btn" for="cat4">💻 コーディング (80)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (75)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (74)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (22)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
 </div>
 <div class="result-count" id="resultCount"></div>
 <div id="cardContainer">
-    <div class="card latest-item" data-cat="画像・デザイン" data-search="claude「3d builds」（ベータ・12/21）：作りたい物を言葉や写真で伝えると、3dモデルを設計。動きと強度を試して、3dプリント用に書き出せる  anthropicが12/21に公開した、立体物を設計するための新しいアーティファクト。言葉・写真・スケッチ・cadファイルを渡すとclaudeが3dモデルを作り、会話やコメントで直せる。物理シミュレーションで動かしたり、曲がりや壊れそうな場所の目安を見たりしてから、部品の一覧と組み立て手順つきでファイルを出せる。cadの経験はいらない。 撮影用の小道具・台・機材の取り付け具、展示の什器、ノベルティの試作に向く。claudeのチャットで「3d buildsを使って」と書き、寸法と作り方（3dプリント・木材・厚紙など）を伝えるだけ。1つの設計で使う量は普通の会話より多い。重さがかかる物は実物でも確かめること。武器と、著作権のあるキャラクターは作れない。" style="border-left: 4px solid #9B59B6;">
+    <div class="card latest-item" data-cat="画像・デザイン" data-search="higgsfield の「使い放題」が claude・chatgpt からも使えるように（12/26）：チャットで頼んで作っても、対象モデルならクレジットが減らない  これまで使い放題（unlimited）と無料生成の枠は、higgsfieldのサイトで作る時だけのものだった。12/26の公式ヘルプの更新で、claude・cowork・chatgptにつないだhiggsfield（mcp）からの生成でも、サイトと同じモデル・同じ設定なら使えるようになった。 バナー案や絵コンテ用の画像を、claudeのチャットで何案も出す時に。使い放題の対象モデルは、higgsfieldの「manage account → subscription」の一覧で確かめて、モデル名を指定して頼む。無料生成の枠は「無料生成の枠を使って」と書いた時だけ使われる。claude code・cli・canvas・supercomputer から作ると、今までどおりクレジットが減るので注意。" style="border-left: 4px solid #9B59B6;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#9B59B6">🎨 画像・デザイン</span>
+          <span class="date-badge">📅 2026-12-26</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>Higgsfield の「使い放題」が Claude・ChatGPT からも使えるように（12/26）：チャットで頼んで作っても、対象モデルならクレジットが減らない</h2>
+      <p class="summary">これまで使い放題（Unlimited）と無料生成の枠は、Higgsfieldのサイトで作る時だけのものだった。12/26の公式ヘルプの更新で、Claude・Cowork・ChatGPTにつないだHiggsfield（MCP）からの生成でも、サイトと同じモデル・同じ設定なら使えるようになった。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> バナー案や絵コンテ用の画像を、Claudeのチャットで何案も出す時に。使い放題の対象モデルは、Higgsfieldの「Manage Account → Subscription」の一覧で確かめて、モデル名を指定して頼む。無料生成の枠は「無料生成の枠を使って」と書いた時だけ使われる。Claude Code・CLI・Canvas・Supercomputer から作ると、今までどおりクレジットが減るので注意。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://higgsfield.ai/creator-hub/help-center/integrations/what-is-higgsfield-mcp#unlimited-mcp-20261226" target="_blank" rel="noopener">Higgsfield 公式ヘルプ</a></span>
+      </div>
+    </div>
+    <div class="card past-item" data-cat="画像・デザイン" data-search="claude「3d builds」（ベータ・12/21）：作りたい物を言葉や写真で伝えると、3dモデルを設計。動きと強度を試して、3dプリント用に書き出せる  anthropicが12/21に公開した、立体物を設計するための新しいアーティファクト。言葉・写真・スケッチ・cadファイルを渡すとclaudeが3dモデルを作り、会話やコメントで直せる。物理シミュレーションで動かしたり、曲がりや壊れそうな場所の目安を見たりしてから、部品の一覧と組み立て手順つきでファイルを出せる。cadの経験はいらない。 撮影用の小道具・台・機材の取り付け具、展示の什器、ノベルティの試作に向く。claudeのチャットで「3d buildsを使って」と書き、寸法と作り方（3dプリント・木材・厚紙など）を伝えるだけ。1つの設計で使う量は普通の会話より多い。重さがかかる物は実物でも確かめること。武器と、著作権のあるキャラクターは作れない。" style="border-left: 4px solid #9B59B6;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#9B59B6">🎨 画像・デザイン</span>
@@ -164,7 +182,7 @@
         <span class="link">🔗 <a href="https://claude.com/blog/claude-3d-builds" target="_blank" rel="noopener">Anthropic 公式</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="ワークフロー自動化" data-search="n8n「werk」（試験公開・12/21）：aiに図や試作画面を作らせて、その上に直接コメントして直せる無料アプリ。繰り返しの仕事はボットに任せられる  自動化ツールのn8nが出した、aiエージェント用の無料デスクトップアプリ（オープンソース）。複数のaiを並べて動かし、図・触れる試作画面・ファイルに直接コメントを付けて直させられる。決まった時間やきっかけで動くボットも作れる。claudeやchatgptの契約、apiキー、パソコン内のモデルをそのまま使える。 webページやアプリの試作を見ながら直したい時や、slack・notion・google workspaceとつないで定型作業を任せたい時に。mac（appleシリコン）・linux版があり、windowsは実験版。試験公開の段階なので、まずは本番以外の作業で試すのがおすすめ。" style="border-left: 4px solid #F39C12;">
+    <div class="card past-item" data-cat="ワークフロー自動化" data-search="n8n「werk」（試験公開・12/21）：aiに図や試作画面を作らせて、その上に直接コメントして直せる無料アプリ。繰り返しの仕事はボットに任せられる  自動化ツールのn8nが出した、aiエージェント用の無料デスクトップアプリ（オープンソース）。複数のaiを並べて動かし、図・触れる試作画面・ファイルに直接コメントを付けて直させられる。決まった時間やきっかけで動くボットも作れる。claudeやchatgptの契約、apiキー、パソコン内のモデルをそのまま使える。 webページやアプリの試作を見ながら直したい時や、slack・notion・google workspaceとつないで定型作業を任せたい時に。mac（appleシリコン）・linux版があり、windowsは実験版。試験公開の段階なので、まずは本番以外の作業で試すのがおすすめ。" style="border-left: 4px solid #F39C12;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#F39C12">⚡ ワークフロー自動化</span>
