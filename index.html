@@ -133,8 +133,8 @@
 <input type="radio" name="tab" id="tabArchive" class="switch">
 <input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat6" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
 <div class="tabs">
-  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">1件</span></label>
-  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">647件</span></label>
+  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">5件</span></label>
+  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">651件</span></label>
 </div>
 
 <div class="controls" id="controls">
@@ -142,11 +142,101 @@
   <div class="search-box">
     <input type="text" id="searchInput" placeholder="🔍 キーワードで検索（例: Sora, 動画生成, 無料）">
   </div>
-  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (164)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (129)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (102)</label><label class="filter-btn" for="cat4">💻 コーディング (80)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (75)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (74)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (22)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
+  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (165)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (129)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (103)</label><label class="filter-btn" for="cat4">💻 コーディング (81)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (75)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (74)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (23)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
 </div>
 <div class="result-count" id="resultCount"></div>
 <div id="cardContainer">
-    <div class="card latest-item" data-cat="画像・デザイン" data-search="higgsfield の「使い放題」が claude・chatgpt からも使えるように（12/26）：チャットで頼んで作っても、対象モデルならクレジットが減らない  これまで使い放題（unlimited）と無料生成の枠は、higgsfieldのサイトで作る時だけのものだった。12/26の公式ヘルプの更新で、claude・cowork・chatgptにつないだhiggsfield（mcp）からの生成でも、サイトと同じモデル・同じ設定なら使えるようになった。 バナー案や絵コンテ用の画像を、claudeのチャットで何案も出す時に。使い放題の対象モデルは、higgsfieldの「manage account → subscription」の一覧で確かめて、モデル名を指定して頼む。無料生成の枠は「無料生成の枠を使って」と書いた時だけ使われる。claude code・cli・canvas・supercomputer から作ると、今までどおりクレジットが減るので注意。" style="border-left: 4px solid #9B59B6;">
+    <div class="card latest-item" data-cat="動画制作" data-search="higgsfield「genkai」（12/26）：普通の動画を、カット割りや効果線まで付いたアニメのシーンに作り直してくれる  3〜44秒の動画を渡すと、アニメとして作り直す新ツール。絵柄を変えるだけでなく、大胆なカメラアングル・衝撃の一枚絵・スピード線・速いカットまで付く。画質は480pか1080p、人物や場所の参照画像は10枚まで。絵柄は今風のテレビアニメ、90年代のセル画調、少女漫画風、少年バトル風など。 イベントやスポーツの実写素材を、告知やsns用のアニメ版に作り替える時に。higgsfield の video → higgsfield genkai で動画と参照画像を入れて生成する。音は元のまま残すか、日本語の台詞も含めて新しく作るかを選べる。claude や chatgpt につないだ higgsfield からは「/genkai」で頼める。使う動画は自分の物か、許可を取った物だけにする。" style="border-left: 4px solid #FF6B35;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
+          <span class="date-badge">📅 2026-12-26</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+      </div>
+      <h2>Higgsfield「Genkai」（12/26）：普通の動画を、カット割りや効果線まで付いたアニメのシーンに作り直してくれる</h2>
+      <p class="summary">3〜44秒の動画を渡すと、アニメとして作り直す新ツール。絵柄を変えるだけでなく、大胆なカメラアングル・衝撃の一枚絵・スピード線・速いカットまで付く。画質は480pか1080p、人物や場所の参照画像は10枚まで。絵柄は今風のテレビアニメ、90年代のセル画調、少女漫画風、少年バトル風など。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> イベントやスポーツの実写素材を、告知やSNS用のアニメ版に作り替える時に。Higgsfield の Video → Higgsfield Genkai で動画と参照画像を入れて生成する。音は元のまま残すか、日本語の台詞も含めて新しく作るかを選べる。Claude や ChatGPT につないだ Higgsfield からは「/genkai」で頼める。使う動画は自分の物か、許可を取った物だけにする。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://higgsfield.ai/creator-hub/changelog#higgsfield-genkai-20261226" target="_blank" rel="noopener">Higgsfield 公式</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="動画制作" data-search="higgsfield に動画モデル「magi-2.5」（12/28）：最長30秒・1080p・音付き。手持ちの動画の編集と、続きの追加もできる  sand.ai の動画モデル magi-2 の新しい版で、今は higgsfield だけで使える。4〜30秒・1080pの映像を音付きで作れるのに加えて、手持ちの動画の背景・色・季節を文章で変える編集と、動画の続きを作る延長が入った。画像・動画・音声をまとめて参照に渡せる。 撮り直せない素材の背景や季節だけを変えたい時、尺が足りないカットを伸ばしたい時に。公式ガイドでは、アニメの動画を、構図と動きのタイミングを保ったまま実写に変える使い方も紹介している。指定した長さより少し長く出ることがあるので、最後は編集で切る。claude や chatgpt につないだ higgsfield からも使える。" style="border-left: 4px solid #FF6B35;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
+          <span class="date-badge">📅 2026-12-28</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+      </div>
+      <h2>Higgsfield に動画モデル「MAGI-2.5」（12/28）：最長30秒・1080p・音付き。手持ちの動画の編集と、続きの追加もできる</h2>
+      <p class="summary">Sand.ai の動画モデル MAGI-2 の新しい版で、今は Higgsfield だけで使える。4〜30秒・1080pの映像を音付きで作れるのに加えて、手持ちの動画の背景・色・季節を文章で変える編集と、動画の続きを作る延長が入った。画像・動画・音声をまとめて参照に渡せる。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 撮り直せない素材の背景や季節だけを変えたい時、尺が足りないカットを伸ばしたい時に。公式ガイドでは、アニメの動画を、構図と動きのタイミングを保ったまま実写に変える使い方も紹介している。指定した長さより少し長く出ることがあるので、最後は編集で切る。Claude や ChatGPT につないだ Higgsfield からも使える。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://higgsfield.ai/magi/2-5#magi-2-5-20261228" target="_blank" rel="noopener">Higgsfield / Sand.ai</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="マルチモーダル" data-search="higgsfield mcp 3.0（12/26）：claude・chatgpt のチャットの中で、動画のカット編集・3dモデル・曲作り・画像のレイヤー分けまでできる  claude や chatgpt につないで使う higgsfield が大きく更新。作った動画をタイムラインで切る、気になる瞬間に印を付けて言葉で直す、文章や画像から3dモデルを作る、3秒〜10分の曲を作る、完成動画に合わせた曲を付ける、1枚の画像を2〜9枚のレイヤーに分ける、がチャットの中でできるようになった。 バナーの人物だけ差し替えたい時は、画像をレイヤーに分けてもらう。動画は「この瞬間をこう変えて」と印を付けて頼むと、直した新しい版が出る。好みの絵柄やいつもの設定も覚えて、claude・chatgpt・supercomputer で共通して使われる。まだの人は、claude のコネクタに mcp.higgsfield.ai/mcp を追加する。" style="border-left: 4px solid #E74C3C;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#E74C3C">🚀 マルチモーダル</span>
+          <span class="date-badge">📅 2026-12-26</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐⭐</span>
+      </div>
+      <h2>Higgsfield MCP 3.0（12/26）：Claude・ChatGPT のチャットの中で、動画のカット編集・3Dモデル・曲作り・画像のレイヤー分けまでできる</h2>
+      <p class="summary">Claude や ChatGPT につないで使う Higgsfield が大きく更新。作った動画をタイムラインで切る、気になる瞬間に印を付けて言葉で直す、文章や画像から3Dモデルを作る、3秒〜10分の曲を作る、完成動画に合わせた曲を付ける、1枚の画像を2〜9枚のレイヤーに分ける、がチャットの中でできるようになった。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> バナーの人物だけ差し替えたい時は、画像をレイヤーに分けてもらう。動画は「この瞬間をこう変えて」と印を付けて頼むと、直した新しい版が出る。好みの絵柄やいつもの設定も覚えて、Claude・ChatGPT・Supercomputer で共通して使われる。まだの人は、Claude のコネクタに mcp.higgsfield.ai/mcp を追加する。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://higgsfield.ai/creator-hub/changelog#higgsfield-mcp-3-20261226" target="_blank" rel="noopener">Higgsfield 公式</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="画像・デザイン" data-search="krea mcp（12/24）：claude・chatgpt に場面を文章で伝えると、クラウドのblenderで3dを組んで、画像や動画に書き出してくれる  krea のmcpに、クラウドの高性能gpuを使う機能が付いた。blender と unreal engine が最初から入っていて、自分のパソコンには何も入れなくていい。aiが下書きを出しては自分で直しながら仕上げ、作業中の画面も見られる。できた物は .blend や .glb で受け取れる。 動画の背景や商品カット用の3d空間を、blenderを触らずに作りたい時に。krea の公式ページにある見本の指示文を claude に送り、内容を書き換えるのが早い。料金は1時間あたり1.97ドルからで、動いている間だけ秒単位でかかる（起動ごとに最低1分）。始める前に「使う上限」を必ず伝えること。krea のアカウントが要る。" style="border-left: 4px solid #9B59B6;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#9B59B6">🎨 画像・デザイン</span>
+          <span class="date-badge">📅 2026-12-24</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>Krea MCP（12/24）：Claude・ChatGPT に場面を文章で伝えると、クラウドのBlenderで3Dを組んで、画像や動画に書き出してくれる</h2>
+      <p class="summary">Krea のMCPに、クラウドの高性能GPUを使う機能が付いた。Blender と Unreal Engine が最初から入っていて、自分のパソコンには何も入れなくていい。AIが下書きを出しては自分で直しながら仕上げ、作業中の画面も見られる。できた物は .blend や .glb で受け取れる。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 動画の背景や商品カット用の3D空間を、Blenderを触らずに作りたい時に。Krea の公式ページにある見本の指示文を Claude に送り、内容を書き換えるのが早い。料金は1時間あたり1.97ドルからで、動いている間だけ秒単位でかかる（起動ごとに最低1分）。始める前に「使う上限」を必ず伝えること。Krea のアカウントが要る。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://www.krea.ai/features/gpus#krea-mcp-gpu-20261224" target="_blank" rel="noopener">Krea 公式</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="コーディング" data-search="codex cloud で iphone・ipad アプリをその場で試せる（12/28）：chatgpt に作りたい物を伝えると、動く試作がチャットの横に出る  openai の codex cloud に、iphone・ipad アプリのライブプレビューが付いた。mac も xcode の準備もなしで、文章で頼んだアプリを触って試し、続けて直しを頼める。スマホの chatgpt からでも使える。 イベント用の小さなアプリや社内ツールの案を、企画の段階で触れる形にして見せたい時に。chatgpt の codex でクラウド環境を選び、作りたいアプリを伝えて「プレビューを見せて」と頼む。プレビューはブラウザ上の表示で、対応するのは画面部品の一部だけ。実機に入れるには、今までどおり xcode の入った mac が要る。" style="border-left: 4px solid #0099FF;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#0099FF">💻 コーディング</span>
+          <span class="date-badge">📅 2026-12-28</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>Codex Cloud で iPhone・iPad アプリをその場で試せる（12/28）：ChatGPT に作りたい物を伝えると、動く試作がチャットの横に出る</h2>
+      <p class="summary">OpenAI の Codex Cloud に、iPhone・iPad アプリのライブプレビューが付いた。Mac も Xcode の準備もなしで、文章で頼んだアプリを触って試し、続けて直しを頼める。スマホの ChatGPT からでも使える。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> イベント用の小さなアプリや社内ツールの案を、企画の段階で触れる形にして見せたい時に。ChatGPT の Codex でクラウド環境を選び、作りたいアプリを伝えて「プレビューを見せて」と頼む。プレビューはブラウザ上の表示で、対応するのは画面部品の一部だけ。実機に入れるには、今までどおり Xcode の入った Mac が要る。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
+        <span class="link">🔗 <a href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/" target="_blank" rel="noopener">9to5Mac / OpenAI</a></span>
+      </div>
+    </div>
+    <div class="card past-item" data-cat="画像・デザイン" data-search="higgsfield の「使い放題」が claude・chatgpt からも使えるように（12/26）：チャットで頼んで作っても、対象モデルならクレジットが減らない  これまで使い放題（unlimited）と無料生成の枠は、higgsfieldのサイトで作る時だけのものだった。12/26の公式ヘルプの更新で、claude・cowork・chatgptにつないだhiggsfield（mcp）からの生成でも、サイトと同じモデル・同じ設定なら使えるようになった。 バナー案や絵コンテ用の画像を、claudeのチャットで何案も出す時に。使い放題の対象モデルは、higgsfieldの「manage account → subscription」の一覧で確かめて、モデル名を指定して頼む。無料生成の枠は「無料生成の枠を使って」と書いた時だけ使われる。claude code・cli・canvas・supercomputer から作ると、今までどおりクレジットが減るので注意。" style="border-left: 4px solid #9B59B6;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#9B59B6">🎨 画像・デザイン</span>
@@ -1566,24 +1656,6 @@
       <div class="card-footer">
         <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
         <span class="link">🔗 <a href="https://higgsfield.ai/creator-hub/changelog#seedream-5-5-supports-4k" target="_blank" rel="noopener">Higgsfield Changelog</a></span>
-      </div>
-    </div>
-    <div class="card past-item" data-cat="動画制作" data-search="higgsfield に動画モデル「magi-2」が入った（11/24）：最長30秒・1080pを音付きで一発生成。画像・動画・音声を合わせて20個まで参照できる  sand.ai の新しい動画モデル magi-2 が higgsfield で使えるようになった。4〜30秒・1080p・25fps の映像を、口の動きに合った台詞・効果音・環境音・音楽つきで同時に生成する。参照は画像10枚・動画5本・音声5本まで、開始フレームと終了フレームの指定、できた動画を言葉で部分的に直す編集にも対応。縦横比は 16:9／9:16 など6種類。 higgsfield の video → create video → model で magi-2 を選ぶ。1本で30秒まで作れるので、短いクリップをつなぐ手間が減る。人物・商品・声の参照をまとめて渡して、同じ見た目と声のまま音付きの広告や解説の素材を作るのに向く。料金は1秒2.5クレジット（10秒で25、30秒で75クレジット・11/25時点の higgsfield の記事による）。720p は無く1080pのみ。" style="border-left: 4px solid #FF6B35;">
-      <div class="card-header">
-        <span>
-          <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
-          <span class="date-badge">📅 2026-11-24</span>
-        </span>
-        <span class="stars">⭐⭐⭐⭐⭐</span>
-      </div>
-      <h2>Higgsfield に動画モデル「MAGI-2」が入った（11/24）：最長30秒・1080pを音付きで一発生成。画像・動画・音声を合わせて20個まで参照できる</h2>
-      <p class="summary">Sand.ai の新しい動画モデル MAGI-2 が Higgsfield で使えるようになった。4〜30秒・1080p・25fps の映像を、口の動きに合った台詞・効果音・環境音・音楽つきで同時に生成する。参照は画像10枚・動画5本・音声5本まで、開始フレームと終了フレームの指定、できた動画を言葉で部分的に直す編集にも対応。縦横比は 16:9／9:16 など6種類。</p>
-      <div class="how-to-use">
-        <strong>💡 こう使える:</strong> Higgsfield の Video → Create Video → Model で MAGI-2 を選ぶ。1本で30秒まで作れるので、短いクリップをつなぐ手間が減る。人物・商品・声の参照をまとめて渡して、同じ見た目と声のまま音付きの広告や解説の素材を作るのに向く。料金は1秒2.5クレジット（10秒で25、30秒で75クレジット・11/25時点の Higgsfield の記事による）。720p は無く1080pのみ。
-      </div>
-      <div class="card-footer">
-        <span class="avail" style="color:#F39C12">🟡 有料（月額あり）</span>
-        <span class="link">🔗 <a href="https://higgsfield.ai/blog/higgsfield-magi-2#magi-2-20261124" target="_blank" rel="noopener">Higgsfield / Sand.ai</a></span>
       </div>
     </div>
     <div class="card past-item" data-cat="画像・デザイン" data-search="midjourney「niji v8」公開（11/24）：アニメ絵の新モデル。同じキャラを保ったまま直せる専用の編集モデル付きで、niji で一番速い  midjourney のアニメ・イラスト向けモデルの新版 niji v8 が公開された。指示どおりに描く正確さと絵のまとまりが上がり、キャラクターを同じ見た目のまま保てる。専用の編集モデルが付き、言葉での直し・参照画像4枚まで・一部の描き直し・外側の描き足しができる。生成は niji で最速。 discord ならプロンプトの末尾に --niji 8、web なら版の選択で niji 8 を選ぶ。キャラクターを固定して表情や服、背景だけ変えた差分を作れるので、アニメ調のサムネ・挿絵・キャラ素材の量産に使える。編集モデルはタイル生成と remix には非対応。料金の変更や hd 出力の大きさは発表に書かれていない。" style="border-left: 4px solid #9B59B6;">
