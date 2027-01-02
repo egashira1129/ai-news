@@ -77,8 +77,8 @@
   #tabArchive:checked ~ #cat2:checked ~ #cardContainer .card:not([data-cat="AIプラットフォーム"]) { display: none; }
   #tabArchive:checked ~ #cat3:checked ~ #cardContainer .card:not([data-cat="画像・デザイン"]) { display: none; }
   #tabArchive:checked ~ #cat4:checked ~ #cardContainer .card:not([data-cat="コーディング"]) { display: none; }
-  #tabArchive:checked ~ #cat5:checked ~ #cardContainer .card:not([data-cat="ワークフロー自動化"]) { display: none; }
-  #tabArchive:checked ~ #cat6:checked ~ #cardContainer .card:not([data-cat="音楽・音声"]) { display: none; }
+  #tabArchive:checked ~ #cat5:checked ~ #cardContainer .card:not([data-cat="音楽・音声"]) { display: none; }
+  #tabArchive:checked ~ #cat6:checked ~ #cardContainer .card:not([data-cat="ワークフロー自動化"]) { display: none; }
   #tabArchive:checked ~ #cat7:checked ~ #cardContainer .card:not([data-cat="マルチモーダル"]) { display: none; }
   #tabArchive:checked ~ #cat8:checked ~ #cardContainer .card:not([data-cat="開発者向け"]) { display: none; }
   #cat0:checked ~ .controls label[for="cat0"], #cat1:checked ~ .controls label[for="cat1"], #cat2:checked ~ .controls label[for="cat2"], #cat3:checked ~ .controls label[for="cat3"], #cat4:checked ~ .controls label[for="cat4"], #cat5:checked ~ .controls label[for="cat5"], #cat6:checked ~ .controls label[for="cat6"], #cat7:checked ~ .controls label[for="cat7"], #cat8:checked ~ .controls label[for="cat8"] { background: #58a6ff; color: #fff; border-color: #58a6ff; }
@@ -131,10 +131,10 @@
 
 <input type="radio" name="tab" id="tabLatest" class="switch" checked>
 <input type="radio" name="tab" id="tabArchive" class="switch">
-<input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat6" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
+<input type="radio" name="cat" id="cat0" class="switch" value="" checked><input type="radio" name="cat" id="cat1" class="switch" value="動画制作"><input type="radio" name="cat" id="cat2" class="switch" value="AIプラットフォーム"><input type="radio" name="cat" id="cat3" class="switch" value="画像・デザイン"><input type="radio" name="cat" id="cat4" class="switch" value="コーディング"><input type="radio" name="cat" id="cat5" class="switch" value="音楽・音声"><input type="radio" name="cat" id="cat6" class="switch" value="ワークフロー自動化"><input type="radio" name="cat" id="cat7" class="switch" value="マルチモーダル"><input type="radio" name="cat" id="cat8" class="switch" value="開発者向け">
 <div class="tabs">
-  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">4件</span></label>
-  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">656件</span></label>
+  <label class="tab tab-latest" for="tabLatest">🆕 最新<span class="tab-count">2件</span></label>
+  <label class="tab tab-archive" for="tabArchive">🔍 検索・過去の蓄積<span class="tab-count">658件</span></label>
 </div>
 
 <div class="controls" id="controls">
@@ -142,11 +142,47 @@
   <div class="search-box">
     <input type="text" id="searchInput" placeholder="🔍 キーワードで検索（例: Sora, 動画生成, 無料）">
   </div>
-  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (166)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (129)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (104)</label><label class="filter-btn" for="cat4">💻 コーディング (81)</label><label class="filter-btn" for="cat5">⚡ ワークフロー自動化 (76)</label><label class="filter-btn" for="cat6">🎵 音楽・音声 (75)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (24)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
+  <div class="filters" id="filterBtns"><label class="filter-btn" for="cat0">すべて</label><label class="filter-btn" for="cat1">🎬 動画制作 (166)</label><label class="filter-btn" for="cat2">🧠 AIプラットフォーム (129)</label><label class="filter-btn" for="cat3">🎨 画像・デザイン (105)</label><label class="filter-btn" for="cat4">💻 コーディング (81)</label><label class="filter-btn" for="cat5">🎵 音楽・音声 (76)</label><label class="filter-btn" for="cat6">⚡ ワークフロー自動化 (76)</label><label class="filter-btn" for="cat7">🚀 マルチモーダル (24)</label><label class="filter-btn" for="cat8"> 開発者向け (1)</label></div>
 </div>
 <div class="result-count" id="resultCount"></div>
 <div id="cardContainer">
-    <div class="card latest-item" data-cat="動画制作" data-search="動画編集ソフト「videoo」（12/31）：「ここを30秒に」と頼むとaiがタイムラインで編集。手での編集は無料で、手持ちの claude code もつなげる  mac・windows用の動画編集ソフトが、招待制から順番に一般公開へ。素材を入れて文章で頼むと、aiがカット・音量・字幕・動く文字まで組み、後から自分でコマ単位で直せる。「ゴール後に初めて笑う所」のように、台詞の無い場面も言葉で探せるとしている。手元の claude code や codex をつないで、編集を任せることもできる。 長いインタビューや撮影素材から、短い動画をいくつも切り出す時の下ごしらえに。videoo.ai/download からソフトを入れて、まず短い素材で「30秒にまとめて、間は残して」と頼んでみる。無料プランはai用に月500クレジットで、書き出しの透かしが消えるのは有料（月20ドル〜）と案内されている。公開は順番制なので、登録してもすぐ使えない場合がある。使い心地の第三者の評価はまだ見当たらない。" style="border-left: 4px solid #FF6B35;">
+    <div class="card latest-item" data-cat="画像・デザイン" data-search="デザイン見本集「skope」（1/1）：aiが作り始める前に、人が選んだサイト・ポスター・動画などの見本を検索して参考にしてくれる  人が1点ずつ選んだデザインの見本集を、claude・chatgpt・cursor などのaiから直接検索できるようになった。サイト、アプリ画面、ローンチ動画、ポスター、モーション、アイコン、sns画像などがあり、どこが良いのかの説明・色・作者名も付いている。動画の見本は、コマを並べた画像にしてaiに渡す。自分が保存した見本を読ませて、好みに寄せることもできる。 「aiに作らせると、どれも似た見た目になる」時の対策に。skope.fyi/agents から claude に追加してログインし、「強い1色を使った大胆なポスターを探して、共通点をまとめてから、バナー案を出して」のように頼む。見本集を眺めるだけなら登録なしで見られる。料金の案内は見当たらなかった（1/2時点）。見本は他の人の作品なので、そのまま真似ず、考え方だけ借りる。" style="border-left: 4px solid #9B59B6;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#9B59B6">🎨 画像・デザイン</span>
+          <span class="date-badge">📅 2027-01-01</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>デザイン見本集「Skope」（1/1）：AIが作り始める前に、人が選んだサイト・ポスター・動画などの見本を検索して参考にしてくれる</h2>
+      <p class="summary">人が1点ずつ選んだデザインの見本集を、Claude・ChatGPT・Cursor などのAIから直接検索できるようになった。サイト、アプリ画面、ローンチ動画、ポスター、モーション、アイコン、SNS画像などがあり、どこが良いのかの説明・色・作者名も付いている。動画の見本は、コマを並べた画像にしてAIに渡す。自分が保存した見本を読ませて、好みに寄せることもできる。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 「AIに作らせると、どれも似た見た目になる」時の対策に。skope.fyi/agents から Claude に追加してログインし、「強い1色を使った大胆なポスターを探して、共通点をまとめてから、バナー案を出して」のように頼む。見本集を眺めるだけなら登録なしで見られる。料金の案内は見当たらなかった（1/2時点）。見本は他の人の作品なので、そのまま真似ず、考え方だけ借りる。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#3498DB">🔵 要登録（無料）</span>
+        <span class="link">🔗 <a href="https://skope.fyi/agents#skope-20270101" target="_blank" rel="noopener">Skope 公式</a></span>
+      </div>
+    </div>
+    <div class="card latest-item" data-cat="音楽・音声" data-search="alibaba「qwen-audio-4-tts」（12/30）：声と話し方を別々に選べる読み上げai。強調する言葉や長さも指定できて、日本語にも対応  文章を読み上げる新しい音声ai。声の種類と話し方を分けて指定でき、感情・笑い声・ため息・強調する言葉・読み上げの長さまで調整できる。自分の声の複製にも対応。alibabaは138の言語に対応と発表していて、公式の対応言語の一覧に日本語も入っている。英語の聞き比べランキングでは1位と報じられているが、2位の前モデルとはほぼ同点。 動画のナレーションや吹き替えで、「ここを強調」「この秒数に収める」を指定したい時の候補に。今はapi（プログラムから呼び出す形）での提供なので、claude code などに頼んで動かすのが現実的。料金は1万文字で0.2ドル、シンガポール地域なら最初の1万文字は無料枠（90日以内）。用意された声は中国語と英語の話者が中心なので、日本語の自然さは短い文で試してから使う。声の複製は、本人の許可を取った声だけで。" style="border-left: 4px solid #1DB954;">
+      <div class="card-header">
+        <span>
+          <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
+          <span class="date-badge">📅 2026-12-30</span>
+        </span>
+        <span class="stars">⭐⭐⭐⭐</span>
+      </div>
+      <h2>Alibaba「Qwen-Audio-4-TTS」（12/30）：声と話し方を別々に選べる読み上げAI。強調する言葉や長さも指定できて、日本語にも対応</h2>
+      <p class="summary">文章を読み上げる新しい音声AI。声の種類と話し方を分けて指定でき、感情・笑い声・ため息・強調する言葉・読み上げの長さまで調整できる。自分の声の複製にも対応。Alibabaは138の言語に対応と発表していて、公式の対応言語の一覧に日本語も入っている。英語の聞き比べランキングでは1位と報じられているが、2位の前モデルとはほぼ同点。</p>
+      <div class="how-to-use">
+        <strong>💡 こう使える:</strong> 動画のナレーションや吹き替えで、「ここを強調」「この秒数に収める」を指定したい時の候補に。今はAPI（プログラムから呼び出す形）での提供なので、Claude Code などに頼んで動かすのが現実的。料金は1万文字で0.2ドル、シンガポール地域なら最初の1万文字は無料枠（90日以内）。用意された声は中国語と英語の話者が中心なので、日本語の自然さは短い文で試してから使う。声の複製は、本人の許可を取った声だけで。
+      </div>
+      <div class="card-footer">
+        <span class="avail" style="color:#E74C3C">🔴 開発者向け</span>
+        <span class="link">🔗 <a href="https://www.qwencloud.com/models/qwen-audio-4-tts#qwen-audio-4-20261230" target="_blank" rel="noopener">QwenCloud 公式</a></span>
+      </div>
+    </div>
+    <div class="card past-item" data-cat="動画制作" data-search="動画編集ソフト「videoo」（12/31）：「ここを30秒に」と頼むとaiがタイムラインで編集。手での編集は無料で、手持ちの claude code もつなげる  mac・windows用の動画編集ソフトが、招待制から順番に一般公開へ。素材を入れて文章で頼むと、aiがカット・音量・字幕・動く文字まで組み、後から自分でコマ単位で直せる。「ゴール後に初めて笑う所」のように、台詞の無い場面も言葉で探せるとしている。手元の claude code や codex をつないで、編集を任せることもできる。 長いインタビューや撮影素材から、短い動画をいくつも切り出す時の下ごしらえに。videoo.ai/download からソフトを入れて、まず短い素材で「30秒にまとめて、間は残して」と頼んでみる。無料プランはai用に月500クレジットで、書き出しの透かしが消えるのは有料（月20ドル〜）と案内されている。公開は順番制なので、登録してもすぐ使えない場合がある。使い心地の第三者の評価はまだ見当たらない。" style="border-left: 4px solid #FF6B35;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#FF6B35">🎬 動画制作</span>
@@ -164,7 +200,7 @@
         <span class="link">🔗 <a href="https://videoo.ai/download#videoo-public-20261231" target="_blank" rel="noopener">Videoo 公式</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="画像・デザイン" data-search="alibaba「qwen-image-3.5」（12/30）：100回以上直しても絵が崩れにくい画像ai。参照画像は10枚まで、背景の透けたpngもそのまま作れる  画像の生成と編集を1つでこなす新モデル。何度も続けて直しても、触っていない所が変わりにくいのが売り（100回以上という数字は開発元の発表）。人物・服・小物など10枚までの参照画像を1枚にまとめられ、ガラスや毛先の透け感まで残した透過pngも直接出せる。画像の中の文字は日本語にも対応。 「服だけ赤に」「文字だけ差し替え」と直しが何度も続くバナーや商品画像に。qwencloud に登録して使う。値段は1枚あたり約0.012ドル（1k）〜0.024ドル（2k）で、参照画像は1枚ごとに0.008ドルが足される。続けて直すモードと透過は同時に使えない。higgsfield のモデル一覧にはまだ入っていない（1/1時点）。" style="border-left: 4px solid #9B59B6;">
+    <div class="card past-item" data-cat="画像・デザイン" data-search="alibaba「qwen-image-3.5」（12/30）：100回以上直しても絵が崩れにくい画像ai。参照画像は10枚まで、背景の透けたpngもそのまま作れる  画像の生成と編集を1つでこなす新モデル。何度も続けて直しても、触っていない所が変わりにくいのが売り（100回以上という数字は開発元の発表）。人物・服・小物など10枚までの参照画像を1枚にまとめられ、ガラスや毛先の透け感まで残した透過pngも直接出せる。画像の中の文字は日本語にも対応。 「服だけ赤に」「文字だけ差し替え」と直しが何度も続くバナーや商品画像に。qwencloud に登録して使う。値段は1枚あたり約0.012ドル（1k）〜0.024ドル（2k）で、参照画像は1枚ごとに0.008ドルが足される。続けて直すモードと透過は同時に使えない。higgsfield のモデル一覧にはまだ入っていない（1/1時点）。" style="border-left: 4px solid #9B59B6;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#9B59B6">🎨 画像・デザイン</span>
@@ -182,7 +218,7 @@
         <span class="link">🔗 <a href="https://qwen.ai/blog?id=qwen-image-3.5" target="_blank" rel="noopener">Qwen 公式</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="音楽・音声" data-search="meta「stem fission」（12/29）：完成した曲を、歌・ドラム・ベース・その他の4つに分ける無料ai。歌の響きを取る機能も  1曲を渡すと、歌・ドラム・ベース・その他の4つの音声ファイルに分けてくれる。聞き比べでは、分けた歌が本物の単独録音と同じくらいの評価だったとしている（開発元の試験）。歌から部屋の響きだけを取り除く専用モデルも付く。プログラムもモデルも、商用で使えるmitライセンス。 bgmから歌だけ抜いてナレーションを乗せたい時や、ドラムだけ残して盛り上がりを作りたい時に。アプリではなくコマンドで動かす道具なので、claude code に「stem fission を入れて、この曲を分けて」と頼むのが早い。画像処理用のgpu（メモリ4〜7gb）が勧められていて、macでの速さは未確認。元の曲の権利は別なので、使ってよい曲で試す。" style="border-left: 4px solid #1DB954;">
+    <div class="card past-item" data-cat="音楽・音声" data-search="meta「stem fission」（12/29）：完成した曲を、歌・ドラム・ベース・その他の4つに分ける無料ai。歌の響きを取る機能も  1曲を渡すと、歌・ドラム・ベース・その他の4つの音声ファイルに分けてくれる。聞き比べでは、分けた歌が本物の単独録音と同じくらいの評価だったとしている（開発元の試験）。歌から部屋の響きだけを取り除く専用モデルも付く。プログラムもモデルも、商用で使えるmitライセンス。 bgmから歌だけ抜いてナレーションを乗せたい時や、ドラムだけ残して盛り上がりを作りたい時に。アプリではなくコマンドで動かす道具なので、claude code に「stem fission を入れて、この曲を分けて」と頼むのが早い。画像処理用のgpu（メモリ4〜7gb）が勧められていて、macでの速さは未確認。元の曲の権利は別なので、使ってよい曲で試す。" style="border-left: 4px solid #1DB954;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#1DB954">🎵 音楽・音声</span>
@@ -200,7 +236,7 @@
         <span class="link">🔗 <a href="https://github.com/facebookresearch/stem-fission" target="_blank" rel="noopener">Meta 公式（GitHub）</a></span>
       </div>
     </div>
-    <div class="card latest-item" data-cat="マルチモーダル" data-search="「unsloth creative studio」（12/30）：画像・動画・音声づくりを、自分のパソコンの中だけで動かせる無料アプリ  flux、qwen-image、ltx、minimax-h3 など、公開されている生成モデルを1つの画面で使える無料アプリ。画像の編集・拡大、動画の生成、読み上げ、声の複製、文字起こしまで入っている。手元のモデルで作る分は、クレジットが減らない。12/31の更新で、作った動画をつなげる機能も付いた。 外に出したくない素材で試したい時や、枚数を気にせず案を出したい時に。mac（appleシリコン）・windows・linux に対応。作れる物と速さはパソコンの性能で大きく変わるので、まず軽い画像モデルから。商用で使えるかはモデルごとに違うので、選んだモデルの利用条件を見る。まだベータ版。" style="border-left: 4px solid #E74C3C;">
+    <div class="card past-item" data-cat="マルチモーダル" data-search="「unsloth creative studio」（12/30）：画像・動画・音声づくりを、自分のパソコンの中だけで動かせる無料アプリ  flux、qwen-image、ltx、minimax-h3 など、公開されている生成モデルを1つの画面で使える無料アプリ。画像の編集・拡大、動画の生成、読み上げ、声の複製、文字起こしまで入っている。手元のモデルで作る分は、クレジットが減らない。12/31の更新で、作った動画をつなげる機能も付いた。 外に出したくない素材で試したい時や、枚数を気にせず案を出したい時に。mac（appleシリコン）・windows・linux に対応。作れる物と速さはパソコンの性能で大きく変わるので、まず軽い画像モデルから。商用で使えるかはモデルごとに違うので、選んだモデルの利用条件を見る。まだベータ版。" style="border-left: 4px solid #E74C3C;">
       <div class="card-header">
         <span>
           <span class="badge" style="background:#E74C3C">🚀 マルチモーダル</span>
